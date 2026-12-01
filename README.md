@@ -329,6 +329,29 @@ shape over a run worth keeping: early your bag is ballast and feeding him costs
 nothing, and late every tile you own is dressed and grown, so the same ×Mult asks
 a real price. A seat that gets *dearer* as the run goes on is rare.
 
+### The Encyclopaedist — the seat that reads the alphabet
+
+**The Encyclopaedist** (🔤, rare, 9 Coins, 1 December) pays for a word that
+spans more of the shelf, as a set of encyclopaedias runs A to Z: ×Mult of 1 +
+0.1 for every letter the alphabet runs **forward** from the word's first letter
+to its last, up to ×3 (`ENCYCLOPAEDIST`, `encyclopaedistMult` in
+`js/constants.js`). ABSTEMIOUS, A to S, is ×2.8; CULINARY, C to Y, is ×3;
+THANKFUL, whose L comes before its T, is nothing.
+
+A flat bonus for any forward word was the first idea, and it would have been a
+bonus on most words: S, Y, T and R end most of the dictionary, so 58% of its
+words run forward (35% run backward, and the rest begin and end on one letter).
+The scale is what turns it into a puzzle, and the puzzle is almost all at the
+word's END. The last letter is the lever — an S or a Y in hand is worth
+planning around, and a plural is the cheapest way to widen the gap — while a
+word that opens late is all but shut out: an S-word reaches ×1.6 at most. A
+reversed rule (first letter later than the last) was measured and dropped:
+backward gaps are short, since few words end on A, B or C, so its scale would
+be cramped at the top.
+
+The daily seats the same rule, unchanged, on Sundays (below). In the campaign
+he is unmeasured; if he plays too strong, the cap is the knob.
+
 ### Four seats that pay outside the word
 
 **Fifteen-fingered Frank** (azure, uncommon, 7 Coins) is the plainest of them and
@@ -1535,6 +1558,7 @@ bigger step than the last and a built press has to multiply rather than add:
 | The Rubricator — his ×Mult, what each letter adds, and the toll | `js/constants.js` → `RUBRICATOR` (`base`, `step`, `price`, a flat Coin a letter). The spike is the editors' own `SPIKE_MULT`, so retuning theirs retunes his. The solver's figures for what the letters cost are in the comment beside the knobs |
 | The Joker's cards and what each is worth | `js/constants.js` → `JOKER_CARDS` (a word and its value; add DEUCE or KNAVE here and the seat reads them), and `JOKER_THEME` for any other word on `wordlists/playing-cards.txt`. The card quotes `{JOKER_FACE}`, `{JOKER_ACE}` and `{JOKER_THEME}` |
 | The Quoin's lock | `js/constants.js` → `QUOIN_MULT`. Set against the colour engine: ×3 makes stacking a colour pull level with spreading it |
+| The Encyclopaedist's scale | `js/constants.js` → `ENCYCLOPAEDIST` (`step` a letter, `cap`). One rule for the game and the daily; the card's worked example (A…S) is computed from it, and `daily-check` fails if the two pages part |
 | The Goldsmith's purse — the Points, the odds and the prize | `js/constants.js` → `GOLDSMITH_POINTS`, `GOLDSMITH_ODDS` (rolled **per amber tile**, so the seat scales with commitment), `GOLDSMITH_PURSE`. The run-level arithmetic is in the comment beside them; if a run stops caring about Coins by chapter seven, the odds are the knob, not the purse |
 | The Serpent — what an S is worth, and how often he swallows the last one | `js/constants.js` → `SERPENT_POINTS` (paid on every S in the word, written onto the tile so a nick reads it and his own ×2 doubles it), `SERPENT_EAT_ODDS`. The ×2 is paid either way, so this is the whole of the bet; the card quotes it through the `SERPENT_EAT_CHANCE` knob and can never drift from it |
 | What unlocks a locked patron | the `locked()` predicate on its behaviour in `js/patrons.js` (read live off `state`, checked by every pool that deals a card), with the sentence explaining it on the card as `unlockNote` |
@@ -1856,7 +1880,7 @@ challenge (`WEEK` in `daily/deal.js`; № 1 is a Friday):
 
 | Day | Case |
 | --- | --- |
-| Sunday | **A choice of two patrons**, from the rich tier (the six registers, the Limner, the Turnkey and the Glossator). Tap a card to seat it (and read it); the readout re-prices the word under whoever is seated. In the results, a word either patron would pay the same carries both their emoji. |
+| Sunday | **A choice of two patrons**, from the rich tier (the six registers, the Limner, the Turnkey, the Glossator and the Encyclopaedist). Tap a card to seat it (and read it); the readout re-prices the word under whoever is seated. In the results, a word either patron would pay the same carries both their emoji. |
 | Monday, Wednesday | Plain. |
 | Tuesday | **The day's patron**, seated for everyone. |
 | Thursday | **An editor at the desk.** The card carries the day's rule on its face; a word that breaks it is spiked — scored at ×0.2, exactly as at a Deadline, never refused. The card is not a patron's: it is the bench's editor slab (black ink, a red edge, the name in red), and it runs hot while the word in hand would be spiked. |
@@ -1989,6 +2013,21 @@ rule about spelling, as the Shorthair's R, A and T show. Offered and not
 taken: the Metronome (×3 for words that alternate consonant and vowel: 55%,
 30%) and the Skinflint (+10 Points a sort left in the case: 23%, 100%).
 
+**The Encyclopaedist** (🔤, the game's and the daily's, 1 December, offered on
+Sundays): ×Mult of 1 + 0.1 a letter the alphabet runs forward from the word's
+first letter to its last, up to ×3, the same rule on both pages, so
+`daily-check` holds him to the game. He was measured before he was built, over
+a year of Sunday cases, as beats-the-other-Sunday-patron: ×3 for any word
+running forward won 87% (58% of the dictionary runs forward), ×2 still 55%; the
+reverse, first letter later than the last, won 82% at ×3. Scaled, ×1 + gap ÷
+12.5 (A…Z ×3) won 51%, the tier's middle, and 0.1 a letter capped at ×3 won
+59%, beside the Sexton (61%) and the Paramour (60%) — the one taken, as the
+step a card can say. With him seated the best word is worth ×1.98 the best
+unseated and is a different word on 59% of cases; nothing is ever dead. On
+the Friday scale, ×1 + gap ÷ 25 (A…Z ×2) won 50% against the plain tier, if a
+Friday version is ever wanted. Most of his puzzle is the case's S and Y: on
+№ 17 PADDLEBOATS is the best word unseated, and ABSTEMIOUS with him.
+
 **The Glossator** (👉, the game's and the daily's, 16 November, offered on
 Sundays): two plain sorts of the case are marked with a manicule, and a word
 that sets both is paid ×3 (×2 in the game, where he marks two tiles of the
@@ -2068,8 +2107,9 @@ between two words to look for:
   him seated is worth ×1.65 the best unseated (the registers ×1.44–1.92).
   Every case in a year held a letter of the band. And since 6 November the
   Turnkey (above): ×3 on every word, for four sorts locked while he is
-  seated. And since 16 November the Glossator (below). The tier is nine, and
-  each is offered on two Sundays in nine.
+  seated. And since 16 November the Glossator (below), and since 1 December
+  the Encyclopaedist (below). The tier is ten, and each is offered on one
+  Sunday in five.
 - *plain*, on Fridays — ×2 for a word of a given form: The Cartographer
   (vowels in order), The Poet (an adjective or adverb),
   The Yodeller (as many vowels as consonants — made for this, and seated in the

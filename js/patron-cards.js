@@ -617,6 +617,15 @@ export const PATRON_CARDS = {
     name: 'The Cartographer', emoji: '🗺️', rarity: 'rare', cost: 12,
     desc: '×{CARTOGRAPHER_MULT} Mult when the word’s vowels (2+) run in alphabetical order, none repeated unless one tile spells the pair.',
   },
+  // A set of encyclopaedias runs A to Z; a word that spans more of the shelf
+  // pays more (ENCYCLOPAEDIST in js/constants.js). The example is a knob, so
+  // retuning the step retunes it. "Nothing if the last letter comes earlier"
+  // is the one clause a player would otherwise guess wrong: a scale invites
+  // reading the distance either way.
+  encyclopaedist: {
+    name: 'The Encyclopaedist', emoji: '🔤', rarity: 'rare', cost: 9,
+    desc: '×Mult of 1 + {ENCYCLOPAEDIST_STEP} per letter from the word’s first letter forward through the alphabet to its last, up to ×{ENCYCLOPAEDIST_CAP} (A…S: ×{ENCYCLOPAEDIST_AS}). Nothing if the last letter comes earlier.',
+  },
   skimmer: {
     name: 'The Skimmer', emoji: '👓', rarity: 'rare', cost: 12,
     desc: 'Words are accepted with their middle letters in any order, so long as the first and last letters are right.',

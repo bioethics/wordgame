@@ -177,6 +177,7 @@ import {
   BABY_STAGES, babyStage, babyGrown, titleCase,
   sesquipedalianMult,
   SHORTHAIR_MULT, RATCATCHER_MULT, CARTOGRAPHER_MULT, CARTOGRAPHER_MIN_VOWELS,
+  encyclopaedistMult,
   medievalExpansions, POSTNOM, GHOST_HIRE, USURER,
   PRINCE, princeMult,
   WORDLER, GLOSSATOR, TURNKEY,
@@ -1315,6 +1316,19 @@ const PATRON_BEHAVIOURS = [
       if (count < CARTOGRAPHER_MIN_VOWELS) return;   // no order to be in
       for (let i = 0; i < seq.length - 1; i++) if (seq[i] >= seq[i + 1]) return;
       xMult(CARTOGRAPHER_MULT);
+    },
+  },
+  {
+    // Reads the word's ends, as the Herald does, and pays by how far the
+    // alphabet runs forward from one to the other (encyclopaedistMult in
+    // js/constants.js, shared with the daily). `word` is what prints, so a
+    // ligature's letters count where they stand: a word ending on a CH sort
+    // ends on H.
+    id: 'encyclopaedist',
+    when: 'score',
+    effect({ word, xMult }) {
+      const m = encyclopaedistMult(word);
+      if (m > 1) xMult(m);
     },
   },
 

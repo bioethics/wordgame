@@ -341,7 +341,11 @@ export const CHOICE_TIERS = {
   // The Glossator (16 November) marks two plain sorts and pays ×3 for a word
   // that sets both (glossFor, below): over 364 cases his best beats the other
   // Sunday patron's on 57%, level with the Sexton.
-  rich:  ['sexton', 'paramour', 'poppet', 'vulgarian', 'seadog', 'schoolmarm', 'limner', 'turnkey', 'glossator'],
+  // The Encyclopaedist (1 December) pays ×1 + 0.1 a letter the alphabet runs
+  // forward from the word's first letter to its last, up to ×3: over a year
+  // of cases his best beats the other Sunday patron's on 59%, beside the
+  // Sexton (61%) and the Paramour (60%).
+  rich:  ['sexton', 'paramour', 'poppet', 'vulgarian', 'seadog', 'schoolmarm', 'limner', 'turnkey', 'glossator', 'encyclopaedist'],
   // ×2 for a word of a given form. Four are the daily's own ×2 versions of
   // patrons that pay otherwise in the game (adapted in daily/table.js), and
   // the Herald's and the Antiquary's days are dealt what they read

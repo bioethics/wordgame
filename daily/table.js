@@ -33,6 +33,7 @@ import {
   COLOURS, LOVERS, GLOVER_STEP, TYPESETTER_STEP, TWINS_POINTS,
   SERPENT_POINTS, APPRENTICE_LENGTH, APPRENTICE_STEP, CARTOGRAPHER_MULT,
   CARTOGRAPHER_MIN_VOWELS, isMark, EXPECTANTS_BONUS, MEDIEVAL, GLOSSATOR,
+  encyclopaedistMult,
 } from '../js/constants.js';
 import { isExcluded } from '../js/excluded.js';
 
@@ -198,6 +199,10 @@ export const PATRONS = {
   // brought down to the letter.
   variationist: { adapted: true, effect({ letters, xMult }) { if (new Set(letters).size === letters.length) xMult(2); } },
   novelist: { effect({ letters, xMult }) { if (letters.length >= 7) xMult(2); } },
+  // The game's own (1 December), the same rule on both pages: ×Mult of 1 +
+  // 0.1 a letter the alphabet runs forward from the first letter to the last,
+  // up to ×3 (encyclopaedistMult in js/constants.js). Offered on Sundays.
+  encyclopaedist: { effect({ letters, xMult }) { const m = encyclopaedistMult(letters); if (m > 1) xMult(m); } },
   cartographer: {
     effect({ tiles, xMult }) {
       const { seq, count } = vowelRun(tiles);

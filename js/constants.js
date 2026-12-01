@@ -1301,6 +1301,32 @@ export const RATCATCHER_MULT    = 0.05;
 // below it there is no order to be in and nothing is paid.
 export const CARTOGRAPHER_MULT       = 2;
 export const CARTOGRAPHER_MIN_VOWELS = 2;
+
+// The Encyclopaedist (1 December): a set runs A to Z, and he pays for a word
+// that spans more of the shelf — ×Mult of 1 + `step` for every letter the
+// alphabet runs FORWARD from the word's first letter to its last, up to `cap`.
+// A word whose last letter is earlier than (or the same as) its first pays
+// nothing. One rule for the game and the daily alike (daily/table.js calls
+// this too, and daily-check holds the two together).
+//
+// Measured on the daily before it was built, over a year of Sunday cases: at
+// 0.1 a letter, capped at ×3, his best word beats the other Sunday patron's on
+// 59% of cases, level with the Sexton and the Paramour at the top of the rich
+// tier (41–61%); the best word with him seated is worth ×1.98 the best
+// unseated, and is a different word on 59% of cases. Flat ×3 for any forward
+// word won 87%: S, Y, T and R end most words, so a forward word is the rule
+// (58% of the dictionary), and only the scale makes it a puzzle. In practice
+// that puzzle is the last letter — the case's S and Y — and a word that opens
+// late (an S-word can reach ×1.6 at most) is all but shut out.
+//
+// In the campaign he is unmeasured: if he plays too strong, `cap` is the knob.
+export const ENCYCLOPAEDIST = { step: 0.1, cap: 3 };
+export function encyclopaedistMult(word) {
+  if (!word || word.length < 2) return 1;
+  const gap = word.charCodeAt(word.length - 1) - word.charCodeAt(0);
+  if (gap <= 0) return 1;
+  return Math.min(ENCYCLOPAEDIST.cap, Math.round((1 + gap * ENCYCLOPAEDIST.step) * 100) / 100);
+}
 // The Twins' due, paid once per doubled letter in the word. The Points are the
 // smaller half of the seat: the CLONE is what the pair is really for (twinPairs
 // in js/patrons.js, and scoring's pass ⅓).
@@ -1809,6 +1835,11 @@ export const KNOBS = {
   BABY_POINTS: BABY_STAGES[0].pays, BABY_COINS: BABY_STAGES[0].pays,
   SESQUIPEDALIAN_STEP,
   SHORTHAIR_MULT, RATCATCHER_MULT, CARTOGRAPHER_MULT, CARTOGRAPHER_MIN_VOWELS,
+  // The Encyclopaedist's worked example is computed, so the card's A…S can
+  // never quote a figure the rule doesn't pay.
+  ENCYCLOPAEDIST_STEP: ENCYCLOPAEDIST.step,
+  ENCYCLOPAEDIST_CAP:  ENCYCLOPAEDIST.cap,
+  ENCYCLOPAEDIST_AS:   encyclopaedistMult('AS'),
   PURVEYOR_STALLS:    PURVEYOR.stalls,
   PURVEYOR_TILES:     PURVEYOR.tiles,
   PURVEYOR_PATRONS:   PURVEYOR.patrons,
