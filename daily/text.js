@@ -111,7 +111,7 @@ export const PATRON_TEXT = {
   limner:        '×3 Mult for words beginning with {0}.',
   turnkey:       '×3 Mult. Four sorts in the case are locked.',
   glossator:     '×3 Mult for words using both marked sorts ({0}).',
-  encyclopaedist: '×Mult of 1 + 0.1 per letter from first letter forward to last, up to ×3 (A…S: ×2.8).',
+  encyclopaedist: '×1.1 Mult if the last letter is one after the first in the alphabet, ×1.2 if two, and so on, up to ×3.',
   izzard:        'Any Z may be set as an S.',
   shorthair:     '×2 Mult for words containing RAT. A RAT sort joins the case.',
   quoin:         '×2 Mult when two sorts of one colour sit side by side.',

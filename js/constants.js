@@ -1835,9 +1835,10 @@ export const KNOBS = {
   BABY_POINTS: BABY_STAGES[0].pays, BABY_COINS: BABY_STAGES[0].pays,
   SESQUIPEDALIAN_STEP,
   SHORTHAIR_MULT, RATCATCHER_MULT, CARTOGRAPHER_MULT, CARTOGRAPHER_MIN_VOWELS,
-  // The Encyclopaedist's worked example is computed, so the card's A…S can
-  // never quote a figure the rule doesn't pay.
-  ENCYCLOPAEDIST_STEP: ENCYCLOPAEDIST.step,
+  // The Encyclopaedist's rungs and worked example are computed, so the card
+  // can never quote a figure the rule doesn't pay.
+  ENCYCLOPAEDIST_ONE:  encyclopaedistMult('AB'),
+  ENCYCLOPAEDIST_TWO:  encyclopaedistMult('AC'),
   ENCYCLOPAEDIST_CAP:  ENCYCLOPAEDIST.cap,
   ENCYCLOPAEDIST_AS:   encyclopaedistMult('AS'),
   PURVEYOR_STALLS:    PURVEYOR.stalls,

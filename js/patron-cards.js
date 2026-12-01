@@ -618,13 +618,14 @@ export const PATRON_CARDS = {
     desc: '×{CARTOGRAPHER_MULT} Mult when the word’s vowels (2+) run in alphabetical order, none repeated unless one tile spells the pair.',
   },
   // A set of encyclopaedias runs A to Z; a word that spans more of the shelf
-  // pays more (ENCYCLOPAEDIST in js/constants.js). The example is a knob, so
-  // retuning the step retunes it. "Nothing if the last letter comes earlier"
-  // is the one clause a player would otherwise guess wrong: a scale invites
-  // reading the distance either way.
+  // pays more (ENCYCLOPAEDIST in js/constants.js). The card shows the scale
+  // by its first two rungs rather than as a formula ("×Mult of 1 + 0.1 per
+  // letter…" was hard to parse), and "after its first" carries the direction:
+  // a word running backwards reads as the rung below one. Every figure is a
+  // knob, computed from the rule, so retuning it retunes the card.
   encyclopaedist: {
     name: 'The Encyclopaedist', emoji: '🔤', rarity: 'rare', cost: 9,
-    desc: '×Mult of 1 + {ENCYCLOPAEDIST_STEP} per letter from the word’s first letter forward through the alphabet to its last, up to ×{ENCYCLOPAEDIST_CAP} (A…S: ×{ENCYCLOPAEDIST_AS}). Nothing if the last letter comes earlier.',
+    desc: '×{ENCYCLOPAEDIST_ONE} Mult when a word’s last letter is one after its first in the alphabet (A…B), ×{ENCYCLOPAEDIST_TWO} when two after (A…C), and so on, up to ×{ENCYCLOPAEDIST_CAP}. A…S: ×{ENCYCLOPAEDIST_AS}.',
   },
   skimmer: {
     name: 'The Skimmer', emoji: '👓', rarity: 'rare', cost: 12,
