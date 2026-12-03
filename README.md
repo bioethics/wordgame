@@ -865,8 +865,10 @@ of the words instead:
 - **Columnist** — re-sets an exact measure after every print.
 - **Populist** — none but words the common reader knows; **Obscurantist** —
   spikes the commonest 500.
-- **Minimalist** — spikes every describing word, off the same list *the Poet* is
-  paid from, so the two are exact opposites.
+- **Minimalist** — spikes every unmistakable describing word (DARK, QUICKLY,
+  AMUSING). *The Poet* is paid for all of those and for the arguable ones
+  besides (TOP, KEY, MODEL, DEVELOPED), which the Minimalist lets through: a
+  spike is the one place a fair argument should go the player's way.
 - **Serialist** — each word opens on the letter the last one ended with.
 - **Indexer** — files the page alphabetically; **Escalationist** — every word
   must outscore the one before.
@@ -968,7 +970,9 @@ few would spike the *exact* words a patron is paid for. Those pairs live in
 keep *the Poet* and the Minimalist stays away, *the Lexicographer* and the
 Populist does, *the Child* or *the Apprentice* and the Padder does. The
 bar is exact inversion — the patron's trigger and the editor's spike condition
-being one test read in opposite directions. Adding a pair is one line, and both
+being one test read in opposite directions (the Poet and the Minimalist are the
+loosest fit: every word the Minimalist spikes is one the Poet pays for, though
+the Poet also pays for arguable words the Minimalist leaves alone). Adding a pair is one line, and both
 directions come with it.
 
 The two frequency editors read `wordlists/common.txt`, the one themed
@@ -1570,7 +1574,7 @@ bigger step than the last and a built press has to multiply rather than add:
 | The Expectant Parents' baby names | `wordlists/names.txt` — same format; regenerate from the US and England & Wales charts with `tools/build-names-list.mjs`. The gods, saints, places, stars and characters in books are `wordlists/names-borrowed.txt`, written by hand; add a line to it, and leave out anything `names.txt` already holds |
 | Words barred from the game entirely | `wordlists/excluded-slurs.txt` — one per line, `#` comments. Enforced at load by `js/excluded.js` against the dictionary, every themed list, and The Neologist's coining sheet, so an entry here can't come back through a word list, a custom dictionary or a coined word. Whole-word matches only |
 | The six registers' word lists (the Sexton, the Paramour, the Poppet, the Vulgarian, the Seadog, the Schoolmarm) | `wordlists/theme-*.txt` — one word per line, edit freely; loading in `js/themes.js`. How to make a new one or grow these: `wordlists/MAKING-LISTS.md`, with `tools/theme-list.mjs` for the mechanical steps, or the Register Foundry page (`tools/foundry/`), which runs the whole recipe through Claude from a phone |
-| The three parts of speech (the Sculptor, the Poet, the Athlete) | `wordlists/noun-forms.txt` (the Sculptor's: every word whose ordinary meaning is a noun, by WordNet's tagged-corpus counts, and its plurals — regular, Latin and Greek, irregular), `adjectives.txt` (the Poet's and the Minimalist's: words a player printing them alone would take as describing; its header gives the test and what it leaves out), `verbs.txt`. `wordlists/nouns.txt` is The Binder's: singular, recognisable nouns (any word WordNet's corpus has met as a noun) for him to stack two of, so MUSICWORLD and PENNYECHO. Both noun lists are built by `tools/build-nouns.mjs` from WordNet 3.1 (the `wordnet-db` npm package) |
+| The three parts of speech (the Sculptor, the Poet, the Athlete) | `wordlists/noun-forms.txt` (the Sculptor's: every word whose ordinary meaning is a noun, by WordNet's tagged-corpus counts, and its plurals — regular, Latin and Greek, irregular), `adjectives.txt` (the Poet's and the Minimalist's: words a player printing them alone would call describing without a second thought; its header gives the test) and `adjectives-extra.txt` (the Poet's alone: words with a fair claim to describe that the Minimalist would be unfair to spike, TOP, KEY, MODEL, DEVELOPED), `verbs.txt`. `wordlists/nouns.txt` is The Binder's: singular, recognisable nouns (any word WordNet's corpus has met as a noun) for him to stack two of, so MUSICWORLD and PENNYECHO. Both noun lists are built by `tools/build-nouns.mjs` from WordNet 3.1 (the `wordnet-db` npm package) |
 | The Frontispiece's opening multiplier & growth | `js/constants.js` → `FRONTISPIECE` |
 | The star-crossed lovers — who marries whom, and for how much | `js/constants.js` → `LOVERS` (`pair`, `merged`, `apart`, `united`); the wedding itself is `marryLovers` in `js/state.js` |
 

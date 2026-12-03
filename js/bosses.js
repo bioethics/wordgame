@@ -92,8 +92,9 @@ const OBSCURANTIST_BAND = 500;
 const commonReady = () => themeSize('common') > 0;
 const commonRank  = word => themeRank('common', word);
 
-// The Minimalist reads the adjectives list The Poet is paid from, and declines
-// to judge until it lands for the same reason.
+// The Minimalist reads the unmistakable describing words (adjectives.txt), the
+// core of what The Poet is paid from, and declines to judge until it lands for
+// the same reason.
 const adjectivesReady = () => themeSize('adjectives') > 0;
 
 // The Reviewer's temper, in twentieths. Squaring the roll skews the days good,
@@ -173,8 +174,10 @@ const BOSS_BEHAVIOURS = [
   },
   {
     // The one editor who judges what a word MEANS, not what shape it is. He
-    // reads the same adjectives.txt The Poet is paid from, so the two are exact
-    // opposites (see BOSS_CONFLICTS). That list carries adverbs too, which
+    // reads adjectives.txt, the words a player would call describing without
+    // a second thought, and never the Poet's extras (adjectives-extra.txt:
+    // TOP, KEY, MODEL, DEVELOPED), since a spike is the one place a fair
+    // argument should go the player's way. The list carries adverbs too, which
     // suits him: the advice he is made of never distinguished them.
     id: 'minimalist',
     judge: letters => {
@@ -531,7 +534,7 @@ export const bossById = id => BOSS_DEFS.find(b => b.id === id);
 //
 // TO ADD A PAIR: one line, editor id → the patron ids it inverts.
 export const BOSS_CONFLICTS = {
-  // The Poet is paid ×2 for exactly what The Minimalist spikes.
+  // The Poet is paid ×2 for everything The Minimalist spikes (and more).
   minimalist: ['poet'],
   // Same common.txt read in opposite directions: The Lexicographer pays ×1.5
   // for words absent from the list, The Populist spikes all but its top.

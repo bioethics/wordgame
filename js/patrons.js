@@ -2884,9 +2884,12 @@ const PATRON_BEHAVIOURS = [
     effect({ word, xMult }) { if (readsAsNoun(word)) xMult(2); },
   },
   {
+    // Paid from both describing-word lists: the unmistakable ones The
+    // Minimalist also reads, and the extras (TOP, KEY, MODEL, DEVELOPED) that a
+    // player could fairly argue for but that he would be unfair to spike.
     id: 'poet',
     when: 'score',
-    effect({ word, xMult }) { if (inTheme('adjectives', word)) xMult(2); },
+    effect({ word, xMult }) { if (inTheme('adjectives', word) || inTheme('adjextra', word)) xMult(2); },
   },
   {
     id: 'athlete',

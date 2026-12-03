@@ -43,6 +43,7 @@ import { isExcluded } from '../js/excluded.js';
 export const LIST_FILES = {
   common:     'wordlists/common.txt',
   adjectives: 'wordlists/adjectives.txt',
+  adjextra:   'wordlists/adjectives-extra.txt',
   verbs:      'wordlists/verbs.txt',
   nounforms:  'wordlists/noun-forms.txt',
   spooky:     'wordlists/theme-spooky.txt',
@@ -163,7 +164,7 @@ export const PATRONS = {
   schoolmarm: register('education'),
 
   // The parts of speech: ×2.
-  poet:     { lists: ['adjectives'], effect({ letters, xMult }) { if (inList('adjectives', letters)) xMult(2); } },
+  poet:     { lists: ['adjectives', 'adjextra'], effect({ letters, xMult }) { if (inList('adjectives', letters) || inList('adjextra', letters)) xMult(2); } },
   athlete:  { lists: ['verbs'],      effect({ letters, xMult }) { if (inList('verbs', letters)) xMult(2); } },
   sculptor: { lists: ['nounforms'],  effect({ letters, xMult }) { if (readsAsNoun(letters)) xMult(2); } },
   lexicographer: {

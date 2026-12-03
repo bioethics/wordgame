@@ -1,0 +1,4 @@
+# Adjectives, arguably — the Poet's extras. A word here pays The Poet ×2 just
+# as one on adjectives.txt does, but The Minimalist never spikes it. One entry
+# per line; add or strike freely, nothing else needs changing. A word belongs
+# on one of the two lists, not both.

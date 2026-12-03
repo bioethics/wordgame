@@ -24,6 +24,7 @@ export const THEME_FILES = {
   nouns:      'wordlists/nouns.txt',
   nounforms:  'wordlists/noun-forms.txt',
   adjectives: 'wordlists/adjectives.txt',
+  adjextra:   'wordlists/adjectives-extra.txt',
   verbs:      'wordlists/verbs.txt',
   names:      'wordlists/names.txt',
   borrowed:   'wordlists/names-borrowed.txt',
