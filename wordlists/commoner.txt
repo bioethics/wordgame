@@ -116,6 +116,7 @@ acrobat
 acrobats
 across
 acrylic
+acrylics
 act
 acted
 acting
@@ -314,7 +315,6 @@ airfare
 airfares
 airing
 airline
-airliner
 airlines
 airplane
 airplanes
@@ -590,6 +590,7 @@ aptest
 aqua
 aquarium
 aquariums
+aquas
 aquatic
 arbitrary
 arbitration
@@ -601,7 +602,6 @@ arcades
 arced
 arch
 arched
-archer
 arches
 archest
 arching
@@ -695,7 +695,6 @@ asps
 ass
 assault
 assaulted
-assaulter
 assaulting
 assaults
 assembled
@@ -767,7 +766,6 @@ attachment
 attachments
 attack
 attacked
-attacker
 attacking
 attacks
 attempt
@@ -881,14 +879,13 @@ bachelor
 bachelors
 back
 backed
-backer
 background
-backgrounder
 backgrounds
 backing
 backings
 backs
 backup
+backups
 bacon
 bacteria
 bacterial
@@ -941,7 +938,6 @@ bandwidths
 banes
 bang
 banged
-banger
 banging
 bangs
 bank
@@ -966,7 +962,6 @@ bares
 barest
 bargain
 bargained
-bargainer
 bargaining
 bargains
 baring
@@ -1202,7 +1197,6 @@ bided
 bides
 biding
 bids
-bier
 big
 bigged
 bigger
@@ -1282,7 +1276,6 @@ blading
 blah
 blame
 blamed
-blamer
 blames
 blaming
 blank
@@ -1389,7 +1382,6 @@ bonding
 bonds
 bone
 boned
-boner
 bones
 boning
 bonus
@@ -1468,7 +1460,6 @@ boutique
 boutiques
 bow
 bowed
-bower
 bowing
 bowl
 bowled
@@ -1675,6 +1666,7 @@ bundle
 bundled
 bundles
 bundling
+bunnies
 bunny
 burden
 burdened
@@ -1746,6 +1738,7 @@ buzzes
 buzzing
 by
 bye
+byes
 byte
 bytes
 cab
@@ -1858,7 +1851,6 @@ canons
 cans
 cant
 canted
-canter
 canting
 cants
 canvas
@@ -1910,7 +1902,6 @@ careful
 carefuller
 carefullest
 carefully
-carer
 cares
 cargo
 cargoes
@@ -2005,6 +1996,7 @@ caved
 caves
 caving
 cedar
+cedars
 ceiling
 ceilings
 celebrate
@@ -2130,7 +2122,6 @@ chart
 charted
 charter
 chartered
-charterer
 chartering
 charters
 charting
@@ -2153,7 +2144,6 @@ cheating
 cheats
 check
 checked
-checker
 checking
 checklist
 checklists
@@ -2302,6 +2292,7 @@ cleaning
 cleanings
 cleans
 cleanup
+cleanups
 clear
 clearance
 clearances
@@ -2986,7 +2977,6 @@ costing
 costs
 costume
 costumed
-costumer
 costumes
 costuming
 cottage
@@ -3031,7 +3021,6 @@ couriering
 couriers
 course
 coursed
-courser
 courses
 coursing
 court
@@ -3060,7 +3049,6 @@ coxes
 coxing
 crack
 cracked
-cracker
 cracking
 cracks
 cradle
@@ -3077,7 +3065,6 @@ crapping
 craps
 crash
 crashed
-crasher
 crashes
 crashing
 crazier
@@ -3085,7 +3072,6 @@ craziest
 crazy
 cream
 creamed
-creamer
 creaming
 creams
 create
@@ -3218,7 +3204,6 @@ cute
 cuter
 cutest
 cuts
-cutter
 cutting
 cuttings
 cycle
@@ -3389,7 +3374,6 @@ defensed
 defenses
 defensing
 defensive
-defer
 deferred
 deficit
 deficits
@@ -3500,7 +3484,6 @@ description
 descriptions
 desert
 deserted
-deserter
 deserting
 deserts
 deserve
@@ -3618,7 +3601,6 @@ diesels
 diet
 dietary
 dieted
-dieter
 dieting
 diets
 differ
@@ -3639,7 +3621,6 @@ digest
 digested
 digesting
 digests
-digger
 digging
 digit
 digital
@@ -3652,7 +3633,6 @@ dim
 dimension
 dimensional
 dimensions
-dimer
 dimes
 dimmed
 dimmer
@@ -3730,7 +3710,6 @@ discoing
 discos
 discount
 discounted
-discounter
 discounting
 discounts
 discover
@@ -3804,12 +3783,10 @@ districts
 disturbed
 dive
 dived
-diver
 diverse
 diversities
 diversity
 dives
-divest
 divide
 divided
 dividend
@@ -3856,7 +3833,6 @@ dodged
 dodges
 dodging
 doe
-doer
 does
 dog
 doges
@@ -3922,7 +3898,6 @@ doubting
 doubts
 down
 downed
-downer
 downing
 download
 downloadable
@@ -3964,7 +3939,6 @@ dreaming
 dreams
 dress
 dressed
-dresser
 dresses
 dressing
 drew
@@ -4005,6 +3979,7 @@ drunker
 drunkest
 dry
 dryer
+dryers
 drying
 dual
 duck
@@ -4054,8 +4029,6 @@ earls
 early
 earn
 earned
-earner
-earnest
 earning
 earnings
 earns
@@ -4076,7 +4049,6 @@ easily
 easing
 east
 eastern
-easterner
 easy
 eat
 eating
@@ -4785,7 +4757,6 @@ fees
 feet
 fell
 felled
-feller
 fellest
 felling
 fellow
@@ -4929,7 +4900,6 @@ fitter
 fittest
 fitting
 five
-fiver
 fives
 fix
 fixed
@@ -4946,7 +4916,6 @@ flames
 flaming
 flash
 flashed
-flasher
 flashers
 flashes
 flashest
@@ -4982,14 +4951,12 @@ flexibility
 flexible
 flexing
 flied
-flier
 flies
 fliest
 flight
 flights
 flip
 flipped
-flipper
 flippest
 flipping
 flips
@@ -4999,7 +4966,6 @@ floating
 floats
 flood
 flooded
-flooder
 flooding
 floods
 floor
@@ -5099,7 +5065,6 @@ forecasted
 forecasting
 forecasts
 foreign
-foreigner
 forest
 forested
 foresting
@@ -5211,7 +5176,6 @@ freedoms
 freeing
 freelance
 freelanced
-freelancer
 freelances
 freelancing
 freely
@@ -5230,7 +5194,6 @@ frequencies
 frequency
 frequent
 frequented
-frequenter
 frequentest
 frequenting
 frequently
@@ -5530,7 +5493,6 @@ goat
 goats
 god
 gods
-goer
 goes
 going
 goings
@@ -5575,7 +5537,6 @@ governor
 governors
 grab
 grabbed
-grabber
 grabbing
 grabs
 grace
@@ -5585,7 +5546,6 @@ gracing
 grad
 grade
 graded
-grader
 grades
 grading
 grads
@@ -5693,7 +5653,6 @@ grounds
 groundwater
 group
 grouped
-grouper
 grouping
 groups
 grove
@@ -5825,6 +5784,7 @@ hardest
 hardly
 hardware
 hardwood
+hardwoods
 harm
 harmed
 harmful
@@ -5909,6 +5869,7 @@ heater
 heaters
 heath
 heather
+heathers
 heaths
 heating
 heats
@@ -5974,7 +5935,6 @@ high
 higher
 highest
 highland
-highlander
 highlight
 highlighted
 highlighting
@@ -6048,7 +6008,6 @@ homed
 homeland
 homelands
 homeless
-homer
 homes
 hometown
 hometowns
@@ -6436,6 +6395,7 @@ insertions
 inserts
 inside
 insider
+insiders
 insides
 insight
 insights
@@ -6918,7 +6878,6 @@ lances
 lancing
 land
 landed
-lander
 landing
 landings
 lands
@@ -7034,7 +6993,6 @@ lectures
 lecturing
 led
 lee
-leer
 left
 lefter
 leftest
@@ -7086,7 +7044,6 @@ level
 leveled
 leveling
 levelled
-leveller
 levelling
 levels
 levied
@@ -7151,7 +7108,6 @@ likelihood
 likelihoods
 likely
 likes
-likest
 likewise
 liking
 lime
@@ -7193,14 +7149,12 @@ listings
 lists
 lit
 lite
-liter
 literacy
 literally
 literary
 literature
 literatures
 litigation
-litter
 little
 littler
 littlest
@@ -7249,7 +7203,6 @@ lodging
 lodgings
 log
 logged
-logger
 logging
 logic
 logical
@@ -7263,7 +7216,6 @@ lone
 lonelier
 loneliest
 lonely
-loner
 long
 longed
 longer
@@ -7482,7 +7434,6 @@ marijuana
 marina
 marinas
 marine
-mariner
 marines
 maritime
 mark
@@ -7765,7 +7716,6 @@ miles
 military
 milk
 milked
-milker
 milking
 milks
 mill
@@ -7816,7 +7766,6 @@ minority
 minors
 mint
 minted
-minter
 minting
 mints
 minus
@@ -7862,7 +7811,6 @@ mod
 mode
 model
 modeled
-modeler
 modeling
 modelled
 modelling
@@ -7877,7 +7825,6 @@ moderator
 moderators
 modern
 modes
-modest
 modification
 modifications
 modified
@@ -8014,7 +7961,6 @@ musics
 must
 mustang
 mustangs
-muster
 musts
 mutual
 my
@@ -8199,12 +8145,8 @@ normally
 norms
 north
 northeast
-northeaster
-norther
 northern
-northerner
 northwest
-northwester
 nose
 nosed
 noses
@@ -8243,6 +8185,7 @@ nude
 nudes
 nudest
 nudist
+nudists
 nudity
 nuke
 nuked
@@ -8380,7 +8323,6 @@ oops
 op
 open
 opened
-opener
 openest
 opening
 openings
@@ -8508,7 +8450,6 @@ outreaches
 outreaching
 outs
 outside
-outsider
 outsourcing
 outstanding
 oval
@@ -8551,7 +8492,6 @@ pacing
 pack
 package
 packaged
-packager
 packages
 packaging
 packed
@@ -8623,7 +8563,6 @@ paper
 paperback
 paperbacks
 papered
-paperer
 papering
 papers
 par
@@ -8712,7 +8651,6 @@ passages
 passed
 passenger
 passengers
-passer
 passes
 passing
 passion
@@ -8741,7 +8679,6 @@ patent
 patented
 patenting
 patents
-pater
 pates
 path
 pathologies
@@ -8761,7 +8698,6 @@ patrolling
 patrols
 pats
 patted
-patter
 pattern
 patterned
 patterning
@@ -8774,7 +8710,6 @@ payable
 payday
 paydays
 payed
-payer
 paying
 payment
 payments
@@ -9060,7 +8995,6 @@ plaintiffs
 plan
 plane
 planed
-planer
 planes
 planet
 planets
@@ -9154,7 +9088,6 @@ pointing
 points
 poison
 poisoned
-poisoner
 poisoning
 poisons
 poker
@@ -9201,7 +9134,6 @@ pop
 pope
 popes
 popped
-popper
 popping
 pops
 popular
@@ -9375,7 +9307,6 @@ present
 presentation
 presentations
 presented
-presenter
 presenting
 presently
 presents
@@ -9427,7 +9358,6 @@ primarily
 primary
 prime
 primed
-primer
 primes
 priming
 prince
@@ -9639,6 +9569,7 @@ provision
 provisioned
 provisioning
 provisions
+proxies
 proxy
 psychiatry
 psychological
@@ -9714,9 +9645,7 @@ push
 pushed
 pushes
 pushing
-pussier
 pussies
-pussiest
 pussy
 put
 puts
@@ -9800,7 +9729,6 @@ rabbiting
 rabbits
 race
 raced
-racer
 races
 racial
 racing
@@ -10436,7 +10364,6 @@ retrieving
 retro
 return
 returned
-returner
 returning
 returns
 reunion
@@ -10527,7 +10454,6 @@ ripe
 riper
 ripest
 ripped
-ripper
 ripping
 rips
 rise
@@ -10559,7 +10485,6 @@ robuster
 robustest
 rock
 rocked
-rocker
 rocket
 rocketed
 rocketing
@@ -10602,7 +10527,6 @@ roommates
 rooms
 root
 rooted
-rooter
 rooting
 roots
 rooves
@@ -10678,7 +10602,6 @@ runs
 rural
 rush
 rushed
-rusher
 rushes
 rushing
 sacred
@@ -10731,8 +10654,6 @@ salon
 salons
 salt
 salted
-salter
-saltest
 salting
 salts
 salvation
@@ -10743,7 +10664,6 @@ sambas
 same
 sample
 sampled
-sampler
 samples
 sampling
 samplings
@@ -10858,7 +10778,6 @@ scopes
 scoping
 score
 scored
-scorer
 scores
 scoring
 scout
@@ -10867,7 +10786,6 @@ scouting
 scouts
 scratch
 scratched
-scratcher
 scratches
 scratching
 screen
@@ -10902,7 +10820,6 @@ seal
 sealed
 sealing
 seals
-sear
 search
 searched
 searches
@@ -10921,7 +10838,6 @@ sec
 second
 secondary
 seconded
-seconder
 seconding
 seconds
 secret
@@ -10952,7 +10868,6 @@ security
 see
 seed
 seeded
-seeder
 seeding
 seeds
 seeing
@@ -10966,7 +10881,6 @@ seemed
 seeming
 seems
 seen
-seer
 sees
 segment
 segmented
@@ -10993,6 +10907,7 @@ semiconductor
 semiconductors
 seminar
 seminars
+semis
 senate
 senates
 senator
@@ -11142,7 +11057,6 @@ sheets
 shelf
 shell
 shelled
-sheller
 shelling
 shells
 shelter
@@ -11185,7 +11099,6 @@ shitted
 shitting
 shock
 shocked
-shocker
 shocking
 shocks
 shoe
@@ -11263,7 +11176,6 @@ sights
 sign
 signal
 signaled
-signaler
 signaling
 signalled
 signalling
@@ -11271,7 +11183,6 @@ signals
 signature
 signatures
 signed
-signer
 significance
 significant
 significantly
@@ -11381,7 +11292,6 @@ sky
 skying
 slave
 slaved
-slaver
 slaves
 slaving
 sleep
@@ -11467,7 +11377,6 @@ snakes
 snaking
 snap
 snapped
-snapper
 snapping
 snaps
 snapshot
@@ -11579,17 +11488,12 @@ sources
 sourcing
 south
 southeast
-southeaster
-souther
 southern
-southerner
 southwest
-southwester
 soviet
 spa
 space
 spaced
-spacer
 spaces
 spacing
 spam
@@ -11705,7 +11609,6 @@ spotlighting
 spotlights
 spots
 spotted
-spotter
 spotting
 spouse
 spouses
@@ -11753,7 +11656,6 @@ stadium
 stadiums
 staff
 staffed
-staffer
 staffing
 staffs
 stage
@@ -11778,7 +11680,6 @@ standings
 stands
 star
 stared
-starer
 stares
 staring
 starred
@@ -11795,7 +11696,6 @@ state
 stated
 statement
 statements
-stater
 states
 statewide
 static
@@ -11828,7 +11728,6 @@ stealing
 steals
 steam
 steamed
-steamer
 steaming
 steams
 steel
@@ -11874,7 +11773,6 @@ stomaching
 stomachs
 stone
 stoned
-stoner
 stones
 stoning
 stood
@@ -11935,7 +11833,6 @@ stresses
 stressing
 stretch
 stretched
-stretcher
 stretches
 stretching
 strict
@@ -11954,7 +11851,6 @@ striped
 stripes
 striping
 stripped
-stripper
 stripping
 strips
 stroke
@@ -12149,7 +12045,6 @@ supply
 supplying
 support
 supported
-supporter
 supporters
 supporting
 supports
@@ -12231,13 +12126,11 @@ swim
 swimming
 swims
 swing
-swinger
 swingers
 swinging
 swings
 switch
 switched
-switcher
 switches
 switching
 sword
@@ -12325,7 +12218,6 @@ tans
 tap
 tape
 taped
-taper
 tapes
 taping
 tapped
@@ -12392,6 +12284,7 @@ techno
 technological
 technologies
 technology
+techs
 teddies
 teddy
 tee
@@ -12399,7 +12292,6 @@ teed
 teeing
 teen
 teenage
-teenager
 teens
 tees
 teeth
@@ -12421,10 +12313,8 @@ telling
 tells
 temp
 temped
-temper
 temperature
 temperatures
-tempest
 temping
 template
 templates
@@ -12449,7 +12339,6 @@ tendering
 tenders
 tending
 tends
-tenner
 tennis
 tens
 tension
@@ -12476,7 +12365,6 @@ terracing
 terrain
 terrains
 terrible
-terrier
 territories
 territory
 terror
@@ -12489,7 +12377,6 @@ test
 testament
 testaments
 tested
-tester
 testes
 testimonials
 testimonies
@@ -12762,7 +12649,6 @@ topic
 topics
 topless
 topped
-topper
 topping
 tops
 torture
@@ -13355,7 +13241,6 @@ viewing
 views
 villa
 village
-villager
 villages
 villas
 vintage
@@ -13525,7 +13410,6 @@ washing
 washings
 waste
 wasted
-waster
 wastes
 wasting
 watch
@@ -13585,7 +13469,6 @@ website
 websites
 wed
 wedded
-wedder
 wedding
 weddings
 weds
@@ -13632,7 +13515,6 @@ went
 were
 west
 western
-westerner
 wet
 wets
 wetted
@@ -13844,7 +13726,6 @@ would
 woulds
 wound
 wounded
-wounder
 wounding
 wounds
 wow
@@ -13853,7 +13734,6 @@ wowing
 wows
 wrap
 wrapped
-wrapper
 wrapping
 wraps
 wrestling
@@ -13904,7 +13784,6 @@ yellowing
 yellows
 yen
 yens
-yer
 yes
 yeses
 yesterday

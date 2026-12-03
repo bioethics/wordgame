@@ -23,7 +23,9 @@ const common = read('common.txt');
 const dict = new Set(read('wordlist.txt'));
 const nounForms = new Set(read('noun-forms.txt'));   // the Sculptor's: nouns and their plurals
 const verbs = new Set(read('verbs.txt'));
-const adjs = new Set(read('adjectives.txt'));
+// Both describing-word lists: an extra (SOUND, CLOSE) compares as readily as a
+// core adjective does.
+const adjs = new Set([...read('adjectives.txt'), ...read('adjectives-extra.txt')]);
 
 const CONS = /[^aeiou]$/;
 const doubled = w => (/[^aeiou][aeiou][bdgklmnprtvz]$/.test(w) ? w + w.at(-1) : null);
