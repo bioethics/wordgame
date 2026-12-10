@@ -2201,6 +2201,10 @@ flipchart	a large pad of paper on a stand
 flippy	loose and swinging as you move, as a flippy skirt; also flippant
 flirter	one who flirts
 flirty	playfully suggestive
+flitter	flutter; move with quick, light motions
+flittered	FLITTER: flutter; move with quick, light motions
+flittering	FLITTER: flutter; move with quick, light motions
+flitters	FLITTER: flutter; move with quick, light motions
 flooder	one who or that which floods
 floodwater	water from a flood
 floorwax	a polish for floors

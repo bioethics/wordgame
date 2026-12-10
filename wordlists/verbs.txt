@@ -10800,6 +10800,10 @@ flirts
 flit
 flits
 flitted
+flitter
+flittered
+flittering
+flitters
 flitting
 float
 floated

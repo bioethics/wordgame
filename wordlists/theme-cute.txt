@@ -6288,3 +6288,7 @@ cavorting
 frisk
 frisks
 frisked
+flitter
+flittered
+flittering
+flitters

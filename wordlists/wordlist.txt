@@ -27997,6 +27997,10 @@ flirty
 flit
 flits
 flitted
+flitter
+flittered
+flittering
+flitters
 flitting
 float
 floatation

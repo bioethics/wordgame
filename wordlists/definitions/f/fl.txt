@@ -387,6 +387,10 @@ flirty	playfully suggestive
 flit	move along rapidly and lightly; skim or dart
 flits	FLIT: move along rapidly and lightly; skim or dart
 flitted	FLIT: move along rapidly and lightly; skim or dart
+flitter	flutter; move with quick, light motions
+flittered	FLITTER: flutter; move with quick, light motions
+flittering	FLITTER: flutter; move with quick, light motions
+flitters	FLITTER: flutter; move with quick, light motions
 flitting	FLIT: move along rapidly and lightly; skim or dart
 float	be in motion due to some air or water current
 floatation	the phenomenon of floating (remaining on the surface of a liquid without sinking)
