@@ -276,3 +276,6 @@ vloggers
 vlogs
 webcomic
 webcomics
+
+# Tools
+loupe

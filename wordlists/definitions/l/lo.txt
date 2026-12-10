@@ -426,6 +426,8 @@ lounger	an armchair whose back can be lowered and foot can be raised to allow th
 loungers	LOUNGER: an armchair whose back can be lowered and foot can be raised to allow the sitter to recline in it
 lounges	LOUNGE: sit or recline comfortably
 lounging	LOUNGE: sit or recline comfortably
+loupe	a small magnifying glass, used by jewellers and watchmakers
+loupes	LOUPE: a small magnifying glass, used by jewellers and watchmakers
 louse	wingless usually flattened bloodsucking insect parasitic on warm-blooded animals
 loused	LOUSE: spoiled or ruined
 louses	LOUSE: wingless usually flattened bloodsucking insect parasitic on warm-blooded animals

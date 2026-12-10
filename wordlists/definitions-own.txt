@@ -3548,6 +3548,8 @@ loris	a small slow-moving nocturnal primate
 lorn	forsaken and lonely
 loudhailer	a handheld device that amplifies the voice
 loudmouthed	offensively noisy and boastful
+loupe	a small magnifying glass, used by jewellers and watchmakers
+loupes	LOUPE: a small magnifying glass, used by jewellers and watchmakers
 loused	LOUSE: spoiled or ruined
 lousily	in a very poor way
 lousing	LOUSE: spoiling or ruining

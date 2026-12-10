@@ -5640,3 +5640,5 @@ zoologists
 zoology
 artefact
 artefacts
+loupe
+loupes
