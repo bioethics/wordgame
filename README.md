@@ -2011,7 +2011,10 @@ sort is not its plain twin's equal, so the solver folds which tables mark it
 into its signature (`marks`, beside the Turnkey's `bars`); without that,
 `daily-check` fails 18 times in 200 cases. All but two cases in two years
 held two plain letters of the kind; on those he marks any two single letters.
-The marks show only while he is seated, as the Turnkey's locks do.
+The marks show on any day he is offered, whoever is seated (since 24 December;
+until then only while he was, as the Turnkey's locks do still): they bar
+nothing, and a reader weighing him against the other patron needs to see which
+sorts he wants. A sort can be marked and locked at once.
 
 **The Turnkey** (🔐, the daily's own, 6 November, offered on Sundays; in the
 game too since 16 November, at ×2 for three tiles of the hand, re-locked

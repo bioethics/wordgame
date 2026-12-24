@@ -61,7 +61,7 @@ export const SORT_TEXT = {
   painted: 'Painted from the tube',
   wrapped: { head: 'A draft', body: 'Wrapped by The Redactor: it spells, and scores nothing.' },
   locked: { head: 'Locked', body: 'The Turnkey has locked this sort: it can’t be set.' },
-  glossed: { head: 'Marked', body: 'By The Glossator: ×3 Mult for a word using both marked sorts.' },
+  glossed: { head: 'Marked', body: 'With The Glossator seated, ×3 Mult for a word using both marked sorts.' },
 };
 
 // ─── The table ────────────────────────────────────────────────────────────────

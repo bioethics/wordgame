@@ -1332,6 +1332,8 @@ button.mode-item:hover, button.mode-item:focus-visible { background: rgba(217, 1
   cursor: not-allowed;
 }
 .tile--locked .tile-letter, .tile--locked .tile-pts, .tile--locked .tile-alt { visibility: hidden; }
+/* Marked by the Glossator and locked at once (a Sunday that offers them both). */
+.tile--locked .tile-gloss { color: #e0654f; }
 .tile--locked::after {
   content: '';
   position: absolute;

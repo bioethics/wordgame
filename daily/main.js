@@ -181,8 +181,10 @@ const seatNow = () => (S.deal.day.kind === 'choice' ? S.deal.day.choices[S.seat]
 function syncLocks() {
   const T = tableNow();
   for (const t of S.tiles) t.locked = barred(T, t.id);
-  // The Glossator's marks show while he is seated, as the locks do.
-  for (const t of S.tiles) t.glossed = marked(T, t.id);
+  // The Glossator's marks are his seat's too, but they bar nothing, so they show
+  // on any day he is offered, whoever is seated: a reader weighing him against
+  // the other patron needs to see which sorts he wants.
+  for (const t of S.tiles) t.glossed = S.tables.some(X => marked(X, t.id));
   if (S.result || !T?.bars) return;
   S.words = S.words.map(w => w.filter(id => !barred(T, id)));
   if (S.applied && barred(T, S.applied.id)) S.applied = null;
@@ -932,7 +934,7 @@ function tileLines(t) {
   if (t.painted) out.push({ head: SORT_TEXT.painted });
   if (t.wrapped) out.push(SORT_TEXT.wrapped);
   if (t.glossed) out.unshift(SORT_TEXT.glossed);
-  if (t.locked) return [SORT_TEXT.locked];
+  if (t.locked) return t.glossed ? [SORT_TEXT.locked, SORT_TEXT.glossed] : [SORT_TEXT.locked];
   return out;
 }
 
