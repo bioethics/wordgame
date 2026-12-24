@@ -1498,6 +1498,7 @@ bigger step than the last and a built press has to multiply rather than add:
 | What is inside a wrapped tile | `js/constants.js` → `WRAPPED_CONTENTS`, a flat list rolled evenly — repeat an entry to make it likelier — and `MARK_TRIM` for what a wrapped mark wears |
 | Letters only one patron can hand you | `js/constants.js` → `EXCLUSIVE_LETTERS` (RAT belongs to the Rat Catcher; shop, draft and heap all skip them) |
 | Compost heap size & what you may take a visit | `js/constants.js` → `COMPOST_HEAP_MAX`, `COMPOST_PER_MARKET` |
+| The Descender's Mult per step, in the game and on the daily | `js/constants.js` → `DESCENDER` (`step`, `dailyStep`); the daily's card says its figure in `daily/text.js` |
 | Purple trim step size | `js/constants.js` → `PURPLE_TRIM_STEP` |
 | Nick prices & the resting rule | `js/constants.js` → `NICKS`; the reading itself is pass 2 in `js/scoring.js` |
 | The length multiplier — threshold, base, step, and the milestone copy | `js/constants.js` → `LENGTH_MULT_MIN`, `LENGTH_MULT_BASE`, `LENGTH_MULT_STEP`, `LENGTH_FLOURISHES` |
@@ -1856,7 +1857,7 @@ challenge (`WEEK` in `daily/deal.js`; № 1 is a Friday):
 
 | Day | Case |
 | --- | --- |
-| Sunday | **A choice of two patrons**, from the rich tier (the six registers, the Limner, the Turnkey and the Glossator). Tap a card to seat it (and read it); the readout re-prices the word under whoever is seated. In the results, a word either patron would pay the same carries both their emoji. |
+| Sunday | **A choice of two patrons**, from the rich tier (the six registers, the Limner, the Turnkey, the Glossator and, from № 59, the Descender). Tap a card to seat it (and read it); the readout re-prices the word under whoever is seated. In the results, a word either patron would pay the same carries both their emoji. |
 | Monday, Wednesday | Plain. |
 | Tuesday | **The day's patron**, seated for everyone. |
 | Thursday | **An editor at the desk.** The card carries the day's rule on its face; a word that breaks it is spiked — scored at ×0.2, exactly as at a Deadline, never refused. The card is not a patron's: it is the bench's editor slab (black ink, a red edge, the name in red), and it runs hot while the word in hand would be spiked. |
@@ -2016,6 +2017,40 @@ until then only while he was, as the Turnkey's locks do still): they bar
 nothing, and a reader weighing him against the other patron needs to see which
 sorts he wants. A sort can be marked and locked at once.
 
+**The Descender** (🪂, the game's and the daily's, 24 December, offered on
+Sundays from № 59): +0.1 Mult for each step back through the alphabet from the
+word's first letter to its last. TEAKETTLE falls fifteen, T to E, and is worth
+×2.5; TELETEXT and BALKIEST are worth nothing. A descender is the tail of a g
+or a p. He is the tier's one scale among flat ×3's, and it was the scale that
+needed work: over 728 cases (each seat's best word against every other Sunday
+patron's, a tie counting half, so 50% is level, where the other nine run
+40–64%), paid in *either* direction +0.1 won 71% and +0.2 96%, since he then
+paid on nearly every word, and a reader who thinks of 25 common words did
+better by him still (76%). Paid only forwards, 60%, and the best word ended in
+S on 52% of cases, S being a free letter late in the alphabet. Paid only
+backwards, 45%, and 56% for that reader (the other nine, 39–57%): 41% of the
+words a case can set run backwards, so he can be missed, and an S pays only a
+word that opens on T to Z, so the best word ends in one on 10% of cases, from
+40% with nobody seated. He moves the best word on 63% and is worth ×1.64 on
+it. Every one of 364 cases held a common word of five letters or more that
+falls at least six; the median falls eighteen. Also measured: ×2 at ten apart
+and ×3 at twenty (54%), a cliff where this is a slope; an eighth of the
+distance with no floor (46%, but it cuts what 52% of words score); and Points
+instead of Mult (28% at one a step, 42% at two). On Fridays, among the ×2's, he
+would win 70%.
+
+He pays in tenths, and a tenth folded into Points at his seat and rounded there,
+as the game does it, left the sum on the sheet short of the total or over it on
+70% of his best words. So on the daily his Mult goes in with the word's own
+multipliers and is rounded with them (`exact` in `daily/table.js`), which makes
+him `adapted`; `daily-check` holds his rule to the game's all the same, and his
+sheet to its total. In the campaign he is an uncommon at 7 Coins with a step of
+his own (`DESCENDER` in js/constants.js), so either can be tuned without the
+other: from a plain hand of ten he lifts the best word ×1.59, beside the
+Novelist's ×1.65, and being +Mult he adds to the other adders rather than
+multiplying them. Only A to Z is measured, or a fleuron on the stick would read
+as a fall of thousands.
+
 **The Turnkey** (🔐, the daily's own, 6 November, offered on Sundays; in the
 game too since 16 November, at ×2 for three tiles of the hand, re-locked
 whenever the hand changes, `TURNKEY` in js/constants.js — drawn as on the
@@ -2071,8 +2106,9 @@ between two words to look for:
   him seated is worth ×1.65 the best unseated (the registers ×1.44–1.92).
   Every case in a year held a letter of the band. And since 6 November the
   Turnkey (above): ×3 on every word, for four sorts locked while he is
-  seated. And since 16 November the Glossator (below). The tier is nine, and
-  each is offered on two Sundays in nine.
+  seated. And since 16 November the Glossator (below). And from № 59 the
+  Descender (above). The tier is ten, and each is offered on one Sunday in
+  five.
 - *plain*, on Fridays — ×2 for a word of a given form: The Cartographer
   (vowels in order), The Poet (an adjective or adverb),
   The Yodeller (as many vowels as consonants — made for this, and seated in the
@@ -2401,7 +2437,8 @@ scores thousands of random arrangements from real deals both ways and fails
 on any difference in Points, Mult or total — once with an empty table, then
 again with every patron and every editor in `daily/table.js` seated in the
 game's own state; runs the solver against a naive search with no shortcuts on
-a sample of every case, under each table the day prices words with; checks
+a sample of every case, under each table the day prices words with; holds the
+Descender's rule to the game's, and the sum on his sheet to its total; checks
 the two-word pair search against brute force on a sample of pairs; replays
 every plan the solver reports; and prints a table of what the luck dealt,
 field sizes and solve times. **Run it after any change to the base arithmetic** — a trim's
@@ -2421,6 +2458,13 @@ re-deals every challenge, for when the luck's tuning changes enough that old
 numbers shouldn't keep their old cases. Printed proofs are kept in
 `localStorage` under the salt (`PROOF_STORE`, now `great-work-daily-v6`), so
 a re-dealt case never reopens on an old proof.
+
+A patron can join a choice day without all that (`JOINED` in `daily/deal.js`,
+since 24 December). Every pair of a tier comes round once a lap, so a longer
+roster shuffles every pairing afresh, past ones included; a newcomer is given
+the number they join on, the tier starts a new rotation there, which they open,
+and every challenge before it keeps the pair it had. The date has to be one
+nobody has played yet when it goes live.
 
 ### One site, one front door
 

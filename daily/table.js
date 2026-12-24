@@ -22,6 +22,10 @@
 //   paint(tiles)   — { at, colour } laid before anything is counted (pass ½).
 //   effect(ctx)    — the seat's word-level ruling (pass 4), through
 //                    ctx.addPoints / ctx.addMult / ctx.xMult.
+//   exact: true    — the seat's Mult joins the word's own multipliers instead of
+//                    folding into Points where he sits, and is rounded with
+//                    them, once. For a seat that pays in tenths: folded, the sum
+//                    the sheet shows missed the total on 70% of his best words.
 //   adds           — a tile the patron puts in the case: The Scientist's OLOGY,
 //                    The Counterfeiter's blank. Cast by daily/deal.js.
 //
@@ -33,6 +37,7 @@ import {
   COLOURS, LOVERS, GLOVER_STEP, TYPESETTER_STEP, TWINS_POINTS,
   SERPENT_POINTS, APPRENTICE_LENGTH, APPRENTICE_STEP, CARTOGRAPHER_MULT,
   CARTOGRAPHER_MIN_VOWELS, isMark, EXPECTANTS_BONUS, MEDIEVAL, GLOSSATOR,
+  DESCENDER, descenderMult,
 } from '../js/constants.js';
 import { isExcluded } from '../js/excluded.js';
 
@@ -247,6 +252,18 @@ export const PATRONS = {
       return ({ tiles, xMult }) => {
         if (marks.length === 2 && marks.every(id => tiles.some(t => t.id === id))) xMult(GLOSSATOR.dailyMult);
       };
+    },
+  },
+  // The game's (since 24 December), for the Sunday choice, and the one scale
+  // among its flat ×3's: +0.1 Mult for each step the word falls back through
+  // the alphabet from its first letter to its last. Adapted only in where he is
+  // rounded (`exact`, above); daily-check holds his rule to the game's.
+  descender: {
+    adapted: true,
+    exact: true,
+    effect({ letters, addMult }) {
+      const m = descenderMult(letters, DESCENDER.dailyStep);
+      if (m) addMult(m);
     },
   },
   serpent: {
@@ -519,6 +536,7 @@ export function compileTable(seat, desk, has) {
   return {
     seat, desk, has,
     twins: !!p?.twins,
+    exact: !!p?.exact,
     paint: p?.paint ?? null,
     echo: p?.echo ? (t, i) => p.echo(t, pdata, i) : null,
     tileBonus: p?.tileBonus ?? null,

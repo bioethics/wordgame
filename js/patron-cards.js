@@ -527,6 +527,10 @@ export const PATRON_CARDS = {
     name: 'The Herald', emoji: '📯', rarity: 'uncommon', cost: 6,
     desc: '×2 Mult for words that start and end with the same letter.',
   },
+  descender: {
+    name: 'The Descender', emoji: '🪂', rarity: 'uncommon', cost: 7,
+    desc: '+{DESCENDER_STEP} Mult per step back in the alphabet from first letter to last (T to E is 15).',
+  },
   skald: {
     name: 'The Skald', emoji: '🎵', rarity: 'uncommon', cost: 6,
     desc: '×2 Mult for words starting with the same letter as the last word played.',

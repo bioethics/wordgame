@@ -179,7 +179,7 @@ import {
   SHORTHAIR_MULT, RATCATCHER_MULT, CARTOGRAPHER_MULT, CARTOGRAPHER_MIN_VOWELS,
   medievalExpansions, POSTNOM, GHOST_HIRE, USURER,
   PRINCE, princeMult,
-  WORDLER, GLOSSATOR, TURNKEY,
+  WORDLER, GLOSSATOR, TURNKEY, descenderMult,
   WINNOWER_BONUS, SERPENT_EAT_ODDS, SERPENT_POINTS, lyeBoyMult,
   QUOIN_MULT, GOLDSMITH_POINTS, GOLDSMITH_ODDS, GOLDSMITH_PURSE,
   gardenerRelief, chapelRelief, CHAPEL_BASE,
@@ -1231,6 +1231,22 @@ const PATRON_BEHAVIOURS = [
     when: 'score',
     effect({ word, xMult }) {
       if (word.length >= 3 && word[0] === word[word.length - 1]) xMult(2);
+    },
+  },
+  {
+    // A descender is the part of a letter that hangs below the line, the tail of
+    // a g or a p; this one hangs a word by its first letter and measures the
+    // drop to its last. A scale rather than a condition, so every change of
+    // opening or ending moves it, and additive, so it queues with the other
+    // +Mult seats. He gets on with The Izzard: a Z set for an S opens a word at
+    // the very top of the drop.
+    //
+    // The Daily Proof offers him on Sundays (daily/table.js).
+    id: 'descender',
+    when: 'score',
+    effect({ word, addMult }) {
+      const m = descenderMult(word);
+      if (m) addMult(m);
     },
   },
   {

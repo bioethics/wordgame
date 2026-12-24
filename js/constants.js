@@ -1234,6 +1234,25 @@ export const GLOVER_STEP        = 0.5;
 // A wider net than the ligatures alone, hence the smaller step.
 export const TYPESETTER_STEP    = 0.2;
 
+// The Descender: Mult for every step BACK through the alphabet from a word's
+// first letter to its last. TEAKETTLE falls fifteen, T to E, and is worth
+// ×2.5; TELETEXT ends where it began and is worth nothing. Backwards only: paid
+// both ways he paid on nearly every word, and paid forwards an S on the end (a
+// free letter, late in the alphabet) was half his living. Falling, an S pays
+// only a word that opens on T to Z.
+//
+// Two dials, one rule: `step` is the game's, `dailyStep` the Sunday patron's of
+// the Daily Proof, which is weighed against the rest of his tier (README.md,
+// "The Descender") and should not move because the game's did.
+export const DESCENDER = { step: 0.1, dailyStep: 0.1 };
+// Letters only: a fleuron or a batter on the stick is a character thousands of
+// places past Z, and the readout prices whatever is on the stick.
+export const alphabetFall = word => {
+  const at = ch => (ch >= 'A' && ch <= 'Z' ? ch.charCodeAt(0) : NaN);
+  return Math.max(0, at(word[0]) - at(word[word.length - 1])) || 0;
+};
+export const descenderMult = (word, step = DESCENDER.step) => Math.round(alphabetFall(word) * step * 100) / 100;
+
 // The Expectant Parents' fee for a name.
 export const EXPECTANTS_BONUS   = 15;
 
@@ -1825,6 +1844,7 @@ export const KNOBS = {
   WORDLER_BONUS: WORDLER.bonus,
   WORDLER_LENGTH: WORDLER.length,
   GLOSSATOR_MULT: GLOSSATOR.mult,
+  DESCENDER_STEP: DESCENDER.step,
   TURNKEY_MULT: TURNKEY.mult,
   TURNKEY_LOCKS: TURNKEY.locks,
   USURER_LOAN:    USURER.loan,

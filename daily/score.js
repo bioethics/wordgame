@@ -253,9 +253,16 @@ function core(word, letters, restCurses, T, full) {
       letters, tiles, pairs, has: T.has,
       addPoints(v) { points += v; said?.push({ points: v }); },
       addMult(v)   { pmult += v;  said?.push({ mult: v }); },
-      xMult(v)     { pmult *= v; points = Math.round(points * pmult); pmult = 1; said?.push({ xmult: v }); },
+      xMult(v)     {
+        pmult *= v;
+        if (!T.exact) { points = Math.round(points * pmult); pmult = 1; }
+        said?.push({ xmult: v });
+      },
     });
-    points = Math.round(points * pmult);
+    // An exact seat's Mult goes in with the word's own multipliers, and is
+    // rounded once with them (`exact` in daily/table.js).
+    if (T.exact) mult = round3(mult * pmult);
+    else points = Math.round(points * pmult);
     if (said?.length) seat = said;
   }
 
@@ -272,9 +279,11 @@ function core(word, letters, restCurses, T, full) {
   const total = restCurses ? -CURSED_PENALTY : gross;
   if (!full) return total;
   // What the readout shows. A seat's ×Mult folds into Points in the arithmetic,
-  // but every patron the day can seat pays a whole-number ×Mult (or plain
-  // Points), so it can stand among the stamps instead — Points before it, the
-  // stamps after — and the sum on the sheet still comes out to the penny.
+  // but it can stand among the stamps instead — Points before it, the stamps
+  // after — and the sum on the sheet still comes out to the penny when it is a
+  // whole number, as every choice-day patron's is but the Descender's, or when
+  // the seat is `exact`, as he is. (The Lovers' ×1.5 and the Typesetter's
+  // tenths, held to the game's rounding, can sit a few points off.)
   let seatX = 1, seatPoints = 0;
   for (const st of seat ?? []) {
     if (st.points) seatPoints += st.points;
@@ -284,7 +293,7 @@ function core(word, letters, restCurses, T, full) {
   return {
     points, mult, total, gross, chips, toll, before, seat, spiked, seatX, seatPoints,
     shownPoints: seatX === 1 ? points : before + seatPoints,
-    shownMult: round3(mult * seatX),
+    shownMult: T?.exact ? mult : round3(mult * seatX),
     plainTotal: Math.max(0, Math.round(points * plainMult)),
     perTile: tiles.map((t, i) => ({
       id: t.id, points: contrib[i], nick: gain[i], bonus: bonus?.[i] ?? 0, echo: echo?.[i] ?? 1,

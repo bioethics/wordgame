@@ -341,7 +341,12 @@ export const CHOICE_TIERS = {
   // The Glossator (16 November) marks two plain sorts and pays ×3 for a word
   // that sets both (glossFor, below): over 364 cases his best beats the other
   // Sunday patron's on 57%, level with the Sexton.
-  rich:  ['sexton', 'paramour', 'poppet', 'vulgarian', 'seadog', 'schoolmarm', 'limner', 'turnkey', 'glossator'],
+  // The Descender (from № 59, JOINED below) is the tier's one scale: +0.1 Mult
+  // for each step back through the alphabet from first letter to last. Over 728
+  // cases he wins 45% of his contests, a tie counting half, where the other nine
+  // run 40–64%.
+  rich:  ['sexton', 'paramour', 'poppet', 'vulgarian', 'seadog', 'schoolmarm', 'limner', 'turnkey', 'glossator',
+    'descender'],
   // ×2 for a word of a given form. Four are the daily's own ×2 versions of
   // patrons that pay otherwise in the game (adapted in daily/table.js), and
   // the Herald's and the Antiquary's days are dealt what they read
@@ -351,6 +356,12 @@ export const CHOICE_TIERS = {
   // the Sculptor, at 43%.
   plain: ['herald', 'cartographer', 'poet', 'stammerer', 'yodeller', 'antiquary', 'commoner'],
 };
+// Who joined a tier after № 1, and the challenge they joined on. Every pair of a
+// tier comes round once a lap, so one more patron reshuffles the lot: from the
+// day a newcomer joins the tier starts a fresh rotation, which they open, and
+// every challenge before it keeps the pair it had. (The Glossator, and everyone
+// before him, joined by a new DEAL_SALT instead, which deals every day again.)
+export const JOINED = { descender: 59 };   // Sunday 3 January 2027
 // Each bites: the best word unseated is spiked on a quarter to all of cases,
 // and the best word under them is a different one on two-fifths or more —
 // but for the Eeeditor (6 November), whose four E's mostly shape the case:
@@ -377,8 +388,9 @@ export const weekdayOf = n => new Date(EPOCH + (n - 1) * 864e5).getUTCDay();
 // turn of any day that fell before № 1 in its week).
 const turnOf = n => Math.floor((n - 1) / 7);
 
-// The k-th turn of a roster: shuffled afresh for each lap, by a seed.
-function turn(list, k, key) {
+// The k-th turn of a roster: shuffled afresh for each lap, by a seed. `opens`,
+// when given, says who goes first in the first lap.
+function turn(list, k, key, opens = null) {
   const lap = Math.floor(k / list.length);
   const rng = rngFor(`${DEAL_SALT}:${key}:${lap}`);
   const order = [...list];
@@ -386,6 +398,8 @@ function turn(list, k, key) {
     const j = Math.floor(rng() * (i + 1));
     [order[i], order[j]] = [order[j], order[i]];
   }
+  const first = opens && !lap ? order.findIndex(opens) : 0;
+  if (first > 0) order.unshift(...order.splice(first, 1));
   return order[k % list.length];
 }
 
@@ -404,9 +418,14 @@ export function dayOf(n) {
     const tier = friday ? 'plain' : 'rich';
     // Every pair of the tier once a lap, in a shuffled order, as the forced
     // patrons rotate: no pair comes round again until all the others have.
-    const pool = CHOICE_TIERS[tier];
+    const since = id => JOINED[id] ?? 1;
+    const pool = CHOICE_TIERS[tier].filter(id => since(id) <= n);
     const pairs = pool.flatMap((a, i) => pool.slice(i + 1).map(b => [a, b]));
-    return { kind, tier, ids: turn(pairs, w, `choice:${tier}`) };
+    // The rotation in force: from № 1, or from the last newcomer's first day.
+    const from = Math.max(...pool.map(since));
+    if (from === 1) return { kind, tier, ids: turn(pairs, w, `choice:${tier}`) };
+    return { kind, tier, ids: turn(pairs, w - turnOf(from), `choice:${tier}:${from}`,
+      pair => pair.some(id => since(id) === from)) };
   }
   return { kind };
 }

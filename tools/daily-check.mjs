@@ -27,7 +27,7 @@ const { adoptExclusions, isExcluded } = await imp('js/excluded.js');
 const { DICT } = await imp('js/dict.js');
 const { computeScore } = await imp('js/scoring.js');
 const { state } = await imp('js/state.js');
-const { isMark, MEDIEVAL, makeTileTemplate } = await imp('js/constants.js');
+const { isMark, MEDIEVAL, makeTileTemplate, DESCENDER } = await imp('js/constants.js');
 const S = await imp('daily/score.js');
 const { dealChallenge, OMENS } = await imp('daily/deal.js');
 const TB = await imp('daily/table.js');
@@ -161,6 +161,38 @@ for (const { seat, desk } of seatings) {
 }
 state.patrons = []; state.boss = null;
 console.log(`seated: ${seatedCompared} arrangements under ${seatings.length} seatings compared with computeScore (${adapted.length} adapted for the daily, not compared: ${adapted.join(', ')})`);
+
+// The Descender is the game's rule rounded once, with the word's multipliers,
+// where the game rounds him into Points at his seat (`exact` in daily/table.js).
+// So three things are held instead of an equal total: his fall is the game's,
+// step for step; the sum on the sheet is the total, always; and the total is
+// the game's to within that one rounding, half a Point of it either way.
+{
+  const T = TB.compileTable({ id: 'descender', data: {} }, null, has);
+  state.patrons = [{ id: 'descender', uid: 1, data: {} }];
+  state.ghosts = []; state.boss = null;
+  let compared = 0, paid = 0;
+  for (let n = from; n <= to; n++) {
+    const deal = dealChallenge(n, PLAIN);
+    for (let k = 0; k < 120; k++) {
+      const order = shuffled(deal.tiles.map(t => ({ ...t, activeVariant: t.letterType === 'dual' && rand() < 0.5 ? 1 : 0 })));
+      const word = order.slice(0, 1 + Math.floor(rand() * 12));
+      const rest = order.filter(t => !word.includes(t));
+      state.rack = rest;
+      const theirs = computeScore(word);
+      const ours = S.scoreWord(word, rest, has, T);
+      const told = theirs.patronSteps.reduce((a, s) => a + (s.mult ?? 0), 0);
+      compared++; if (ours.seat) paid++;
+      if (Math.abs(told / DESCENDER.step - (ours.seatX - 1) / DESCENDER.dailyStep) > 1e-6) fail(`descender №${n} ${ours.set}: game +${told}, daily ×${ours.seatX}`);
+      if (Math.round(ours.shownPoints * ours.shownMult) !== ours.gross) fail(`descender №${n} ${ours.set}: the sheet says ${ours.shownPoints}×${ours.shownMult}, the total ${ours.gross}`);
+      if (DESCENDER.step === DESCENDER.dailyStep && Math.abs(theirs.total - ours.total) > theirs.mult / 2 + 1) {
+        fail(`descender №${n} ${ours.set}: game ${theirs.total}, daily ${ours.total}`);
+      }
+    }
+  }
+  state.patrons = [];
+  console.log(`the Descender: ${compared} arrangements (${paid} paid), his fall the game's and his sheet adding up`);
+}
 
 // The Expectant Parents pay on names, which a random setting almost never
 // spells: so score real names — in the dictionary and out of it — under both.
