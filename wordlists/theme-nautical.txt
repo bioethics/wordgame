@@ -5191,6 +5191,7 @@ weir
 weird
 weirs
 west
+westering
 westerlies
 westerly
 westing
