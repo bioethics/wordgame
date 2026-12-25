@@ -7034,6 +7034,7 @@ wendigo	a flesh-eating spirit in Algonquian legend
 werewolfish	like a werewolf
 werewolves	WEREWOLF: a person who turns into a wolf
 wert	were, in old-fashioned speech
+westering	moving or sinking towards the west, as the sun does
 westing	distance travelled westward
 wetsuit	a close-fitting rubber suit worn for diving
 wetware	the human brain

@@ -433,7 +433,7 @@ export const PATRON_CARDS = {
   },
   twins: {
     name: 'The Twins', emoji: '👯', rarity: 'common', cost: 4,
-    desc: 'Each double letter (LL, OO…) scores +{TWINS_POINTS} Points, and its second tile copies the first.',
+    desc: 'Each double letter (LL, OO…) scores +{TWINS_POINTS} Points. The second tile becomes a copy of the first, paint, trim and all, for good.',
   },
   silentknight: {
     name: 'The Silent Knight', emoji: '\u2694\ufe0f', rarity: 'rare', cost: 8, guild: 'azure',

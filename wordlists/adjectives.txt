@@ -15187,6 +15187,7 @@ wellborn
 welsh
 west
 westbound
+westering
 westerly
 western
 westerner

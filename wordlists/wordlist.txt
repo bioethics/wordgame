@@ -81785,6 +81785,7 @@ werewolves
 wert
 west
 westbound
+westering
 westerlies
 westerly
 western

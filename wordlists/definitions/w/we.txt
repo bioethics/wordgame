@@ -307,6 +307,7 @@ werewolves	WEREWOLF: a person who turns into a wolf
 wert	were, in old-fashioned speech
 west	the countries of (originally) Europe and (now including) North America and South America
 westbound	moving toward the west
+westering	moving or sinking towards the west, as the sun does
 westerlies	WESTERLY: toward the west
 westerly	toward the west
 western	relating to or characteristic of the western parts of the world or the West as opposed to the eastern or oriental parts

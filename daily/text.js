@@ -106,7 +106,7 @@ export const PATRON_TEXT = {
   cartographer:  '×2 Mult when the word’s vowels (2+) run in alphabetical order, none repeated.',
   herald:        '×2 Mult for words whose first letter appears again.',
   serpent:       'Each S scores +3 Points. ×2 Mult for words ending in S.',
-  twins:         'Each double letter (LL, OO…) scores +5 Points, and its second sort copies the first.',
+  twins:         'Each double letter (LL, OO…) scores +5 Points. The second sort becomes a copy of the first, paint, trim and all.',
   monogrammist:  'Each {0} prints twice: Points, trim and paint.',
   limner:        '×3 Mult for words beginning with {0}.',
   turnkey:       '×3 Mult. Four sorts in the case are locked.',
