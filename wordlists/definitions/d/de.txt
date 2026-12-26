@@ -28,6 +28,10 @@ deadheading	DEADHEAD: remove withered flowers from a plant
 deadheads	DEADHEAD: a nonenterprising person who is not paying his way
 deadlier	DEADLY: causing or capable of causing death
 deadliest	DEADLY: causing or capable of causing death
+deadlift	lift a weight from the floor to hip height; the lift itself
+deadlifted	DEADLIFT: lift a weight from the floor to hip height; the lift itself
+deadlifting	DEADLIFT: lift a weight from the floor to hip height; the lift itself
+deadlifts	DEADLIFT: lift a weight from the floor to hip height; the lift itself
 deadlight	a strong shutter over a ship's porthole that is closed in stormy weather
 deadlily	in a deadly way
 deadline	the point in time at which something must be completed
@@ -205,6 +209,16 @@ decapitating	DECAPITATE: cut the head of
 decapitation	execution by cutting off the victim's head
 decapitations	DECAPITATION: execution by cutting off the victim's head
 decapod	crustaceans characteristically having five pairs of locomotor appendages each joined to a segment of the thorax
+decarbonisation	the reduction of carbon emissions
+decarbonise	reduce the carbon emissions of
+decarbonised	DECARBONISE: reduce the carbon emissions of
+decarbonises	DECARBONISE: reduce the carbon emissions of
+decarbonising	DECARBONISE: reduce the carbon emissions of
+decarbonization	the reduction of carbon emissions
+decarbonize	reduce the carbon emissions of
+decarbonized	DECARBONIZE: reduce the carbon emissions of
+decarbonizes	DECARBONIZE: reduce the carbon emissions of
+decarbonizing	DECARBONIZE: reduce the carbon emissions of
 decathlete	an athlete who competes in ten events
 decathletes	DECATHLETE: an athlete who competes in ten events
 decathlon	an athletic contest consisting of ten different events
@@ -575,6 +589,10 @@ defender	a person who cares for persons or property
 defenders	DEFENDER: a person who cares for persons or property
 defending	DEFEND: argue or speak in defense of
 defends	DEFEND: argue or speak in defense of
+defenestrate	throw through or out of the window
+defenestrated	DEFENESTRATE: throw through or out of the window
+defenestrates	DEFENESTRATE: throw through or out of the window
+defenestrating	DEFENESTRATE: throw through or out of the window
 defenestration	the act of throwing someone or something out of a window
 defenestrations	DEFENESTRATION: the act of throwing someone or something out of a window
 defense	military action or resources protecting a country against potential enemies
@@ -717,6 +735,10 @@ deftest	DEFT: skillful in physical movements; especially of the hands
 deftly	with dexterity; in a dexterous manner
 deftness	skillful performance or ability without difficulty
 defunct	no longer in force or use; inactive
+defund	stop paying for
+defunded	DEFUND: stop paying for
+defunding	DEFUND: stop paying for
+defunds	DEFUND: stop paying for
 defuse	remove the triggering device from
 defused	DEFUSE: remove the triggering device from
 defuses	DEFUSE: remove the triggering device from
@@ -873,6 +895,10 @@ deliriously	as if in a delirium
 delirium	state of violent mental agitation
 deliriums	DELIRIUM: state of violent mental agitation
 delis	DELI: a shop selling ready-to-eat food products
+delist	remove from a list, especially of shares or products
+delisted	DELIST: remove from a list, especially of shares or products
+delisting	DELIST: remove from a list, especially of shares or products
+delists	DELIST: remove from a list, especially of shares or products
 deliver	deliver (a speech, oration, or idea)
 deliverable	something that can be provided as the product of development
 deliverables	DELIVERABLE: something that can be provided as the product of development

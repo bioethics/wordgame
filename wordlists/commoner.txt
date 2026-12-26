@@ -4018,8 +4018,11 @@ due
 duke
 dukes
 dumb
+dumbed
 dumber
 dumbest
+dumbing
+dumbs
 dump
 dumped
 dumping
@@ -5130,6 +5133,7 @@ formatting
 formed
 former
 formerly
+formes
 forming
 forms
 formula
@@ -7631,6 +7635,7 @@ meditation
 meditations
 medium
 mediums
+meds
 meet
 meeting
 meetings

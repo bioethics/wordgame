@@ -1,4 +1,5 @@
 by	so as to pass a given point
+bycatch	unwanted marine creatures that are caught in the nets while fishing for another species
 bye	a farewell remark
 byelaw	a local rule
 byelaws	BYELAW: a local rule

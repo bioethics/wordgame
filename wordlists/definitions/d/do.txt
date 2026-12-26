@@ -71,6 +71,8 @@ doddering	mentally or physically infirm with age
 dodders	DODDER: walk unsteadily
 doddery	mentally or physically infirm with age
 doddle	an easy task
+dodecahedron	any polyhedron having twelve plane faces
+dodecahedrons	DODECAHEDRON: any polyhedron having twelve plane faces
 dodge	make a sudden movement in a new direction so as to avoid
 dodgeball	a game in which players throw a ball to hit others
 dodged	DODGE: make a sudden movement in a new direction so as to avoid
@@ -251,6 +253,8 @@ donating	DONATE: give to a charity or good cause
 donation	a voluntary gift (as of money or service or ideas) made to some worthwhile cause
 donations	DONATION: a voluntary gift (as of money or service or ideas) made to some worthwhile cause
 done	having finished or arrived at completion
+doner	spiced meat cooked on a turning spit and served in bread
+doners	DONER: spiced meat cooked on a turning spit and served in bread
 dongas	DONGA: a dry gully
 dongle	an electronic device that must be attached to a computer in order for it to use protected software
 dongles	DONGLE: an electronic device that must be attached to a computer in order for it to use protected software
@@ -268,6 +272,8 @@ donors	DONOR: person who makes a gift of property
 dons	DON: a Spanish gentleman or nobleman
 donut	a small ring-shaped friedcake
 donuts	DONUT: a small ring-shaped friedcake
+doobie	a cannabis cigarette
+doobies	DOOBIE: a cannabis cigarette
 doodad	something unspecified whose name is either forgotten or not known
 doodads	DOODAD: something unspecified whose name is either forgotten or not known
 doodah	a thing whose name is forgotten
@@ -287,6 +293,8 @@ doohickeys	DOOHICKEY: something unspecified whose name is either forgotten or no
 doolally	crazy
 doom	an unpleasant or disastrous destiny
 doomed	people who are destined to die soon
+doomer	someone convinced that disaster is coming
+doomers	DOOMER: someone convinced that disaster is coming
 dooming	DOOM: an unpleasant or disastrous destiny
 dooms	DOOM: an unpleasant or disastrous destiny
 doomsayer	one who predicts disaster
@@ -407,6 +415,7 @@ doubles	DOUBLE: increase twofold
 doublespeak	any language that pretends to communicate but actually does not
 doublet	a man's close-fitting jacket; worn during the Renaissance
 doubletalk	deliberately confusing speech
+doublethink	believing two contradictory ideas at the same time
 doubleton	a pair of playing cards that are the only cards in their suit in the hand dealt to a player
 doubletons	DOUBLETON: a pair of playing cards that are the only cards in their suit in the hand dealt to a player
 doubletree	a crossbar on a wagon or carriage to which two whiffletrees are attached in order to harness two horses abreast
@@ -428,8 +437,11 @@ doubtless	without doubt; certainly
 doubtlessly	without doubt; certainly
 doubts	DOUBT: the state of being unsure of something
 douche	direct a spray of water into a bodily cavity, for cleaning
+douchebag	an obnoxious person
+douchebags	DOUCHEBAG: an obnoxious person
 douched	DOUCHE: direct a spray of water into a bodily cavity, for cleaning
 douches	DOUCHE: direct a spray of water into a bodily cavity, for cleaning
+douchey	obnoxious
 douching	DOUCHE: direct a spray of water into a bodily cavity, for cleaning
 dough	a flour mixture stiff enough to knead or roll
 doughboy	an American infantryman in World War I
@@ -503,6 +515,8 @@ downiest	DOWNY: like down or as soft as down
 downing	DOWN: being or moving lower in position or less in some value
 downlighter	a light fitting recessed in a ceiling
 downlighters	DOWNLIGHTER: a light fitting recessed in a ceiling
+downlink	a signal sent down from a satellite
+downlinks	DOWNLINK: a signal sent down from a satellite
 download	transfer a file or program from a central computer to a smaller computer or to a computer at a remote location
 downloadable	able to be copied from the internet
 downloaded	DOWNLOAD: transfer a file or program from a central computer to a smaller computer or to a computer at a remote location

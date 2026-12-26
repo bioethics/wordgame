@@ -29,6 +29,8 @@ abates	ABATE: make less active or intense
 abating	ABATE: make less active or intense
 abattoir	a building where animals are butchered
 abattoirs	ABATTOIR: a building where animals are butchered
+abaya	a loose black robe from head to toe; traditionally worn by Muslim women
+abayas	ABAYA: a loose black robe from head to toe; traditionally worn by Muslim women
 abbess	the superior of a group of nuns
 abbesses	ABBESS: the superior of a group of nuns
 abbey	a church associated with a monastery or convent
@@ -109,6 +111,7 @@ ablative	the case indicating the agent in passive sentences or the instrument or
 ablatives	ABLATIVE: the case indicating the agent in passive sentences or the instrument or manner or place of the action described by the verb
 ablaze	keenly excited (especially sexually) or indicating excitement
 able	(usually followed by `to') having the necessary means or skill or know-how or authority to do something
+abled	not disabled
 ableism	discrimination in favor of the able-bodied
 ableist	discriminating against people with disabilities
 abler	ABLE: (usually followed by `to') having the necessary means or skill or know-how or authority to do something

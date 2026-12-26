@@ -41,6 +41,8 @@ necessitating	NECESSITATE: require as useful, just, or proper
 necessities	NECESSITY: the condition of being essential or indispensable
 necessity	the condition of being essential or indispensable
 neck	the part of an organism (human or animal) that connects the head to the rest of the body
+neckbeard	a beard on the neck but not the chin; an unkempt man who lives online
+neckbeards	NECKBEARD: a beard on the neck but not the chin; an unkempt man who lives online
 necked	NECK: the part of an organism (human or animal) that connects the head to the rest of the body
 neckerchief	a kerchief worn around the neck
 neckerchiefs	NECKERCHIEF: a kerchief worn around the neck
@@ -55,6 +57,7 @@ necklines	NECKLINE: the line formed by the edge of a garment around the neck
 necks	NECK: the part of an organism (human or animal) that connects the head to the rest of the body
 necktie	neckwear consisting of a long narrow piece of material worn (mostly by men) under a collar and tied in knot at the front
 neckties	NECKTIE: neckwear consisting of a long narrow piece of material worn (mostly by men) under a collar and tied in knot at the front
+neckwear	articles of clothing worn about the neck
 necrological	relating to death notices
 necrologist	a writer of obituaries
 necrologists	NECROLOGIST: a writer of obituaries
@@ -150,6 +153,8 @@ negotiation	a discussion intended to produce an agreement
 negotiations	NEGOTIATION: a discussion intended to produce an agreement
 negotiator	someone who negotiates (confers with others in order to reach a settlement)
 negotiators	NEGOTIATOR: someone who negotiates (confers with others in order to reach a settlement)
+negroni	a cocktail of gin, vermouth and Campari
+negronis	NEGRONI: a cocktail of gin, vermouth and Campari
 neigh	the characteristic sounds made by a horse
 neighbor	a person who lives (or is located) near another
 neighbored	NEIGHBOR: a person who lives (or is located) near another
@@ -251,6 +256,8 @@ nestlings	NESTLING: young bird not yet fledged
 nests	NEST: a structure in which animals lay eggs or give birth to their young
 net	a computer network consisting of a worldwide network of computer networks that use the TCP/IP network protocols to facilitate data transmission and exchange
 netball	a team game that resembles basketball; a soccer ball is to be thrown so that it passes through a ring on the top of a post
+netballer	someone who plays netball
+netballers	NETBALLER: someone who plays netball
 netbook	a small, cheap laptop computer
 netbooks	NETBOOK: a small, cheap laptop computer
 nethead	an enthusiastic internet user
@@ -290,6 +297,9 @@ neurobiological	of or relating to the biological study of the nervous system
 neurobiologist	a specialist in neurobiology
 neurobiologists	NEUROBIOLOGIST: a specialist in neurobiology
 neurobiology	the branch of biology that deals with the anatomy and physiology and pathology of the nervous system
+neurodivergent	having a brain that works differently from most, as in autism
+neurodiverse	including people whose brains work in different ways
+neurodiversity	the range of ways in which people's brains work
 neuroendocrinological	relating to the nervous and hormone systems
 neuroendocrinologist	a specialist in the nervous and hormone systems
 neuroendocrinologists	NEUROENDOCRINOLOGIST: a specialist in the nervous and hormone systems
@@ -342,8 +352,12 @@ neurotic	characteristic of or affected by neurosis
 neurotically	in a neurotic manner
 neuroticism	a mental or personality disturbance not attributable to any known neurological or organic dysfunction
 neurotics	NEUROTIC: characteristic of or affected by neurosis
+neurotoxic	poisonous to nerves or nerve cells
+neurotoxin	any toxin that affects neural tissues
+neurotoxins	NEUROTOXIN: any toxin that affects neural tissues
 neurotransmitter	a neurochemical that transmits nerve impulses across a synapse
 neurotransmitters	NEUROTRANSMITTER: a neurochemical that transmits nerve impulses across a synapse
+neurotypical	not autistic or otherwise neurodivergent
 neuter	a gender that refers chiefly (but not exclusively) to inanimate objects (neither masculine nor feminine)
 neutered	NEUTER: a gender that refers chiefly (but not exclusively) to inanimate objects (neither masculine nor feminine)
 neutering	NEUTER: a gender that refers chiefly (but not exclusively) to inanimate objects (neither masculine nor feminine)

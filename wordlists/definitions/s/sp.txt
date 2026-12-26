@@ -49,8 +49,11 @@ spammed	SPAM: unwanted e-mail (usually of a commercial nature sent out in bulk)
 spammer	someone who sends unwanted email (often in bulk)
 spammers	SPAMMER: someone who sends unwanted email (often in bulk)
 spamming	SPAM: unwanted e-mail (usually of a commercial nature sent out in bulk)
+spammy	like spam
 spams	SPAM: unwanted e-mail (usually of a commercial nature sent out in bulk)
 span	the complete duration of something
+spanakopita	a Greek pie of spinach and feta
+spanakopitas	SPANAKOPITA: a Greek pie of spinach and feta
 spandex	an elastic synthetic fabric
 spangle	adornment consisting of a small piece of shiny material used to decorate clothing
 spangled	covered with beads or jewels or sequins
@@ -76,6 +79,7 @@ spared	SPARE: refrain from harming
 sparely	in a spare way
 spareness	the property of having little body fat
 sparer	SPARE: refrain from harming
+sparerib	a cut of pork ribs with much of the meat trimmed off
 spareribs	cut of pork from the rib section with most of the meat trimmed off
 spares	SPARE: refrain from harming
 sparest	SPARE: refrain from harming
@@ -294,6 +298,10 @@ speedily	with speed
 speeding	SPEED: move hurridly
 speedometer	a meter fixed to a vehicle that measures and displays its speed
 speedometers	SPEEDOMETER: a meter fixed to a vehicle that measures and displays its speed
+speedrun	a playing of a video game as fast as possible; to do this
+speedrunner	someone who plays video games as fast as possible
+speedrunners	SPEEDRUNNER: someone who plays video games as fast as possible
+speedruns	SPEEDRUN: a playing of a video game as fast as possible; to do this
 speeds	SPEED: move hurridly
 speedster	a fast driver or fast vehicle
 speedsters	SPEEDSTER: a fast driver or fast vehicle
@@ -446,6 +454,7 @@ spinet	a small and compactly built upright piano
 spinets	SPINET: a small and compactly built upright piano
 spinier	SPINY: having spines
 spiniest	SPINY: having spines
+spinifex	a spiny grass of the Australian desert
 spinnaker	a large and usually triangular headsail; carried by a yacht as a headsail when running before the wind
 spinnakers	SPINNAKER: a large and usually triangular headsail; carried by a yacht as a headsail when running before the wind
 spinner	SPIN: revolve quickly and repeatedly around one's own axis
@@ -455,6 +464,7 @@ spinneys	SPINNEY: a copse that shelters game
 spinning	SPIN: revolve quickly and repeatedly around one's own axis
 spinoff	a product derived from an earlier one
 spinoffs	SPINOFF: a product derived from an earlier one
+spinosaurus	a huge meat-eating dinosaur with a sail on its back
 spins	SPIN: revolve quickly and repeatedly around one's own axis
 spinster	an elderly unmarried woman
 spinsterhood	the state of being a spinster (usually an elderly unmarried woman)
@@ -839,6 +849,12 @@ sprucer	SPRUCE: any coniferous tree of the genus Picea
 spruces	SPRUCE: any coniferous tree of the genus Picea
 sprucest	SPRUCE: any coniferous tree of the genus Picea
 sprucing	SPRUCE: any coniferous tree of the genus Picea
+spruik	promote or advertise loudly in public
+spruiked	SPRUIK: promote or advertise loudly in public
+spruiker	someone who loudly promotes a thing to passers-by
+spruikers	SPRUIKER: someone who loudly promotes a thing to passers-by
+spruiking	SPRUIK: promote or advertise loudly in public
+spruiks	SPRUIK: promote or advertise loudly in public
 sprung	SPRING: the season of growth
 spry	moving quickly and lightly
 spryer	SPRY: moving quickly and lightly
@@ -877,6 +893,8 @@ spurt	gush forth in a sudden stream or jet
 spurted	SPURT: gush forth in a sudden stream or jet
 spurting	propelled violently in a usually narrow stream
 spurts	SPURT: gush forth in a sudden stream or jet
+sputnik	a Russian artificial satellite
+sputniks	SPUTNIK: a Russian artificial satellite
 sputter	make an explosive sound
 sputtered	SPUTTER: make an explosive sound
 sputterer	a person who sputters

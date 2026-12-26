@@ -36,5 +36,6 @@ oxygenating	OXYGENATE: impregnate, combine, or supply with oxygen
 oxygenation	the process of providing or combining or treating with oxygen
 oxymora	OXYMORON: a phrase combining contradictory terms
 oxymoron	conjoining contradictory terms (as in `deafening silence')
+oxymoronic	contradicting itself, as a deafening silence does
 oxymorons	OXYMORON: conjoining contradictory terms (as in `deafening silence')
 oxytocin	hormone secreted by the posterior pituitary gland (trade name Pitocin); stimulates contractions of the uterus and ejection of milk

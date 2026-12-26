@@ -17,6 +17,8 @@ babied	BABY: treat as if helpless
 babier	one who babies
 babies	BABY: a very young child (birth to 1 year) who has not yet begun to walk or talk
 babiest	BABY: most babyish
+babka	a coffee cake flavored with orange rind and raisins and almonds
+babkas	BABKA: a coffee cake flavored with orange rind and raisins and almonds
 baboon	large terrestrial monkeys having doglike muzzles
 baboons	BABOON: large terrestrial monkeys having doglike muzzles
 babushka	a woman's headscarf folded into a triangle and tied under the chin; worn by Russian peasant women
@@ -42,6 +44,7 @@ bacchanalian	used of riotously drunken merrymaking
 bacchanalians	BACCHANALIAN: a person who takes part in drunken revelry
 bacchanals	BACCHANAL: a wild gathering involving excessive drinking and promiscuity
 baccy	leaves of the tobacco plant dried and prepared for smoking or ingestion
+bachata	a romantic dance and music from the Dominican Republic
 bachelor	a man who has never been married
 bachelorette	a young unmarried woman who lives alone
 bachelorettes	BACHELORETTE: a young unmarried woman who lives alone
@@ -122,6 +125,8 @@ backlash	an adverse reaction to some political or social occurrence
 backlashes	BACKLASH: an adverse reaction to some political or social occurrence
 backless	lacking a back
 backlight	light placed behind a subject
+backline	the players at the back of a team; the amplifiers behind a band
+backlines	BACKLINE: the players at the back of a team; the amplifiers behind a band
 backlist	a publisher's older books still in print
 backlists	BACKLIST: a publisher's older books still in print
 backlit	BACKLIGHT: lit from behind
@@ -304,6 +309,7 @@ baits	BAIT: anything that serves as an enticement
 baize	a bright green fabric napped to resemble felt; used to cover gaming tables
 bake	cook and make edible by putting in a hot oven
 baked	dried out by heat or excessive exposure to sunlight
+bakelite	a thermosetting plastic used as electric insulators and for making plastic ware and telephone receivers etc.
 baker	someone who bakes bread or cake
 bakeries	BAKERY: a workplace where baked goods (breads and cakes and pastries) are produced or sold
 bakers	BAKER: someone who bakes bread or cake
@@ -488,6 +494,8 @@ bandleader	the leader of a dance band
 bandleaders	BANDLEADER: the leader of a dance band
 bandmaster	the conductor of a band
 bandmasters	BANDMASTER: the conductor of a band
+bandmate	another member of the same band
+bandmates	BANDMATE: another member of the same band
 bandoleer	a broad cartridge belt worn over the shoulder by soldiers
 bandoleers	BANDOLEER: a broad cartridge belt worn over the shoulder by soldiers
 bandolier	a broad cartridge belt worn over the shoulder by soldiers
@@ -555,6 +563,8 @@ bankrupted	BANKRUPT: reduce to bankruptcy
 bankrupting	BANKRUPT: reduce to bankruptcy
 bankrupts	BANKRUPT: reduce to bankruptcy
 banks	BANK: sloping land (especially the slope beside a body of water)
+banksia	an Australian tree or shrub with flowers in dense spikes
+banksias	BANKSIA: an Australian tree or shrub with flowers in dense spikes
 banned	BAN: forbid the public distribution of ( a movie or a newspaper)
 banner	long strip of cloth or paper used for decoration or advertising
 banners	BANNER: long strip of cloth or paper used for decoration or advertising
@@ -699,6 +709,7 @@ barhop	go from bar to bar
 barhopped	BARHOP: go from bar to bar
 barhopping	BARHOP: go from bar to bar
 barhops	BARHOP: go from bar to bar
+bariatric	to do with the treatment of obesity
 baring	BAR: a room or establishment where alcoholic drinks are served over a counter
 barista	a person who makes and serves coffee
 baristas	BARISTA: a person who makes and serves coffee
@@ -958,6 +969,7 @@ batmen	BATMAN: an orderly assigned to serve a British military officer
 baton	a thin tapered rod used by a conductor to lead an orchestra or choir
 batons	BATON: a thin tapered rod used by a conductor to lead an orchestra or choir
 bats	BAT: nocturnal mouselike mammal with forelimbs modified to form membranous wings and anatomical adaptations for echolocation by which they navigate
+batshit	completely crazy
 batsman	a ballplayer who is batting
 batsmen	BATSMAN: a ballplayer who is batting
 battalion	an army unit usually consisting of a headquarters and three or more companies

@@ -7,6 +7,8 @@ loader	a laborer who loads and unloads vessels in a port
 loaders	LOADER: a laborer who loads and unloads vessels in a port
 loading	weight to be borne or conveyed
 loadings	LOADING: weight to be borne or conveyed
+loadout	the equipment a character carries in a game
+loadouts	LOADOUT: the equipment a character carries in a game
 loads	LOAD: weight to be borne or conveyed
 loadstar	guiding star; a star that is used as a reference point in navigation or astronomy
 loadstars	LOADSTAR: guiding star; a star that is used as a reference point in navigation or astronomy
@@ -283,6 +285,8 @@ longship	a long narrow Viking warship
 longshore	along the coast
 longshoreman	a laborer who loads and unloads vessels in a port
 longshoremen	LONGSHOREMAN: a laborer who loads and unloads vessels in a port
+longshot	a bet or attempt unlikely to succeed
+longshots	LONGSHOT: a bet or attempt unlikely to succeed
 longstanding	having existed for a long time
 longtime	having existed or persisted or continued in a particular role or state for a long time
 longueur	a period of dullness or boredom (especially in a work of literature or performing art)
@@ -399,6 +403,7 @@ loth	unwillingness to do something contrary to your custom
 lotion	any of various cosmetic preparations that are applied to the skin
 lotions	LOTION: any of various cosmetic preparations that are applied to the skin
 lots	a large number or amount
+lotta	lot of
 lotteries	LOTTERY: players buy (or are given) chances and prizes are distributed by casting lots
 lottery	players buy (or are given) chances and prizes are distributed by casting lots
 lotto	a game in which numbered balls are drawn at random and players cover the corresponding numbers on their cards
@@ -425,6 +430,7 @@ lounged	LOUNGE: sit or recline comfortably
 lounger	an armchair whose back can be lowered and foot can be raised to allow the sitter to recline in it
 loungers	LOUNGER: an armchair whose back can be lowered and foot can be raised to allow the sitter to recline in it
 lounges	LOUNGE: sit or recline comfortably
+loungewear	clothing suitable for relaxation
 lounging	LOUNGE: sit or recline comfortably
 louse	wingless usually flattened bloodsucking insect parasitic on warm-blooded animals
 loused	LOUSE: spoiled or ruined
@@ -470,6 +476,7 @@ loveseat	small sofa that seats two people
 loveseats	LOVESEAT: small sofa that seats two people
 lovesick	languishing because of love
 lovesome	having or displaying warmth or affection
+lovestruck	so in love as to be able to think of little else
 lovey	a term of endearment
 loving	feeling or showing love and affection
 lovingly	with fondness; with love

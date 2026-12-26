@@ -385,6 +385,8 @@ clocked	CLOCK: a timepiece that shows the time of day
 clocker	one who times races or workers
 clockers	CLOCKER: one who times races or workers
 clocking	the time taken to traverse a measured course
+clockmaker	someone whose occupation is making or repairing clocks and watches
+clockmakers	CLOCKMAKER: someone whose occupation is making or repairing clocks and watches
 clocks	CLOCK: a timepiece that shows the time of day
 clockwise	in the same direction as the rotating hands of a clock
 clockwork	any mechanism of geared wheels that is driven by a coiled spring; resembles the works of a mechanical clock
@@ -561,6 +563,8 @@ clunks	CLUNK: a heavy dull sound (as made by impact of heavy objects)
 clunky	lacking grace in movement or posture
 cluster	come together as in a cluster or flock
 clustered	CLUSTER: come together as in a cluster or flock
+clusterfuck	a hopelessly bungled situation
+clusterfucks	CLUSTERFUCK: a hopelessly bungled situation
 clustering	CLUSTER: come together as in a cluster or flock
 clusters	CLUSTER: come together as in a cluster or flock
 clutch	the act of grasping
@@ -571,3 +575,5 @@ clutter	a confused multitude of things
 cluttered	filled or scattered with a disorderly accumulation of objects or rubbish
 cluttering	CLUTTER: a confused multitude of things
 clutters	CLUTTER: a confused multitude of things
+clydesdale	heavy feathered-legged breed of draft horse originally from Scotland
+clydesdales	CLYDESDALE: heavy feathered-legged breed of draft horse originally from Scotland

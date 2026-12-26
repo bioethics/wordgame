@@ -9,6 +9,8 @@ beached	BEACH: an area of sand sloping down to the water of a sea or lake
 beaches	BEACH: an area of sand sloping down to the water of a sea or lake
 beachfront	a strip of land running along a beach
 beachfronts	BEACHFRONT: a strip of land running along a beach
+beachgoer	someone who visits the beach
+beachgoers	BEACHGOER: someone who visits the beach
 beachhead	a bridgehead on the enemy's shoreline seized by an amphibious operation
 beachheads	BEACHHEAD: a bridgehead on the enemy's shoreline seized by an amphibious operation
 beaching	BEACH: an area of sand sloping down to the water of a sea or lake
@@ -134,6 +136,8 @@ becalming	BECALM: make steady
 becalms	BECALM: make steady
 became	BECOME: enter or assume a certain state or condition
 because	for the reason that
+bechamel	milk thickened with a butter and flour roux
+bechamels	BECHAMEL: milk thickened with a butter and flour roux
 beck	a beckoning gesture
 beckon	signal with the hands or nod
 beckoned	BECKON: signal with the hands or nod
@@ -456,6 +460,8 @@ bellboy	someone employed as an errand boy and luggage carrier around hotels
 bellboys	BELLBOY: someone employed as an errand boy and luggage carrier around hotels
 belle	a young woman who is the most charming and beautiful of several rivals
 belled	BELL: a hollow device made of metal that makes a ringing sound when struck
+bellend	the tip of the penis; a stupid person
+bellends	BELLEND: the tip of the penis; a stupid person
 belles	BELL: a hollow device made of metal that makes a ringing sound when struck
 bellhop	someone employed as an errand boy and luggage carrier around hotels
 bellhops	BELLHOP: someone employed as an errand boy and luggage carrier around hotels
@@ -469,6 +475,8 @@ belligerent	characteristic of an enemy or one eager to fight
 belligerently	with hostility; in a belligerent hostile manner
 belligerents	BELLIGERENT: characteristic of an enemy or one eager to fight
 belling	BELL: a hollow device made of metal that makes a ringing sound when struck
+bellini	a cocktail of sparkling wine and peach
+bellinis	BELLINI: a cocktail of sparkling wine and peach
 bellman	someone employed as an errand boy and luggage carrier around hotels
 bellow	a very loud utterance (like the sound of an animal)
 bellowed	BELLOW: a very loud utterance (like the sound of an animal)
@@ -578,6 +586,7 @@ benignly	in a benign manner
 benjamins	BENJAMIN: gum resin used especially in treating skin irritation
 bent	a relatively permanent inclination to react in a particular way
 benthic	of or relating to or happening on the bottom under a body of water
+bento	a Japanese packed meal in a divided box
 bentonite	an absorbent aluminum silicate clay formed from volcanic ash
 bents	BENT: a relatively permanent inclination to react in a particular way
 benumb	make numb or insensitive
@@ -614,6 +623,7 @@ bergs	BERG: a large mass of ice floating at sea; usually broken off of a polar g
 beribboned	decorated with ribbons
 beriberi	avitaminosis caused by lack of thiamine (vitamin B1)
 berk	a stupid person who is easy to take advantage of
+berkelium	a radioactive transuranic element; discovered by bombarding americium with helium
 berks	BERK: a stupid person who is easy to take advantage of
 berm	a narrow edge of land (usually unpaved) along the side of a road
 berms	BERM: a narrow edge of land (usually unpaved) along the side of a road
@@ -678,6 +688,8 @@ bestial	resembling a beast; showing lack of human sensibility
 bestiality	sexual activity between a person and an animal
 bestiaries	BESTIARY: a medieval book (usually illustrated) with allegorical and amusing descriptions of real and fabled animals
 bestiary	a medieval book (usually illustrated) with allegorical and amusing descriptions of real and fabled animals
+bestie	a best friend
+besties	BESTIE: a best friend
 besting	BEST: better than all others
 bestir	become active
 bestirred	BESTIR: become active

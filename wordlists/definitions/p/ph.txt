@@ -173,6 +173,8 @@ phoebes	PHOEBE: small dun-colored North American flycatcher
 phoenix	the state capital and largest city located in south central Arizona; situated in a former desert that has become a prosperous agricultural area thanks to irrigation
 phoenixes	PHOENIX: the state capital and largest city located in south central Arizona; situated in a former desert that has become a prosperous agricultural area thanks to irrigation
 phone	electronic equipment that converts sound into electrical signals that can be transmitted over distances and then converts received signals back into sounds
+phonebook	a directory containing an alphabetical list of telephone subscribers and their telephone numbers
+phonebooks	PHONEBOOK: a directory containing an alphabetical list of telephone subscribers and their telephone numbers
 phonecard	a prepaid card for use in a public telephone
 phonecards	PHONECARD: a prepaid card for use in a public telephone
 phoned	PHONE: electronic equipment that converts sound into electrical signals that can be transmitted over distances and then converts received signals back into sounds
@@ -282,6 +284,8 @@ photorealistic	looking exactly like a photograph
 photoreceptor	a cell or organ that senses light
 photos	PHOTO: a representation of a person or scene in the form of a print or transparent slide or in digital format
 photosensitive	sensitive to visible light
+photoshoot	a session in which a photographer takes pictures
+photoshoots	PHOTOSHOOT: a session in which a photographer takes pictures
 photoshop	alter a picture using image-editing software
 photoshopped	PHOTOSHOP: alter a picture using image-editing software
 photoshopping	PHOTOSHOP: alter a picture using image-editing software

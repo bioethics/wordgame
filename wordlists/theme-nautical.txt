@@ -139,6 +139,7 @@ auk
 auklet
 auklets
 auks
+austral
 autopilot
 autopilots
 avast
@@ -256,6 +257,8 @@ beached
 beaches
 beachfront
 beachfronts
+beachgoer
+beachgoers
 beachhead
 beachheads
 beaching
@@ -321,6 +324,7 @@ binnacles
 biologist
 biologists
 bioluminescence
+bioluminescent
 bireme
 biscuit
 biscuits
@@ -572,12 +576,15 @@ buoys
 burbot
 burbots
 burgee
+burkini
+burkinis
 burrow
 burrowed
 burrowing
 burrows
 burton
 butterfish
+bycatch
 byssus
 cabana
 cabanas
@@ -1046,6 +1053,8 @@ crew
 crewed
 crewing
 crewman
+crewmate
+crewmates
 crewmen
 crews
 crinoid
@@ -1106,6 +1115,8 @@ cutty
 cutwater
 cyan
 cyanobacterium
+cybernaut
+cybernauts
 cyclone
 cyclones
 cyclops
@@ -1459,6 +1470,7 @@ fathomless
 fathoms
 feathers
 felucca
+feluccas
 fender
 fenders
 ferried
@@ -1673,6 +1685,7 @@ freckling
 freeboard
 freebooter
 freebooters
+freediving
 freight
 freighted
 freighter
@@ -1710,6 +1723,7 @@ fry
 frying
 fucus
 fulmar
+fulmars
 funfair
 funfairs
 funnel
@@ -1765,6 +1779,7 @@ gelatos
 genoa
 gentoo
 geoduck
+geoducks
 getaway
 getaways
 gig
@@ -1845,6 +1860,7 @@ gorgonian
 gourami
 gouramis
 grampus
+grampuses
 granny
 grapeshot
 grapnel
@@ -2024,6 +2040,7 @@ hawse
 hawsehole
 hawser
 hawsers
+hawses
 haze
 hazed
 hazes
@@ -2208,6 +2225,8 @@ jacked
 jacking
 jacks
 jackstay
+jacuzzi
+jacuzzis
 jade
 jaded
 jades
@@ -2223,6 +2242,10 @@ jellying
 jersey
 jerseys
 jetsam
+jetski
+jetskis
+jetstream
+jetstreams
 jetties
 jettison
 jettisoned
@@ -2304,6 +2327,12 @@ kippers
 kite
 kited
 kites
+kitesurf
+kitesurfed
+kitesurfer
+kitesurfers
+kitesurfing
+kitesurfs
 kiting
 kittiwake
 klaxon
@@ -2332,6 +2361,8 @@ laguna
 lake
 laker
 lakes
+lakeshore
+lakeshores
 lamellibranch
 lamprey
 lampreys
@@ -2373,6 +2404,7 @@ lashes
 lashing
 lashings
 lateen
+lateens
 latitude
 latitudes
 launch
@@ -2555,6 +2587,7 @@ lug
 luggage
 lugged
 lugger
+luggers
 lugging
 lugs
 lugsail
@@ -2691,6 +2724,8 @@ mayflowers
 mediterranean
 medusa
 medusae
+megalodon
+megalodons
 menhaden
 menhadens
 mercantile
@@ -2752,6 +2787,7 @@ mistral
 mists
 misty
 mizen
+mizens
 mizzen
 mizzenmast
 mizzenmasts
@@ -2791,6 +2827,8 @@ moray
 morays
 motel
 motels
+mothership
+motherships
 motorboat
 motorboats
 moult
@@ -2885,6 +2923,7 @@ net
 nets
 netted
 netting
+nigiri
 nipper
 nippers
 nock
@@ -3018,6 +3057,7 @@ packing
 packs
 paddle
 paddleboard
+paddleboarding
 paddleboat
 paddleboats
 paddled
@@ -3179,6 +3219,7 @@ pirates
 piratical
 pirating
 pirogue
+pirogues
 piscatorial
 pitch
 pitched
@@ -3336,6 +3377,7 @@ propellers
 prow
 prows
 pteropod
+pterosaur
 puffer
 pufferfish
 puffers
@@ -3577,6 +3619,7 @@ roped
 ropes
 roping
 rorqual
+rorquals
 rosette
 rosettes
 rough
@@ -3794,6 +3837,7 @@ seafarers
 seafaring
 seafloor
 seafloors
+seafoam
 seafood
 seafowl
 seafront
@@ -4052,6 +4096,7 @@ skating
 skeg
 skeleton
 skeletons
+skerries
 skerry
 skies
 skiff
@@ -4064,6 +4109,7 @@ skippered
 skippering
 skippers
 skua
+skuas
 skull
 skullbones
 skulls
@@ -4183,6 +4229,7 @@ snorkeling
 snorkelled
 snorkelling
 snorkels
+snowmelt
 snub
 snubbed
 snubbing
@@ -4277,6 +4324,7 @@ spinier
 spiniest
 spinnaker
 spinnakers
+spinosaurus
 spiny
 spirula
 spit
@@ -4492,6 +4540,7 @@ studding
 stunsail
 sturgeon
 sturgeons
+styrofoam
 sub
 subaqua
 subbed
@@ -4508,6 +4557,7 @@ submerging
 submersible
 submersibles
 subs
+subsea
 subsurface
 sucker
 suckered
@@ -4574,10 +4624,16 @@ suntans
 suntrap
 suntraps
 supercargo
+supercontinent
+supercontinents
+supermoon
+supermoons
 superstructure
 superstructures
 supertanker
 supertankers
+superyacht
+superyachts
 surf
 surface
 surfaced
@@ -4800,6 +4856,8 @@ tideway
 tideways
 tiding
 tidings
+tiki
+tikis
 tilapia
 tilapias
 tilefish
@@ -5022,6 +5080,9 @@ underwriters
 undine
 undines
 undock
+undocked
+undocking
+undocks
 unfathomable
 uninhabited
 univalve
@@ -5090,7 +5151,12 @@ wahoo
 waist
 waisted
 waists
+wakame
 wake
+wakeboard
+wakeboarded
+wakeboarding
+wakeboards
 waked
 wakes
 waking
@@ -5167,6 +5233,8 @@ wavelet
 wavelets
 waves
 waving
+waypoint
+waypoints
 weakfish
 weakfishes
 wear
@@ -5216,6 +5284,8 @@ whales
 whaling
 wharf
 wharfage
+wharfie
+wharfies
 wharfinger
 wharfs
 wharves
@@ -5230,6 +5300,7 @@ wheelsman
 whelk
 whelked
 whelks
+wherries
 wherry
 whimbrel
 whimbrels
@@ -5314,6 +5385,7 @@ wreckers
 wrecking
 wrecks
 xebec
+xebecs
 yacht
 yachted
 yachting

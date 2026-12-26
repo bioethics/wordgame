@@ -1,4 +1,6 @@
+eucalypt	a tree of the genus Eucalyptus
 eucalypti	EUCALYPTUS: a tall Australian tree with aromatic leaves
+eucalypts	EUCALYPT: a tree of the genus Eucalyptus
 eucalyptus	a tree of the genus Eucalyptus
 eucalyptuses	EUCALYPTUS: a tree of the genus Eucalyptus
 eucharistic	of or relating to the sacrament of the Eucharist

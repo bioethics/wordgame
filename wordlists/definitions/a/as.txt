@@ -267,7 +267,10 @@ assuredly	without a doubt
 assureds	ASSURED: a person whose life or property is insured
 assures	ASSURE: make certain of
 assuring	ASSURE: make certain of
+asswipe	a contemptible person
+asswipes	ASSWIPE: a contemptible person
 assyriology	archeology of the ancient Assyrians
+astatine	a highly unstable radioactive element (the heaviest of the halogen series); a decay product of uranium and thorium
 aster	any of various chiefly fall-blooming herbs of the genus Aster with showy daisylike flowers
 asterisk	a star-shaped character * used in printing
 asterisked	ASTERISK: a star-shaped character * used in printing
@@ -332,6 +335,10 @@ astrophysical	of or concerned with astrophysics
 astrophysicist	an astronomer who studies the physical properties of celestial bodies
 astrophysicists	ASTROPHYSICIST: an astronomer who studies the physical properties of celestial bodies
 astrophysics	the branch of astronomy concerned with the physical and chemical properties of celestial bodies
+astroturf	artificial grass; to fake a grassroots campaign
+astroturfed	ASTROTURF: artificial grass; to fake a grassroots campaign
+astroturfing	faking a grassroots campaign to hide who is behind it
+astroturfs	ASTROTURF: artificial grass; to fake a grassroots campaign
 astute	marked by practical hardheaded intelligence
 astutely	in a shrewd manner
 astuteness	intelligence manifested by being astute (as in business dealings)

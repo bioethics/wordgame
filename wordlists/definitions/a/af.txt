@@ -57,6 +57,8 @@ afflicts	AFFLICT: cause great unhappiness for; distress
 affluence	abundant wealth
 affluent	having an abundant supply of money or possessions of value
 affluently	in a affluent way
+affogato	ice cream with hot espresso poured over it
+affogatos	AFFOGATO: ice cream with hot espresso poured over it
 afford	be able to spare or give up
 affordability	the quality of being cheap enough to buy
 affordable	that you have the financial means for

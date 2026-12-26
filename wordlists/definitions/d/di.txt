@@ -133,6 +133,10 @@ dickheads	DICKHEAD: insulting terms of address for people who are stupid or irri
 dickie	a small third seat in the back of an old-fashioned two-seater
 dickies	DICKIE: a small third seat in the back of an old-fashioned two-seater
 dicks	DICK: obscene terms for penis
+dickwad	a contemptible person
+dickwads	DICKWAD: a contemptible person
+dickweed	a contemptible person
+dickweeds	DICKWEED: a contemptible person
 dicky	faulty
 dicotyledon	flowering plant with two cotyledons; the stem grows by deposit on its outside
 dicotyledons	DICOTYLEDON: flowering plant with two cotyledons; the stem grows by deposit on its outside
@@ -406,6 +410,8 @@ dingles	DINGLE: a small wooded hollow
 dingo	wolflike yellowish-brown wild dog of Australia
 dingoes	DINGO: a wild Australian dog
 dings	DING: a ringing sound
+dingus	a foolish person; a thing whose name is forgotten
+dinguses	DINGUS: a foolish person; a thing whose name is forgotten
 dingy	thickly covered with ingrained dirt or soot
 dining	DIN: a loud harsh or strident noise
 dink	a ride on the handlebars or crossbar of someone's bicycle (Australian); also a soft, dropping shot
@@ -444,6 +450,7 @@ dip	immerse briefly into a liquid so as to wet, coat, or saturate
 diphtheria	acute contagious infection caused by the bacterium Corynebacterium diphtheriae; marked by the formation of a false membrane in the throat and other air passages causing difficulty in breathing
 diphthong	a vowel sound that starts near the articulatory position for one vowel and moves toward the position for another
 diphthongs	DIPHTHONG: a vowel sound that starts near the articulatory position for one vowel and moves toward the position for another
+diplodocus	a huge plant-eating dinosaur with a long neck and tail
 diploid	of a cell or organism having two sets of chromosomes or twice the haploid number
 diploids	DIPLOID: of a cell or organism having two sets of chromosomes or twice the haploid number
 diploma	a document certifying the successful completion of a course of study
@@ -464,6 +471,8 @@ dippiest	DIPPY: silly or scatterbrained
 dipping	DIP: immerse briefly into a liquid so as to wet, coat, or saturate
 dippy	silly or scatterbrained
 dips	DIP: immerse briefly into a liquid so as to wet, coat, or saturate
+dipshit	a stupid or contemptible person
+dipshits	DIPSHIT: a stupid or contemptible person
 dipso	a heavy drinker
 dipsomania	an intense persistent desire to drink alcoholic beverages to excess
 dipsomaniac	a person who drinks alcohol to excess habitually

@@ -24,10 +24,13 @@ whammy	a serious or devastating setback
 whams	WHAM: hit hard
 wharf	a platform built out from the shore into the water and supported by piles; provides access to ships and boats
 wharfage	a fee charged for the use of a wharf or quay
+wharfie	someone who loads and unloads ships
+wharfies	WHARFIE: someone who loads and unloads ships
 wharfinger	a person who owns or manages a wharf
 wharfs	WHARF: a platform built out from the shore into the water and supported by piles; provides access to ships and boats
 wharves	WHARF: a landing place for ships
 what	which thing
+whataboutism	answering a criticism by pointing to someone else's faults
 whatchamacallit	something unspecified whose name is either forgotten or not known
 whatchamacallits	WHATCHAMACALLIT: something unspecified whose name is either forgotten or not known
 whatever	one or some or every or all without specification
@@ -113,6 +116,8 @@ whereupon	immediately after which
 wherever	where in the world
 wherewith	with which
 wherewithal	the necessary means (especially financial means)
+wherries	WHERRY: a light rowing boat; a sailing barge of the Norfolk Broads
+wherry	a light rowing boat; a sailing barge of the Norfolk Broads
 whet	make keen or more acute
 whether	introducing alternatives
 whets	WHET: make keen or more acute
@@ -329,6 +334,10 @@ wholewheat	made from the entire wheat grain
 wholly	to a complete degree or to the full or entire extent (`whole' is often used informally for `wholly')
 whom	the object form of who
 whomever	the object form of whoever
+whomp	hit hard; defeat utterly
+whomped	WHOMP: hit hard; defeat utterly
+whomping	WHOMP: hit hard; defeat utterly
+whomps	WHOMP: hit hard; defeat utterly
 whomsoever	the object form of whosoever
 whoop	shout, as if with joy or enthusiasm
 whooped	WHOOP: shout, as if with joy or enthusiasm

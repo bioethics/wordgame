@@ -48,6 +48,8 @@ mockingbird	long-tailed grey-and-white songbird of the southern United States ab
 mockingbirds	MOCKINGBIRD: long-tailed grey-and-white songbird of the southern United States able to mimic songs of other birds
 mockingly	in a disrespectful and mocking manner
 mocks	MOCK: treat with contempt
+mockumentaries	MOCKUMENTARY: a comedy made to look like a documentary
+mockumentary	a comedy made to look like a documentary
 mockup	a full-size model used for testing or display
 mockups	MOCKUP: a full-size model used for testing or display
 mod	relating to a recently developed fashion or style
@@ -175,6 +177,8 @@ moisturizer	a cream that softens the skin
 moisturizers	MOISTURIZER: a cream that softens the skin
 moisturizes	MOISTURIZE: make (more) humid
 moisturizing	MOISTURIZE: make (more) humid
+mojito	a cocktail of rum, lime, mint and soda
+mojitos	MOJITO: a cocktail of rum, lime, mint and soda
 mojo	a magic power or magic spell
 mojoes	MOJO: a magic charm or personal power
 mojos	MOJO: a magic power or magic spell
@@ -405,6 +409,8 @@ monotonously	in a monotonous manner
 monotony	the quality of wearisome constancy, routine, and lack of variety
 monotreme	the most primitive mammals comprising the only extant members of the subclass Prototheria
 monotremes	MONOTREME: the most primitive mammals comprising the only extant members of the subclass Prototheria
+monotype	a machine that casts and sets type one letter at a time; a single print from a painted plate
+monotypes	MONOTYPE: a machine that casts and sets type one letter at a time; a single print from a painted plate
 monounsaturated	(of long-chain carbon compounds especially fats) saturated except for one multiple bond
 monoxide	an oxide containing just one atom of oxygen in the molecule
 monoxides	MONOXIDE: an oxide containing just one atom of oxygen in the molecule
@@ -416,6 +422,8 @@ monsoon	a seasonal wind in southern Asia; blows from the southwest (bringing rai
 monsoonal	relating to the seasonal rain winds
 monsoons	MONSOON: a seasonal wind in southern Asia; blows from the southwest (bringing rain) in summer and from the northeast in winter
 monster	an imaginary creature usually having various human and animal parts
+monstera	a climbing tropical plant with large, holed leaves
+monsteras	MONSTERA: a climbing tropical plant with large, holed leaves
 monsters	MONSTER: an imaginary creature usually having various human and animal parts
 monstrance	a vessel (usually of gold or silver) in which the consecrated Host is exposed for adoration
 monstrances	MONSTRANCE: a vessel (usually of gold or silver) in which the consecrated Host is exposed for adoration
@@ -447,6 +455,8 @@ moochers	MOOCHER: someone who mooches or cadges (tries to get something free)
 mooches	MOOCH: ask for and get free; be a parasite
 mooching	MOOCH: ask for and get free; be a parasite
 mood	a characteristic (habitual or relatively temporary) state of feeling
+moodboard	a collage of pictures used to plan a design
+moodboards	MOODBOARD: a collage of pictures used to plan a design
 moodier	MOODY: subject to sharply varying moods
 moodiest	MOODY: subject to sharply varying moods
 moodily	in a moody manner
@@ -455,6 +465,7 @@ moods	MOOD: a characteristic (habitual or relatively temporary) state of feeling
 moody	subject to sharply varying moods
 mooed	MOO: make a low noise, characteristic of bovines
 mooing	MOO: make a low noise, characteristic of bovines
+moolah	money
 moon	the natural satellite of the Earth
 moonbeam	a ray of moonlight
 moonbeams	MOONBEAM: a ray of moonlight
@@ -698,6 +709,8 @@ motherless	having no living or known mother
 motherliness	the quality of having or showing the tenderness and warmth and affection of or befitting a mother
 motherly	befitting a mother; warm and nurturing
 mothers	MOTHER: a woman who has given birth to a child (also used as a term of address to your mother)
+mothership	a large ship or spacecraft that smaller ones set out from
+motherships	MOTHERSHIP: a large ship or spacecraft that smaller ones set out from
 moths	MOTH: typically crepuscular or nocturnal insect having a stout body and feathery or hairlike antennae
 motif	a design or figure that consists of recurring shapes or colors, as in architecture or decoration
 motifs	MOTIF: a design or figure that consists of recurring shapes or colors, as in architecture or decoration
@@ -765,6 +778,8 @@ motormen	MOTORMAN: the operator of streetcar
 motormouth	someone who talks incessantly
 motormouths	MOTORMOUTH: someone who talks incessantly
 motors	MOTOR: machine that converts other forms of energy into mechanical energy and so imparts motion
+motorsport	racing in motor vehicles
+motorsports	MOTORSPORT: racing in motor vehicles
 motorway	a broad highway designed for high-speed traffic
 motorways	MOTORWAY: a broad highway designed for high-speed traffic
 mottle	mark with spots or blotches of different color or shades of color as if stained

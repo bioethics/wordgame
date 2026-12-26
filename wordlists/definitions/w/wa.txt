@@ -75,6 +75,7 @@ wagons	WAGON: any of various kinds of wheeled vehicles drawn by an animal or a t
 wags	WAG: a witty amusing person who makes jokes
 wagtail	Old World bird having a very long tail that jerks up and down as it walks
 wagtails	WAGTAIL: Old World bird having a very long tail that jerks up and down as it walks
+wagyu	a Japanese breed of cattle with richly marbled beef
 wahoo	large fast-moving predacious food and game fish; found worldwide
 waif	a homeless child especially one forsaken or orphaned
 waiflike	thin and delicate like a neglected child
@@ -124,7 +125,12 @@ waiver	a formal written statement of relinquishment
 waivers	WAIVER: a formal written statement of relinquishment
 waives	WAIVE: do without or cease to hold or adhere to
 waiving	WAIVE: do without or cease to hold or adhere to
+wakame	an edible brown seaweed used in Japanese soups
 wake	be awake, be alert, be there
+wakeboard	a buoyant board (resembling a surfboard) that is used to ride over water while being pulled behind a motorboat
+wakeboarded	WAKEBOARD: ride a board while towed behind a motorboat
+wakeboarding	riding a board while towed behind a motorboat
+wakeboards	WAKEBOARD: a buoyant board (resembling a surfboard) that is used to ride over water while being pulled behind a motorboat
 waked	WAKE: be awake, be alert, be there
 wakeful	carefully observant or attentive; on the lookout for possible danger
 wakefulness	a periodic state during which you are conscious and aware of the world
@@ -135,6 +141,8 @@ wakeners	WAKENER: a person who rouses others from sleep
 wakening	the act of waking
 wakens	WAKEN: cause to become awake or conscious
 wakes	WAKE: be awake, be alert, be there
+wakeup	a call or signal to wake
+wakeups	WAKEUP: a call or signal to wake
 waking	WAKE: be awake, be alert, be there
 waldo	a remote-controlled mechanical hand
 waldoes	WALDO: a remote-controlled mechanical hand
@@ -266,6 +274,8 @@ wants	WANT: wish to have or do
 wapiti	large North American deer with large much-branched antlers in the male
 wapitis	WAPITI: large North American deer with large much-branched antlers in the male
 war	the waging of armed conflict against an enemy
+waratah	an Australian shrub with a large red flower, the emblem of New South Wales
+waratahs	WARATAH: an Australian shrub with a large red flower, the emblem of New South Wales
 warble	sing or play with trills, alternating with the half note above or below
 warbled	WARBLE: sing or play with trills, alternating with the half note above or below
 warbler	a small active songbird
@@ -345,6 +355,7 @@ warranted	WARRANT: a writ from a court commanding police to perform specified ac
 warrantied	WARRANTY: covered by a guarantee
 warranties	WARRANTY: a written assurance that some product or service will be provided or will meet certain specifications
 warranting	WARRANT: a writ from a court commanding police to perform specified acts
+warrantless	without warrant
 warrants	WARRANT: a writ from a court commanding police to perform specified acts
 warranty	a written assurance that some product or service will be provided or will meet certain specifications
 warrantying	WARRANTY: cover with a guarantee
@@ -401,6 +412,7 @@ washstand	furniture consisting of a table or stand to hold a basin and pitcher o
 washstands	WASHSTAND: furniture consisting of a table or stand to hold a basin and pitcher of water for washing: `wash-hand stand' is a British term
 washtub	a tub in which clothes or linens can be washed
 washtubs	WASHTUB: a tub in which clothes or linens can be washed
+washy	thin, watery or faint
 wasp	social or solitary hymenopterans typically having a slender body with the abdomen attached by a narrow stalk and having a formidable sting
 waspish	very irritable
 waspishly	in a waspish way
@@ -598,6 +610,8 @@ waylayer	a person who lies in wait to ambush
 waylayers	WAYLAYER: a person who lies in wait to ambush
 waylaying	WAYLAY: wait in hiding to attack
 waylays	WAYLAY: wait in hiding to attack
+waypoint	a stopping place or marked point on a route
+waypoints	WAYPOINT: a stopping place or marked point on a route
 ways	structure consisting of a sloping way down to the water from the place where ships are built or repaired
 wayside	edge of a way or road or path
 waysides	WAYSIDE: edge of a way or road or path

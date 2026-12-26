@@ -13,6 +13,8 @@ headbutt	butt with the head
 headbutted	HEADBUTT: butt with the head
 headbutting	HEADBUTT: butt with the head
 headbutts	HEADBUTT: butt with the head
+headcanon	a fan's own belief about a story that the story never confirms
+headcanons	HEADCANON: a fan's own belief about a story that the story never confirms
 headcase	a mad or reckless person
 headcases	HEADCASE: a mad or reckless person
 headcheese	sausage or jellied loaf made of chopped parts of the head meat and sometimes feet and tongue of a calf or pig
@@ -78,6 +80,10 @@ headset	receiver consisting of a pair of headphones
 headsets	HEADSET: receiver consisting of a pair of headphones
 headship	the position of head
 headships	HEADSHIP: the position of head
+headshot	a photograph of someone's face; a shot that hits the head
+headshots	HEADSHOT: a photograph of someone's face; a shot that hits the head
+headspace	a person's state of mind; the empty space at the top of a container
+headspaces	HEADSPACE: a person's state of mind; the empty space at the top of a container
 headstand	an acrobatic feat in which a person balances on the head (usually with the help of the hands)
 headstands	HEADSTAND: an acrobatic feat in which a person balances on the head (usually with the help of the hands)
 headstock	the stationary support in a machine or power tool that supports and drives a revolving part (as a chuck or the spindle on a lathe)
@@ -93,6 +99,7 @@ headwaiters	HEADWAITER: a dining-room attendant who is in charge of the waiters 
 headwater	the source of a river
 headwaters	HEADWATER: the source of a river
 headway	forward movement
+headwear	hats and other coverings for the head
 headwind	wind blowing opposite to the path of a ship or aircraft
 headwinds	HEADWIND: wind blowing opposite to the path of a ship or aircraft
 headword	a word placed at the beginning of a line or paragraph (as in a dictionary entry)
@@ -174,7 +181,8 @@ hearts	HEART: the locus of feelings and intuitions
 heartsease	a common and long cultivated European herb from which most common garden pansies are derived
 heartsick	full of sorrow
 heartsore	sad and grieving
-heartstrings	your deepest feelings of love and compassion
+heartstring	a deep feeling, as if a cord of the heart
+heartstrings	HEARTSTRING: a deep feeling, as if a cord of the heart
 heartthrob	an object of infatuation
 heartthrobs	HEARTTHROB: an object of infatuation
 heartwarming	causing gladness and pleasure
@@ -280,7 +288,9 @@ heftiest	HEFTY: (of a person) possessing physical strength and weight; rugged an
 hefting	HEFT: lift or elevate
 hefts	HEFT: lift or elevate
 hefty	(of a person) possessing physical strength and weight; rugged and powerful
+hegemon	a leading or paramount power
 hegemonic	relating to dominance of one group over others
+hegemons	HEGEMON: a leading or paramount power
 hegemony	the dominance or leadership of one social group or nation over others
 hegira	a journey by a large group to escape from a hostile environment
 hegiras	HEGIRA: a journey by a large group to escape from a hostile environment
@@ -328,6 +338,8 @@ hell	any place of pain and turmoil
 hellacious	extremely bad or intense
 hellbent	determined at all costs
 hellborn	born in hell
+hellbox	a printer's box for broken type
+hellboxes	HELLBOX: a printer's box for broken type
 hellcat	a malicious woman with a fierce temper
 hellcats	HELLCAT: a malicious woman with a fierce temper
 hellebore	any plant of the Eurasian genus Helleborus
@@ -336,6 +348,8 @@ hellfire	a place of eternal fire envisaged as punishment for the damned
 hellfires	HELLFIRE: a place of eternal fire envisaged as punishment for the damned
 hellhole	any place of pain and turmoil
 hellholes	HELLHOLE: any place of pain and turmoil
+hellhound	a demonic dog
+hellhounds	HELLHOUND: a demonic dog
 hellion	a rowdy or mischievous person (usually a young man)
 hellions	HELLION: a rowdy or mischievous person (usually a young man)
 hellish	very unpleasant
@@ -361,6 +375,8 @@ helmsmen	HELMSMAN: the person who steers a ship
 helot	a person who is bound to the land and owned by the feudal lord
 helots	HELOT: a person who is bound to the land and owned by the feudal lord
 help	give help or assistance; be of service
+helpdesk	a service that provides information and assistance to the users of a computer network
+helpdesks	HELPDESK: a service that provides information and assistance to the users of a computer network
 helped	HELP: give help or assistance; be of service
 helper	a person who contributes to the fulfillment of a need or furtherance of an effort or purpose
 helpers	HELPER: a person who contributes to the fulfillment of a need or furtherance of an effort or purpose
@@ -577,6 +593,8 @@ heterodox	characterized by departure from accepted beliefs or standards
 heterodoxy	any opinions or doctrines at variance with the official or orthodox position
 heterogeneity	the quality of being diverse and not comparable in kind
 heterogeneous	consisting of elements that are not of the same kind or nature
+heteronormative	treating heterosexuality as the only normal way to be
+heteronormativity	the treating of heterosexuality as the only normal way to be
 heteros	HETERO: heterosexual
 heterosexual	sexually attracted to members of the opposite sex
 heterosexuality	a sexual attraction to (or sexual relations with) persons of the opposite sex

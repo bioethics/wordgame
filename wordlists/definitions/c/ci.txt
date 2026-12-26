@@ -13,6 +13,7 @@ cichlid	freshwater fishes of tropical America and Africa and Asia similar to Ame
 cichlids	CICHLID: freshwater fishes of tropical America and Africa and Asia similar to American sunfishes; some are food fishes; many small ones are popular in aquariums
 cider	a beverage made from juice pressed from apples
 ciders	CIDER: a beverage made from juice pressed from apples
+cig	a cigarette
 cigar	a roll of tobacco for smoking
 cigaret	finely ground tobacco wrapped in paper; for smoking
 cigarets	CIGARET: finely ground tobacco wrapped in paper; for smoking
@@ -24,6 +25,7 @@ cigars	CIGAR: a roll of tobacco for smoking
 ciggie	a cigarette
 ciggies	CIGGIE: a cigarette
 ciggy	a cigarette
+cigs	CIG: a cigarette
 cilantro	parsley-like herb used as seasoning or garnish
 cilia	CILIUM: a tiny hairlike structure on a cell
 ciliary	of or relating to cilia projecting from the surface of a cell
@@ -50,6 +52,8 @@ cinematographer	a photographer who operates a movie camera
 cinematographers	CINEMATOGRAPHER: a photographer who operates a movie camera
 cinematographic	relating to filming and the art of motion pictures
 cinematography	the act of making a film
+cinephile	a lover of cinema
+cinephiles	CINEPHILE: a lover of cinema
 cinnabar	a heavy reddish mineral consisting of mercuric sulfide; the chief source of mercury
 cinnamon	aromatic bark used as a spice
 cinnamony	tasting or smelling of cinnamon
@@ -172,6 +176,7 @@ citrons	CITRON: large lemonlike fruit with thick aromatic rind; usually preserve
 citrous	of or relating to or producing fruit of the plants of the genus Citrus
 citrus	any of numerous fruits of the genus Citrus having thick rind and juicy pulp; grown in warm regions
 citruses	CITRUS: any of numerous fruits of the genus Citrus having thick rind and juicy pulp; grown in warm regions
+citrusy	tasting or smelling of citrus
 city	a large and densely populated urban area; may include several independent administrative districts
 cityscape	a viewpoint toward a city or other heavily populated area
 cityscapes	CITYSCAPE: a viewpoint toward a city or other heavily populated area

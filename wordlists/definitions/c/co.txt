@@ -128,12 +128,18 @@ cockade	an ornament (such as a knot of ribbon or a rosette) usually worn on the 
 cockades	COCKADE: an ornament (such as a knot of ribbon or a rosette) usually worn on the hat
 cockamamie	informal term for ridiculous and implausible
 cockamamy	informal term for ridiculous and implausible
+cockapoo	a cross between a cocker spaniel and a poodle
+cockapoos	COCKAPOO: a cross between a cocker spaniel and a poodle
 cockatiel	small grey Australian parrot with a yellow crested head
 cockatiels	COCKATIEL: small grey Australian parrot with a yellow crested head
 cockatoo	white or light-colored crested parrot of the Australian region; often kept as cage birds
 cockatoos	COCKATOO: white or light-colored crested parrot of the Australian region; often kept as cage birds
 cockatrice	monster hatched by a reptile from a cock's egg; able to kill with a glance
 cockatrices	COCKATRICE: monster hatched by a reptile from a cock's egg; able to kill with a glance
+cockblock	get in the way of someone's sexual advances
+cockblocked	COCKBLOCK: get in the way of someone's sexual advances
+cockblocking	COCKBLOCK: get in the way of someone's sexual advances
+cockblocks	COCKBLOCK: get in the way of someone's sexual advances
 cockcrow	the first light of day
 cockcrows	COCKCROW: the first light of day
 cocked	COCK: tilt or slant to one side
@@ -171,6 +177,8 @@ cocksurely	in a cocksure way
 cocksureness	total certainty or greater certainty than circumstances warrant
 cocktail	a short mixed drink
 cocktails	COCKTAIL: a short mixed drink
+cockwomble	a foolish or obnoxious person
+cockwombles	COCKWOMBLE: a foolish or obnoxious person
 cocky	overly self-confident or self-assertive
 coco	tall palm tree bearing coconuts as fruits; widely planted throughout the tropics
 cocoa	a beverage made from cocoa powder and milk and sugar; usually drunk hot
@@ -195,6 +203,8 @@ coddling	CODDLE: treat with excessive indulgence
 code	a set of rules or principles or laws (especially written ones)
 codebase	all the source code of a program or project
 codebases	CODEBASE: all the source code of a program or project
+codec	a program that compresses and decompresses audio or video
+codecs	CODEC: a program that compresses and decompresses audio or video
 coded	CODE: a set of rules or principles or laws (especially written ones)
 codeine	derivative of opium; used as an antitussive (to relieve coughing) and an analgesic (to relieve pain)
 codename	a secret name used in place of a real one
@@ -274,6 +284,8 @@ coffin	box in which a corpse is buried or cremated
 coffined	COFFIN: box in which a corpse is buried or cremated
 coffining	COFFIN: box in which a corpse is buried or cremated
 coffins	COFFIN: box in which a corpse is buried or cremated
+cofounder	one of a group of founders
+cofounders	COFOUNDER: one of a group of founders
 cog	tooth on the rim of gear wheel
 cogency	the quality of being valid and rigorous
 cogeneration	producing electricity and useful heat from one fuel source
@@ -755,6 +767,7 @@ commentator	an expert who observes and comments on something
 commentators	COMMENTATOR: an expert who observes and comments on something
 commented	COMMENT: a statement that expresses a personal opinion or belief or adds information
 commenter	one who makes remarks or comments
+commenters	COMMENTER: one who makes remarks or comments
 commenting	COMMENT: a statement that expresses a personal opinion or belief or adds information
 comments	COMMENT: a statement that expresses a personal opinion or belief or adds information
 commerce	transactions (sales and purchases) having the objective of supplying commodities (goods and services)
@@ -812,6 +825,10 @@ committing	COMMIT: perform an act, usually with a negative connotation
 commode	a chair with a chamber pot hidden in its seat; also an ornate chest of drawers
 commodes	COMMODE: a chair with a chamber pot hidden in its seat; also an ornate chest of drawers
 commodification	turning something into a thing to be bought and sold
+commodified	COMMODIFY: turn into something to be bought and sold
+commodifies	COMMODIFY: turn into something to be bought and sold
+commodify	turn into something to be bought and sold
+commodifying	COMMODIFY: turn into something to be bought and sold
 commodious	large and roomy (`convenient' is archaic in this sense)
 commodities	COMMODITY: articles of commerce
 commodity	articles of commerce
@@ -1075,6 +1092,7 @@ compositions	COMPOSITION: the spatial property resulting from the arrangement of
 compositor	one who sets written material into type
 compositors	COMPOSITOR: one who sets written material into type
 compost	a mixture of decaying vegetation and manure; used as a fertilizer
+compostable	able to be made into compost
 composted	COMPOST: a mixture of decaying vegetation and manure; used as a fertilizer
 composting	COMPOST: a mixture of decaying vegetation and manure; used as a fertilizer
 composts	COMPOST: a mixture of decaying vegetation and manure; used as a fertilizer
@@ -1494,6 +1512,8 @@ confiscates	CONFISCATE: take temporary possession of as a security, by legal aut
 confiscating	CONFISCATE: take temporary possession of as a security, by legal authority
 confiscation	seizure by the government
 confiscations	CONFISCATION: seizure by the government
+confit	a piece of meat (especially a duck) cooked slowly in its own fat
+confits	CONFIT: a piece of meat (especially a duck) cooked slowly in its own fat
 conflagration	a very intense and uncontrolled fire
 conflagrations	CONFLAGRATION: a very intense and uncontrolled fire
 conflate	mix together different elements
@@ -1566,6 +1586,8 @@ congealed	CONGEAL: become gelatinous
 congealing	CONGEAL: become gelatinous
 congealment	the process of congealing; solidification by (or as if by) freezing
 congeals	CONGEAL: become gelatinous
+congee	a rice porridge eaten in China and elsewhere in Asia
+congees	CONGEE: a rice porridge eaten in China and elsewhere in Asia
 congenial	suitable to your needs
 congeniality	a congenial disposition
 congenially	in a congenial manner
@@ -1746,6 +1768,7 @@ consecutive	one after the other
 consecutively	in a consecutive manner
 consed	CONS: swindle
 consensual	existing by consent
+consensually	with everyone's agreement
 consensus	agreement in the judgment or opinion reached by a group as a whole
 consensuses	CONSENSUS: agreement in the judgment or opinion reached by a group as a whole
 consent	permission to do something
@@ -1758,6 +1781,9 @@ consequence	a phenomenon that follows and is caused by some previous phenomenon
 consequences	CONSEQUENCE: a phenomenon that follows and is caused by some previous phenomenon
 consequent	occurring with or following as a consequence
 consequential	having important issues or results
+consequentialism	the view that acts are right or wrong according to their results
+consequentialist	someone who judges acts by their results
+consequentialists	CONSEQUENTIALIST: someone who judges acts by their results
 consequentially	having consequence
 consequently	because of the reason given
 conservancies	CONSERVANCY: the official conservation of trees and soil and rivers etc.
@@ -1773,6 +1799,8 @@ conservatoire	a schoolhouse with special facilities for fine arts
 conservatoires	CONSERVATOIRE: a schoolhouse with special facilities for fine arts
 conservator	the custodian of a collection (as a museum or library)
 conservatories	CONSERVATORY: a greenhouse in which plants are arranged in a pleasing manner
+conservatorium	a school of music
+conservatoriums	CONSERVATORIUM: a school of music
 conservators	CONSERVATOR: the custodian of a collection (as a museum or library)
 conservatorship	legal control of the affairs of a person unable to manage them
 conservatory	a greenhouse in which plants are arranged in a pleasing manner
@@ -2272,6 +2300,8 @@ convex	curving or bulging outward
 convexity	the property possessed by a convex shape
 convey	(of information) make known; pass on
 conveyance	something that serves as a means of transportation
+conveyancer	a lawyer who specializes in the business of conveying properties
+conveyancers	CONVEYANCER: a lawyer who specializes in the business of conveying properties
 conveyances	CONVEYANCE: something that serves as a means of transportation
 conveyancing	act of transferring property title from one person to another
 conveyed	CONVEY: (of information) make known; pass on
@@ -2354,6 +2384,8 @@ coolant	a fluid agent (gas or liquid) that produces cooling; especially one used
 coolants	COOLANT: a fluid agent (gas or liquid) that produces cooling; especially one used to cool a system by transferring heat away from one part to another
 coolbox	a portable insulated box for keeping food cold
 coolboxes	COOLBOX: a portable insulated box for keeping food cold
+cooldown	gentle exercise after a hard session; a wait before something can be used again
+cooldowns	COOLDOWN: gentle exercise after a hard session; a wait before something can be used again
 cooled	COOL: make cool or cooler
 cooler	a refrigerator for cooling liquids
 coolers	COOLER: a refrigerator for cooling liquids
@@ -2545,6 +2577,7 @@ corneas	CORNEA: the transparent dome-shaped anterior portion of the outer coveri
 corned	CORN: tall annual cereal grass bearing kernels on large ears: widely cultivated in America in many varieties; the principal cereal in Mexico and Central and South America since pre-Columbian times
 corner	a place off to the side of an area
 cornerback	a defensive football player stationed outside the linebackers
+cornerbacks	CORNERBACK: a defensive football player stationed outside the linebackers
 cornered	CORNER: a place off to the side of an area
 cornering	CORNER: a place off to the side of an area
 corners	CORNER: a place off to the side of an area
@@ -2554,6 +2587,7 @@ cornet	a brass musical instrument with a brilliant tone; has a narrow tube and a
 cornets	CORNET: a brass musical instrument with a brilliant tone; has a narrow tube and a flared bell and is played by means of valves
 cornfield	a field planted with corn
 cornfields	CORNFIELD: a field planted with corn
+cornflake	a toasted flake of maize, eaten for breakfast
 cornflakes	a breakfast cereal of toasted maize flakes
 cornflour	starch prepared from the grains of corn; used in cooking as a thickener
 cornflower	an annual Eurasian plant cultivated in North America having showy heads of blue or purple or pink or white flowers
@@ -2774,6 +2808,8 @@ cosponsor	sponsor together with another sponsor
 cosponsored	COSPONSOR: sponsor together with another sponsor
 cosponsoring	COSPONSOR: sponsor together with another sponsor
 cosponsors	COSPONSOR: sponsor together with another sponsor
+cossack	a member of a Slavic people living in southern European Russia and Ukraine and adjacent parts of Asia and noted for their horsemanship and military skill; they formed an elite cavalry corps in czarist Russia
+cossacks	COSSACK: a member of a Slavic people living in southern European Russia and Ukraine and adjacent parts of Asia and noted for their horsemanship and military skill; they formed an elite cavalry corps in czarist Russia
 cosset	treat with excessive indulgence
 cosseted	COSSET: treat with excessive indulgence
 cosseting	COSSET: treat with excessive indulgence
@@ -2915,6 +2951,7 @@ counterclaimed	COUNTERCLAIM: a claim filed in opposition to another claim in a l
 counterclaiming	COUNTERCLAIM: a claim filed in opposition to another claim in a legal action
 counterclaims	COUNTERCLAIM: a claim filed in opposition to another claim in a legal action
 counterclockwise	in the direction opposite to the rotation of the hands of a clock
+countercultural	opposed to the values of mainstream society
 counterculture	a culture with lifestyles and values opposed to those of the established culture
 countercultures	COUNTERCULTURE: a culture with lifestyles and values opposed to those of the established culture
 countered	COUNTER: table consisting of a horizontal surface over which business is transacted
@@ -3106,6 +3143,7 @@ covetousness	an envious eagerness to possess something
 covets	COVET: wish, long, or crave for (something, especially the property of another person)
 covey	a small flock of grouse or partridge
 coveys	COVEY: a small flock of grouse or partridge
+covid	the disease caused by a coronavirus first found in 2019
 cow	female of domestic cattle
 coward	a person who shows fear or timidity
 cowardice	the trait of lacking courage
@@ -3143,6 +3181,7 @@ cowlings	COWLING: protective covering consisting of a metal part that covers the
 cowls	COWL: a loose hood or hooded robe (as worn by a monk)
 coworker	a person you work with
 coworkers	COWORKER: a person you work with
+coworking	sharing an office with people who work for others
 cowpat	a flat lump of cow dung
 cowpats	COWPAT: a flat lump of cow dung
 cowpie	fecal matter of a cow

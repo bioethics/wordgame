@@ -1,4 +1,6 @@
 ha	the angular distance of a celestial point measured westward along the celestial equator from the zenith crossing; the right ascension for an observer at a particular location and time of day
+habanero	a very hot small chilli
+habaneros	HABANERO: a very hot small chilli
 haberdasher	a merchant who sells men's clothing
 haberdasheries	HABERDASHERY: a store where men's clothes are sold
 haberdashers	HABERDASHER: a merchant who sells men's clothing
@@ -94,6 +96,7 @@ hagiologists	HAGIOLOGIST: the author of a worshipful or idealizing biography
 hagiology	literature narrating the lives (and legends) of the saints
 hags	HAG: an ugly evil-looking old woman
 hah	an exclamation of surprise or triumph
+haha	used to represent laughter
 haiku	an epigrammatic Japanese verse form of three short lines
 haikus	HAIKU: an epigrammatic Japanese verse form of three short lines
 hail	praise vociferously
@@ -164,6 +167,8 @@ hajj	the fifth pillar of Islam is a pilgrimage to Mecca during the month of Dhu 
 hajjes	HAJJ: the Muslim pilgrimage to Mecca
 hajji	an Arabic term of respect for someone who has made the pilgrimage to Mecca
 hajjis	HAJJI: an Arabic term of respect for someone who has made the pilgrimage to Mecca
+haka	a Maori ceremonial dance with chanting and stamping
+hakas	HAKA: a Maori ceremonial dance with chanting and stamping
 hake	any of several marine food fishes related to cod
 hakes	HAKE: any of several marine food fishes related to cod
 halal	conforming to dietary laws
@@ -182,9 +187,13 @@ halfbeak	tropical and subtropical marine and freshwater fishes having an elongat
 halfhearted	feeling or showing little interest or enthusiasm
 halfheartedly	in a halfhearted way
 halfheartedness	the quality of being halfhearted
+halfling	a small human-like creature in fantasy stories
+halflings	HALFLING: a small human-like creature in fantasy stories
 halfpence	HALFPENNY: a coin worth half a penny
 halfpennies	HALFPENNY: an English coin worth half a penny
 halfpenny	an English coin worth half a penny
+halfpipe	a U-shaped ramp for skateboarding or snowboarding
+halfpipes	HALFPIPE: a U-shaped ramp for skateboarding or snowboarding
 halftime	an intermission between the first and second half of a game
 halftimes	HALFTIME: an intermission between the first and second half of a game
 halftone	a print obtained from photoengraving
@@ -209,6 +218,7 @@ hallmarking	HALLMARK: stamp a mark on gold or silver to certify its purity
 hallmarks	HALLMARK: a distinctive characteristic or attribute
 hallo	a greeting
 hallos	HALLO: a greeting
+halloumi	a firm, salty Cypriot cheese that can be grilled
 hallow	render holy by means of religious rites
 hallowed	worthy of religious veneration
 halloween	the evening before All Saints' Day; often devoted to pranks played by young people
@@ -240,6 +250,7 @@ halogens	HALOGEN: any of five related nonmetallic elements (fluorine or chlorine
 haloing	HALO: surround with a ring of light
 halon	a compound in which the hydrogen atoms of a hydrocarbon have been replaced by bromine and other halogen atoms; very stable; used in fire extinguishers although it is thought to release bromine that depletes the ozone layer
 halos	HALO: an indication of radiant light drawn around the head of a saint
+haloumi	a firm, salty Cypriot cheese that can be grilled
 halt	the state of inactivity following an interruption
 halted	HALT: the state of inactivity following an interruption
 halter	rope or canvas headgear for a horse, with a rope for leading
@@ -394,6 +405,7 @@ handsprings	HANDSPRING: an acrobatic feat in which a person goes from a standing
 handstand	the act of supporting yourself by your hands alone in an upside down position
 handstands	HANDSTAND: the act of supporting yourself by your hands alone in an upside down position
 handstitched	sewn by hand rather than machine
+handwashing	HANDWASH: wash or launder by hand instead of with a machine
 handwork	a work produced by hand labor
 handwoven	made on a handloom
 handwringing	anxious fretting without taking action
@@ -494,6 +506,8 @@ harbourmaster	an official in charge of a harbour
 harbourmasters	HARBOURMASTER: an official in charge of a harbour
 harbours	HARBOUR: a sheltered port where ships can take on or discharge cargo
 hard	not easy; requiring great physical or mental effort to accomplish or comprehend or endure
+hardass	a tough, uncompromising person
+hardasses	HARDASS: a tough, uncompromising person
 hardback	a book with cardboard or cloth or leather covers
 hardbacks	HARDBACK: a book with cardboard or cloth or leather covers
 hardball	a no-nonsense attitude in business or politics
@@ -555,6 +569,7 @@ hares	HARE: swift timid long-eared mammal larger than a rabbit having a divided 
 haricot	a French bean variety with light-colored seeds; usually dried
 haricots	HARICOT: a French bean variety with light-colored seeds; usually dried
 haring	HARE: swift timid long-eared mammal larger than a rabbit having a divided upper lip and long hind legs; young born furred and with open eyes
+harissa	a hot North African chilli paste
 hark	listen; used mostly in the imperative
 harked	HARK: listen; used mostly in the imperative
 harken	listen; used mostly in the imperative
@@ -788,9 +803,11 @@ hawkish	disposed to warfare or hard-line policies
 hawks	HAWK: diurnal bird of prey typically having short rounded wings and a long tail
 hawksbill	pugnacious tropical sea turtle with a hawk-like beak; source of food and the best tortoiseshell
 haws	HAW: a spring-flowering shrub or small tree of the genus Crataegus
+hawse	the hole that an anchor rope passes through
 hawsehole	the hole that an anchor rope passes through
 hawser	large heavy rope for nautical use
 hawsers	HAWSER: large heavy rope for nautical use
+hawses	HAWSE: the hole that an anchor rope passes through
 hawthorn	a spring-flowering shrub or small tree of the genus Crataegus
 hawthorns	HAWTHORN: a spring-flowering shrub or small tree of the genus Crataegus
 hay	grass mowed and cured for use as fodder

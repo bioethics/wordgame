@@ -43,6 +43,7 @@ hugely	extremely
 hugeness	the quality of being huge
 huger	HUGE: unusually great in size or amount or degree or especially extent or scope
 hugest	HUGE: unusually great in size or amount or degree or especially extent or scope
+huggable	inviting a hug
 hugged	HUG: hold (someone) tightly in your arms, usually with fondness
 hugger	HUG: hold (someone) tightly in your arms, usually with fondness
 hugging	affectionate play (or foreplay without contact with the genital organs)
@@ -186,6 +187,8 @@ humps	HUMP: something that bulges out or is protuberant or projects from its sur
 hums	HUM: sing with closed lips
 humungous	extremely large
 humus	partially decomposed organic matter; the organic component of soil
+humvee	a high mobility, multipurpose, military vehicle with four-wheel drive
+humvees	HUMVEE: a high mobility, multipurpose, military vehicle with four-wheel drive
 hunch	an impression that something might be the case
 hunchback	a person whose back is hunched because of abnormal curvature of the upper spine
 hunchbacked	characteristic of or suffering from kyphosis, an abnormality of the vertebral column

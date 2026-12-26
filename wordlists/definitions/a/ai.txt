@@ -114,7 +114,8 @@ airstrip	an airfield without normal airport facilities
 airstrips	AIRSTRIP: an airfield without normal airport facilities
 airtight	not allowing air or gas to pass in or out
 airtime	time during which something is broadcast
-airwaves	AIRWAVE: medium for radio and television broadcasting
+airwave	a radio frequency used for broadcasting
+airwaves	AIRWAVE: a radio frequency used for broadcasting
 airway	a duct that provides ventilation (as in mines)
 airways	AIRWAY: a duct that provides ventilation (as in mines)
 airwoman	a woman aviator

@@ -478,6 +478,8 @@ ensue	issue or terminate (in a specified way, state, etc.); end
 ensued	ENSUE: issue or terminate (in a specified way, state, etc.); end
 ensues	ENSUE: issue or terminate (in a specified way, state, etc.); end
 ensuing	following immediately and as a result of what went before
+ensuite	a bathroom joined to a bedroom
+ensuites	ENSUITE: a bathroom joined to a bedroom
 ensure	make certain of
 ensured	ENSURE: make certain of
 ensures	ENSURE: make certain of

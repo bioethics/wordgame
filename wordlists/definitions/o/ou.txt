@@ -2,9 +2,11 @@ oubliette	a dungeon with the only entrance or exit being a trap door in the ceil
 oubliettes	OUBLIETTE: a dungeon with the only entrance or exit being a trap door in the ceiling
 ouch	exclamation of sudden pain
 ought	expressing duty or what is advisable
+ouija	a board with the alphabet on it; used with a planchette to spell out supernatural messages
 ounce	a unit of apothecary weight equal to 480 grains or one twelfth of a troy pound
 ounces	OUNCE: a unit of apothecary weight equal to 480 grains or one twelfth of a troy pound
 our	belonging to us
+ouroboros	a snake drawn swallowing its own tail
 ours	OUR: belonging to us
 ourself	myself, used by a monarch
 ourselves	us, used when we are the object or for emphasis

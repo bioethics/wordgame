@@ -23,6 +23,8 @@ obfuscates	OBFUSCATE: make obscure or unclear
 obfuscating	OBFUSCATE: make obscure or unclear
 obfuscation	the activity of obscuring people's understanding, leaving them baffled or bewildered
 obfuscations	OBFUSCATION: the activity of obscuring people's understanding, leaving them baffled or bewildered
+obi	the broad sash worn with a kimono
+obis	OBI: the broad sash worn with a kimono
 obit	a notice of someone's death; usually includes a short biography
 obits	OBIT: a notice of someone's death; usually includes a short biography
 obituaries	OBITUARY: a notice of someone's death; usually includes a short biography

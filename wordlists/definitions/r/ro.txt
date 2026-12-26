@@ -17,6 +17,9 @@ roadhouses	ROADHOUSE: an inn (usually outside city limits on a main road) provid
 roadie	a person who helps move and set up equipment for a band
 roadies	ROADIE: a person who helps move and set up equipment for a band
 roadkill	the dead body of an animal that has been killed on a road by a vehicle
+roadless	lacking pathways
+roadmap	a plan of the steps towards a goal
+roadmaps	ROADMAP: a plan of the steps towards a goal
 roadrunner	speedy largely terrestrial bird found from California and Mexico to Texas
 roadrunners	ROADRUNNER: speedy largely terrestrial bird found from California and Mexico to Texas
 roads	ROAD: an open way (generally public) for travel or transportation
@@ -27,6 +30,8 @@ roadsides	ROADSIDE: edge of a way or road or path
 roadstead	a partly sheltered anchorage
 roadster	an open automobile having a front seat and a rumble seat
 roadsters	ROADSTER: an open automobile having a front seat and a rumble seat
+roadtrip	a long journey by car
+roadtrips	ROADTRIP: a long journey by car
 roadway	a road (especially that part of a road) over which vehicles travel
 roadways	ROADWAY: a road (especially that part of a road) over which vehicles travel
 roadwork	repair or construction work on a road
@@ -121,6 +126,8 @@ rogered	ROGER: message received and understood
 rogering	ROGER: message received and understood
 rogers	ROGER: message received and understood
 rogue	a deceitful and unreliable scoundrel
+roguelike	a video game with random levels in which death is permanent
+roguelikes	ROGUELIKE: a video game with random levels in which death is permanent
 roguery	reckless or malicious behavior that causes discomfort or annoyance in others
 rogues	ROGUE: a deceitful and unreliable scoundrel
 roguish	playful in an appealingly bold way
@@ -188,6 +195,8 @@ romanticized	ROMANTICIZE: interpret romantically
 romanticizes	ROMANTICIZE: interpret romantically
 romanticizing	ROMANTICIZE: interpret romantically
 romantics	ROMANTIC: a soulful or amorous idealist
+romcom	a romantic comedy
+romcoms	ROMCOM: a romantic comedy
 romeo	an ardent male lover
 romeos	ROMEO: an ardent male lover
 romp	an easy victory
@@ -200,6 +209,7 @@ rondeau	a French verse form of 10 or 13 lines running on two rhymes; the opening
 rondeaux	RONDEAU: a poem with two rhymes and a repeated refrain
 rondo	a musical form that is often the last movement of a sonata
 rondos	RONDO: a musical form that is often the last movement of a sonata
+ronin	a samurai without a master
 roo	kangaroo
 rood	representation of the cross on which Jesus died
 roods	ROOD: representation of the cross on which Jesus died
@@ -207,6 +217,8 @@ roof	a protective covering that covers or forms the top of a building
 roofed	ROOF: a protective covering that covers or forms the top of a building
 roofer	a craftsman who lays or repairs roofs
 roofers	ROOFER: a craftsman who lays or repairs roofs
+roofie	a sedative pill used to drug someone's drink
+roofies	ROOFIE: a sedative pill used to drug someone's drink
 roofing	ROOF: a protective covering that covers or forms the top of a building
 roofless	not having a roof
 roofs	ROOF: a protective covering that covers or forms the top of a building
@@ -268,10 +280,15 @@ ropier	ROPY: very poor in quality
 ropiest	ROPY: very poor in quality
 roping	ROPE: a strong line
 ropy	very poor in quality
+roquefort	French blue cheese
+roqueforts	ROQUEFORT: French blue cheese
+rorqual	any of several baleen whales of the family Balaenopteridae having longitudinal grooves on the throat and a small pointed dorsal fin
+rorquals	RORQUAL: any of several baleen whales of the family Balaenopteridae having longitudinal grooves on the throat and a small pointed dorsal fin
 rort	a dishonest scheme or an abuse of a system
 rorted	RORT: a dishonest scheme or an abuse of a system
 rorting	RORT: a dishonest scheme or an abuse of a system
 rorts	RORT: a dishonest scheme or an abuse of a system
+rosacea	a skin disease of adults (more often women) in which blood vessels of the face enlarge resulting in a flushed appearance
 rosaries	ROSARY: a string of beads used in counting prayers (especially by Catholics)
 rosary	a string of beads used in counting prayers (especially by Catholics)
 rose	any of many shrubs of the genus Rosa that bear roses
@@ -378,6 +395,8 @@ roughness	a texture of a surface or edge that is not smooth but is irregular and
 roughs	ROUGH: having or caused by an irregular surface
 roughshod	unjustly domineering
 rouging	ROUGE: makeup consisting of a pink or red powder applied to the cheeks
+roulade	a filled roll of meat or sponge cake
+roulades	ROULADE: a filled roll of meat or sponge cake
 rouleau	a roll of coins wrapped in paper
 roulette	a gambling game in which players bet on which compartment of a revolving wheel a small ball will come to rest in
 round	a charge of ammunition for a single shot

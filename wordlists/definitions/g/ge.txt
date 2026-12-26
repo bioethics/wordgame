@@ -70,7 +70,9 @@ gendarmerie	French police force; a group of gendarmes or gendarmes collectively
 gendarmes	GENDARME: a French policeman
 gender	a grammatical category in inflected languages governing the agreement between nouns and pronouns and adjectives; in some languages it is quite arbitrary but in Indo-European languages it is usually based on sex or animateness
 gendered	marked by or relating to gender
+genderfluid	having a gender that changes over time
 genderless	without gender
+genderqueer	having a gender outside male and female
 genders	GENDER: a grammatical category in inflected languages governing the agreement between nouns and pronouns and adjectives; in some languages it is quite arbitrary but in Indo-European languages it is usually based on sex or animateness
 gene	a segment of DNA that is involved in producing a polypeptide chain; it can include regions preceding and following the coding DNA as well as introns between the exons; it is considered a unit of heredity
 genealogical	of or relating to genealogy
@@ -216,6 +218,8 @@ geodesic	the shortest line between two points on a mathematically defined surfac
 geodesics	GEODESIC: the shortest line between two points on a mathematically defined surface (as a straight line on a plane or an arc of a great circle on a sphere)
 geodesy	the branch of geology that studies the shape of the earth and the determination of the exact position of geographical points
 geodetic	of or relating to or determined by geodesy
+geoduck	a large edible clam found burrowing deeply in sandy mud along the Pacific coast of North America; weighs up to six pounds; has siphons that can extend to several feet and cannot be withdrawn into the shell
+geoducks	GEODUCK: a large edible clam found burrowing deeply in sandy mud along the Pacific coast of North America; weighs up to six pounds; has siphons that can extend to several feet and cannot be withdrawn into the shell
 geoengineering	large-scale deliberate alteration of the Earth's climate
 geographer	an expert on geography
 geographers	GEOGRAPHER: an expert on geography
@@ -262,6 +266,8 @@ geotags	GEOTAG: attach the location where it was made to a photo or post; such a
 geothermal	of or relating to the heat in the interior of the earth
 geranium	any of numerous plants of the family Geraniaceae
 geraniums	GERANIUM: any of numerous plants of the family Geraniaceae
+gerbera	a large, brightly coloured daisy
+gerberas	GERBERA: a large, brightly coloured daisy
 gerbil	small Old World burrowing desert rodent with long soft pale fur and hind legs adapted for leaping
 gerbils	GERBIL: small Old World burrowing desert rodent with long soft pale fur and hind legs adapted for leaping
 gerenuk	slender East African antelope with slim neck and backward-curving horns

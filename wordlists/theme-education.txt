@@ -103,6 +103,7 @@ aeronautics
 aesthetician
 aestheticians
 agar
+ahistorical
 aide
 aided
 aides
@@ -186,6 +187,7 @@ anthology
 anthropologist
 anthropologists
 anthropology
+antipode
 antiquarian
 antiquarians
 antitheses
@@ -229,6 +231,8 @@ aptitudes
 arboreta
 arboretum
 arboretums
+arborist
+arborists
 archaeologist
 archaeologists
 archaeology
@@ -287,6 +291,7 @@ associated
 associates
 associating
 assonance
+astatine
 astrobiology
 astronomer
 astronomers
@@ -423,6 +428,7 @@ benchmark
 benchmarked
 benchmarking
 benchmarks
+berkelium
 bib
 bibbed
 bible
@@ -445,6 +451,8 @@ bicycle
 bicycled
 bicycles
 bicycling
+bildungsroman
+bildungsromane
 bilingual
 bilinguals
 binder
@@ -455,16 +463,20 @@ bio
 biochemist
 biochemistry
 biochemists
+bioethicist
+bioethicists
 bioethics
 biogeography
 biographer
 biographers
 biographies
 biography
+bioinformatics
 biological
 biologist
 biologists
 biology
+bioluminescent
 biometries
 biometry
 biophysicist
@@ -477,8 +489,11 @@ birched
 bircher
 birches
 birching
+biro
+biros
 blackboard
 blackboards
+blackletter
 blazer
 blazers
 bleachers
@@ -530,6 +545,8 @@ bookstore
 bookstores
 bookworm
 bookworms
+bootcamp
+bootcamps
 bored
 boredom
 boring
@@ -540,6 +557,7 @@ borrowings
 borrows
 borstal
 borstals
+bosons
 bossier
 bossiest
 bossy
@@ -573,6 +591,9 @@ breakthrough
 breakthroughs
 breviaries
 breviary
+brutalism
+brutalist
+brutalists
 bubbler
 bulletin
 bulletined
@@ -627,6 +648,9 @@ calculators
 calculi
 calculus
 calculuses
+caldera
+calderas
+californium
 calligrapher
 calligraphers
 calligraphic
@@ -789,6 +813,8 @@ cheater
 cheaters
 cheating
 cheats
+checkmark
+checkmarks
 cheder
 cheders
 cheekier
@@ -846,6 +872,8 @@ chum
 chummed
 chumming
 chums
+cinephile
+cinephiles
 circuit
 circuited
 circuiting
@@ -902,6 +930,8 @@ clique
 cliques
 cloakroom
 cloakrooms
+clockmaker
+clockmakers
 cloister
 cloistered
 cloistering
@@ -924,6 +954,8 @@ cocoon
 cocooned
 cocooning
 cocoons
+codec
+codecs
 codex
 codexes
 codices
@@ -981,6 +1013,10 @@ commentaries
 commentary
 committee
 committees
+commodified
+commodifies
+commodify
+commodifying
 commons
 commotion
 commotions
@@ -1065,9 +1101,14 @@ conjunction
 conjunctions
 conkers
 conscientious
+consequentialism
+consequentialist
+consequentialists
 conservatoire
 conservatoires
 conservatories
+conservatorium
+conservatoriums
 conservatory
 consonant
 consonants
@@ -1141,6 +1182,7 @@ counselor
 counselors
 count
 counted
+countercultural
 counting
 counts
 couplet
@@ -1154,6 +1196,8 @@ coursework
 coursing
 courtyard
 courtyards
+crafter
+crafters
 cram
 crammed
 crammer
@@ -1228,6 +1272,7 @@ curfews
 curiosities
 curiosity
 curious
+curium
 curricula
 curricular
 curriculum
@@ -1257,6 +1302,8 @@ cytogenetics
 cytologist
 cytologists
 cytology
+daimyo
+daimyos
 dare
 dared
 dares
@@ -1272,6 +1319,7 @@ dawdling
 daybook
 daybooks
 daycare
+daycares
 daydream
 daydreamed
 daydreamer
@@ -1294,6 +1342,16 @@ debates
 debating
 debt
 debts
+decarbonisation
+decarbonise
+decarbonised
+decarbonises
+decarbonising
+decarbonization
+decarbonize
+decarbonized
+decarbonizes
+decarbonizing
 decimal
 decimals
 decipher
@@ -1483,6 +1541,8 @@ doctorates
 doctored
 doctoring
 doctors
+dodecahedron
+dodecahedrons
 dodgeball
 dojo
 dojos
@@ -1507,6 +1567,7 @@ dorm
 dormitories
 dormitory
 dorms
+doublethink
 doze
 dozed
 dozes
@@ -1530,6 +1591,7 @@ dreaded
 dreader
 dreading
 dreads
+dreamtime
 drearier
 dreariest
 dreary
@@ -1578,6 +1640,7 @@ dweebs
 dyslexia
 dyslexic
 dyslexics
+dysprosium
 eager
 eagerer
 eagerest
@@ -1626,7 +1689,9 @@ educators
 egghead
 eggheads
 egyptology
+eidetic
 einstein
+einsteinium
 einsteins
 eisteddfod
 eisteddfods
@@ -1733,6 +1798,7 @@ epic
 epics
 epidemiologist
 epidemiologists
+epigenetics
 epigram
 epigrams
 epigraph
@@ -1755,6 +1821,7 @@ eraser
 erasers
 erases
 erasing
+erbium
 errata
 erratas
 erratum
@@ -1777,6 +1844,7 @@ estimates
 estimating
 ethic
 ethicist
+ethicists
 ethics
 ethnographer
 ethnographers
@@ -1886,6 +1954,7 @@ expulsions
 extension
 extensions
 extracurricular
+extraversion
 fable
 fabled
 fables
@@ -1899,6 +1968,8 @@ factored
 factoring
 factors
 facts
+factsheet
+factsheets
 faculties
 faculty
 fag
@@ -1928,6 +1999,7 @@ felt
 felted
 felting
 felts
+fermium
 ferule
 feruled
 ferules
@@ -1958,6 +2030,8 @@ flatmate
 flatmates
 fledgling
 fledglings
+fleuron
+fleurons
 flog
 flogged
 flogging
@@ -2005,6 +2079,7 @@ formalists
 formals
 formative
 formed
+formes
 forming
 forms
 formula
@@ -2021,6 +2096,7 @@ fossils
 foursquare
 fraction
 fractions
+francium
 frat
 fraternities
 fraternity
@@ -2034,6 +2110,8 @@ friar
 friars
 friction
 frictions
+frisket
+friskets
 frog
 frogging
 froggings
@@ -2058,6 +2136,7 @@ gala
 galas
 galley
 galleys
+gamification
 gauze
 gauzed
 gauzes
@@ -2130,6 +2209,7 @@ glues
 gluing
 glyph
 glyphs
+gnosis
 goggles
 goliard
 goliards
@@ -2178,6 +2258,9 @@ granting
 grants
 graph
 graphed
+grapheme
+graphemes
+graphene
 graphical
 graphing
 graphite
@@ -2280,6 +2363,8 @@ headship
 headships
 headteacher
 headteachers
+hegemon
+hegemons
 helper
 helpers
 hemisphere
@@ -2289,6 +2374,7 @@ hermeneutics
 herpetologist
 herpetologists
 herpetology
+heteronormativity
 hexagon
 hexagons
 hieroglyph
@@ -2325,12 +2411,15 @@ holiday
 holidayed
 holidaying
 holidays
+holmium
 homecoming
 homecomings
 homeroom
 homerooms
 homeschool
 homeschooled
+homeschooler
+homeschoolers
 homeschooling
 homeschools
 homesick
@@ -2431,6 +2520,8 @@ hypothesizing
 ichthyologist
 ichthyologists
 ichthyology
+icosahedron
+icosahedrons
 idea
 ideas
 ideogram
@@ -2448,6 +2539,7 @@ idlest
 idling
 ignorance
 ignorant
+ikebana
 illiteracy
 illiterate
 illiterates
@@ -2485,7 +2577,10 @@ inculcated
 inculcates
 inculcating
 inculcation
+incunable
+incunables
 incunabula
+incunabulum
 incursion
 incursions
 indent
@@ -2526,6 +2621,8 @@ infinitive
 infinitives
 infirmaries
 infirmary
+infographic
+infographics
 informative
 ingenuity
 ink
@@ -2598,6 +2695,8 @@ internship
 internships
 interpretation
 interpretations
+interrobang
+interrobangs
 interview
 interviewed
 interviewing
@@ -2647,6 +2746,8 @@ jottings
 journal
 journalism
 journals
+judoka
+judokas
 jumper
 jumpers
 jumprope
@@ -2662,9 +2763,15 @@ juxtaposition
 juxtapositions
 kaleidoscope
 kaleidoscopes
+karst
+karsts
 keen
 keener
 keenest
+kern
+kerned
+kerning
+kerns
 keyboard
 keyboarded
 keyboarding
@@ -2742,6 +2849,8 @@ lazing
 lazy
 lazybones
 lazying
+leaderboard
+leaderboards
 leaflet
 leafleted
 leafleting
@@ -2786,6 +2895,8 @@ lesson
 lessons
 letter
 lettered
+letterform
+letterforms
 lettering
 letters
 lexicographer
@@ -2803,6 +2914,7 @@ librarianship
 libraries
 library
 lice
+licensure
 licentiate
 licentiates
 ligature
@@ -2811,11 +2923,16 @@ ligatures
 ligaturing
 limerick
 limericks
+liminality
 lines
 linguist
 linguistics
 linguists
+linocut
+linocuts
 linoleum
+linotype
+linotypes
 literacy
 literary
 literate
@@ -2864,8 +2981,10 @@ lunchroom
 lunchrooms
 lunchtime
 lunchtimes
+lutetium
 lyceum
 lyceums
+macromolecule
 madrasa
 madrasah
 madrasahs
@@ -2882,6 +3001,8 @@ major
 majored
 majoring
 majors
+majuscule
+majuscules
 makeup
 makeups
 malacologist
@@ -2895,6 +3016,8 @@ mammalogies
 mammalogist
 mammalogists
 mammalogy
+manicule
+manicules
 manual
 manuals
 manuscript
@@ -2989,6 +3112,9 @@ memorizers
 memorizes
 memorizing
 memory
+mendelevium
+mentee
+mentees
 mentor
 mentored
 mentoring
@@ -3028,12 +3154,15 @@ michaelmas
 microbiologist
 microbiologists
 microbiology
+microbiome
+microbiomes
 microfiche
 microfiches
 microfilm
 microfilmed
 microfilming
 microfilms
+microgram
 microscope
 microscopes
 microscopic
@@ -3074,6 +3203,7 @@ minoring
 minors
 minus
 minuses
+misandry
 misapprehension
 misapprehensions
 misbehave
@@ -3092,6 +3222,7 @@ misconduct
 misconducted
 misconducting
 misconducts
+misperceptions
 missal
 missals
 misspell
@@ -3140,6 +3271,8 @@ monologue
 monologues
 monotonous
 monotony
+monotype
+monotypes
 moot
 mooted
 mooting
@@ -3173,6 +3306,8 @@ multiplied
 multiplies
 multiply
 multiplying
+muon
+muons
 murmur
 murmured
 murmuring
@@ -3194,6 +3329,9 @@ myths
 nannies
 nanny
 nannying
+nanoparticle
+nanoparticles
+nanotubes
 nap
 napped
 nappier
@@ -3222,11 +3360,16 @@ nerds
 nerdy
 nerves
 netball
+netballer
+netballers
 neuroanatomies
 neuroanatomy
 neurobiologist
 neurobiologists
 neurobiology
+neurodivergent
+neurodiverse
+neurodiversity
 neuron
 neurones
 neurons
@@ -3234,6 +3377,7 @@ neurophysiology
 neuroscience
 neurosciences
 neuroscientist
+neurotypical
 newbie
 newbies
 newcomer
@@ -3247,6 +3391,7 @@ nibs
 nipper
 nippers
 nits
+nobelium
 nodding
 noisier
 noisiest
@@ -3256,6 +3401,7 @@ nomenclatures
 nominalist
 nominalists
 nonfiction
+normativity
 notation
 notations
 note
@@ -3343,6 +3489,8 @@ office
 offices
 offprint
 offprints
+olympiad
+olympiads
 onomatopoeia
 optics
 opus
@@ -3367,8 +3515,11 @@ origami
 ornithologist
 ornithologists
 ornithology
+orreries
+orrery
 orthographies
 orthography
+osmium
 osteology
 outline
 outlined
@@ -3382,6 +3533,7 @@ overdue
 overwhelmed
 oxymora
 oxymoron
+oxymoronic
 oxymorons
 pacifier
 pacifiers
@@ -3424,6 +3576,8 @@ panic
 panicked
 panicking
 panics
+panopticon
+panopticons
 pantomime
 pantomimed
 pantomimes
@@ -3435,6 +3589,7 @@ paperclip
 paperclips
 papered
 papering
+papermaking
 papers
 papyri
 papyrology
@@ -3497,6 +3652,7 @@ pavilions
 pedagogic
 pedagogical
 pedagogics
+pedagogies
 pedagogue
 pedagogues
 pedagogy
@@ -3546,10 +3702,13 @@ periodicals
 periods
 perseverance
 persevering
+personhood
 peruse
 perused
 peruses
 perusing
+petroglyph
+petroglyphs
 pharmacology
 philologist
 philologists
@@ -3590,6 +3749,7 @@ phytochemistry
 piano
 pianos
 picaresque
+picas
 pickup
 pickups
 pieties
@@ -3602,6 +3762,8 @@ piggyback
 piggybacked
 piggybacking
 piggybacks
+pilcrow
+pilcrows
 pinafore
 pinafores
 pinboard
@@ -3712,6 +3874,7 @@ positivists
 posits
 possessive
 possessives
+postcolonialism
 postdoc
 postdocs
 poster
@@ -3755,6 +3918,7 @@ prank
 pranked
 pranking
 pranks
+praseodymium
 prayer
 prayers
 precalculus
@@ -3779,6 +3943,7 @@ prefixes
 prefixing
 prelim
 prelims
+premodern
 prentice
 prenticed
 prentices
@@ -3891,6 +4056,7 @@ projects
 prologue
 prologues
 prom
+promethium
 prompt
 prompted
 promptest
@@ -3921,6 +4087,7 @@ props
 prose
 prospectus
 prospectuses
+protactinium
 protagonist
 protagonists
 protege
@@ -3937,10 +4104,12 @@ psalm
 psalms
 psalter
 psalters
+pseudoscientific
 psychologies
 psychologist
 psychologists
 psychology
+pterosaur
 puberty
 publication
 publications
@@ -3982,6 +4151,7 @@ quadrilaterals
 quadrivium
 quadriviums
 quads
+qualia
 qualification
 qualifications
 qualified
@@ -4000,6 +4170,8 @@ quarto
 quartos
 quatrain
 quatrains
+qubit
+qubits
 queried
 queries
 query
@@ -4023,6 +4195,8 @@ quizmasters
 quizzed
 quizzes
 quizzing
+quoin
+quoins
 quotation
 quotations
 quote
@@ -4384,6 +4558,12 @@ rowdy
 rubber
 rubbers
 rubric
+rubricate
+rubricated
+rubricates
+rubricating
+rubricator
+rubricators
 rubrics
 rucksack
 rucksacks
@@ -4473,6 +4653,7 @@ schoolboy
 schoolboys
 schoolbus
 schoolchild
+schoolday
 schooled
 schoolfriend
 schoolfriends
@@ -4524,6 +4705,7 @@ scrabbled
 scrabbles
 scrabbling
 scrapbook
+scrapbooking
 scrapbooks
 scrape
 scraped
@@ -4538,6 +4720,8 @@ scrawl
 scrawled
 scrawling
 scrawls
+screenprint
+screenprints
 scribbler
 scribblers
 script
@@ -4549,6 +4733,7 @@ scripts
 scriptural
 scripture
 scriptures
+scriptwriting
 scrivener
 scroll
 scrolled
@@ -4600,6 +4785,8 @@ sentences
 sentencing
 sermon
 sermons
+sesquipedalian
+sesquipedalians
 session
 sessions
 sewing
@@ -4627,6 +4814,8 @@ shirk
 shirked
 shirking
 shirks
+shoemaking
+shogi
 shorthand
 shorthanded
 shush
@@ -4641,10 +4830,13 @@ shyness
 sic
 sickbay
 sickbays
+sidenote
+sidenotes
 sigh
 sighed
 sighing
 sighs
+signifiers
 silence
 silenced
 silences
@@ -4781,6 +4973,8 @@ somersaulting
 somersaults
 songbook
 songbooks
+songline
+songlines
 sonnet
 sonnets
 sophist
@@ -4793,6 +4987,7 @@ sophomores
 sophomoric
 soporific
 soporifics
+sorites
 sororities
 sorority
 sourcebook
@@ -4843,6 +5038,8 @@ spreadsheet
 spreadsheets
 sprog
 sprogs
+sputnik
+sputniks
 squabble
 squabbled
 squabbles
@@ -4907,6 +5104,10 @@ stencilling
 stencils
 stenographer
 stenographers
+stet
+stets
+stetted
+stetting
 sticker
 stickers
 stipend
@@ -4918,6 +5119,14 @@ storybooks
 storytime
 straggler
 stragglers
+strategise
+strategised
+strategises
+strategising
+strategize
+strategized
+strategizes
+strategizing
 stratigraphy
 streaming
 stress
@@ -4996,6 +5205,8 @@ summing
 sums
 sunhat
 sunhats
+supercontinent
+supercontinents
 superintendent
 superintendents
 superlative
@@ -5052,6 +5263,7 @@ synonyms
 synonymy
 synopses
 synopsis
+synoptic
 syntax
 syntheses
 synthesis
@@ -5067,6 +5279,7 @@ tablet
 tablets
 tadpole
 tadpoles
+taekwondo
 tag
 tagged
 tagging
@@ -5156,6 +5369,7 @@ tenses
 tensest
 tensing
 tenured
+terbium
 term
 termed
 terming
@@ -5163,6 +5377,8 @@ terminologies
 terminology
 termly
 terms
+tesseract
+tesseracts
 test
 tested
 testing
@@ -5211,6 +5427,8 @@ thermometer
 thermometers
 thermos
 thermoses
+theropod
+theropods
 thesauri
 thesaurus
 thesauruses
@@ -5224,6 +5442,7 @@ thud
 thudded
 thudding
 thuds
+thulium
 thumbtack
 thumbtacks
 tick
@@ -5351,6 +5570,8 @@ tricycles
 trigonometry
 trike
 trikes
+trilemma
+trilemmas
 trimester
 trimesters
 tripod
@@ -5415,6 +5636,8 @@ twisters
 tying
 tyke
 tykes
+tympan
+tympans
 typeface
 typefaces
 typescript
@@ -5436,6 +5659,8 @@ umpires
 umpiring
 unabridged
 unabridgeds
+uncial
+uncials
 underachiever
 underachievers
 undergrad
@@ -5571,6 +5796,7 @@ watercolours
 weaving
 webinar
 webinars
+whataboutism
 whisper
 whispered
 whispering
@@ -5593,6 +5819,8 @@ woodsmoke
 woodwork
 woodworking
 woolgathering
+woomera
+woomeras
 wordbook
 wordbooks
 workbook

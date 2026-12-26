@@ -66,6 +66,7 @@ analyzing	ANALYZE: consider in detail and subject to an analysis in order to dis
 anamorphic	pertaining to a kind of distorting optical system
 anapest	a metrical unit with unstressed-unstressed-stressed syllables
 anapests	ANAPEST: a metrical unit with unstressed-unstressed-stressed syllables
+anaphylactic	related to the hypersensitivity known as anaphylaxis
 anaphylaxis	hypersensitivity reaction to the ingestion or injection of a substance (a protein or drug) resulting from prior contact with a substance
 anarchic	without law or control
 anarchically	in a lawless rebellious manner
@@ -232,6 +233,7 @@ anhydrous	without water; especially without water of crystallization
 ani	black tropical American cuckoo
 aniline	oily poisonous liquid amine obtained from nitrobenzene and used to make dyes and plastics and medicines
 animal	a living organism characterized by voluntary movement
+animalistic	like an animal, especially in being savage or driven by instinct
 animals	ANIMAL: a living organism characterized by voluntary movement
 animate	heighten or intensify
 animated	having life or vigor or spirit
@@ -242,7 +244,8 @@ animation	the making of animated cartoons
 animations	ANIMATION: the making of animated cartoons
 animator	the technician who produces animated cartoons
 animators	ANIMATOR: the technician who produces animated cartoons
-animatronics	the construction of robots to look like animals (developed for Disneyland)
+animatronic	worked by electronics so as to move like a living thing; a puppet of this kind
+animatronics	the making of robots that move like living things
 anime	a style of animation developed in Japan, characterized by stylized colorful art and often adult themes
 animism	the doctrine that all natural objects and the universe itself have souls
 animist	one who accepts the doctrine of animism
@@ -362,7 +365,15 @@ anomalously	in an anomalous manner
 anomaly	deviation from the normal or common order or form or rule
 anon	in a little while
 anons	ANON: anonymous people
+anonymise	remove the names or details that identify people
+anonymised	ANONYMISE: remove the names or details that identify people
+anonymises	ANONYMISE: remove the names or details that identify people
+anonymising	ANONYMISE: remove the names or details that identify people
 anonymity	the state of being anonymous
+anonymize	remove the names or details that identify people
+anonymized	ANONYMIZE: remove the names or details that identify people
+anonymizes	ANONYMIZE: remove the names or details that identify people
+anonymizing	ANONYMIZE: remove the names or details that identify people
 anonymous	having no known name or identity or known source
 anonymously	without giving a name
 anopheles	malaria mosquitoes; distinguished by the adult's head-downward stance and absence of breathing tubes in the larvae
@@ -519,6 +530,7 @@ antilock	designed to stop wheels locking when braking
 antimalarial	a medicinal drug used to prevent or treat malaria
 antimatter	matter consisting of elementary particles that are the antiparticles of those making up normal substances
 antimicrobial	capable of destroying or inhibiting the growth of disease-causing microorganisms
+antimicrobials	ANTIMICROBIAL: capable of destroying or inhibiting the growth of disease-causing microorganisms
 antimony	a metallic element having four allotropic forms; used in a wide variety of alloys; found in stibnite
 antinuclear	opposed to nuclear weapons or power
 antioxidant	substance that inhibits oxidation or inhibits reactions promoted by oxygen or peroxides
@@ -540,6 +552,7 @@ antiphonals	ANTIPHONAL: containing or using responses; alternating
 antiphons	ANTIPHON: a verse or song to be chanted or sung in response
 antipodal	relating to the antipodes or situated at opposite sides of the earth
 antipodals	ANTIPODAL: relating to the antipodes or situated at opposite sides of the earth
+antipode	direct opposite
 antipodean	relating to the antipodes or situated at opposite sides of the earth
 antipodeans	ANTIPODEAN: a person from Australia or New Zealand
 antipodes	any two places or regions on diametrically opposite sides of the Earth

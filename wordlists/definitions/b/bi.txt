@@ -11,6 +11,7 @@ biathlon	a sport combining skiing and rifle shooting
 biathlons	BIATHLON: a sport combining skiing and rifle shooting
 bib	a napkin tied under the chin of a child while eating
 bibbed	having a bib
+bibimbap	a Korean dish of rice topped with vegetables, meat and egg
 bible	the sacred writings of the Christian religions
 bibles	BIBLE: the sacred writings of the Christian religions
 biblical	of or pertaining to or contained in or in accordance with the Bible
@@ -43,6 +44,8 @@ biceps	any skeletal muscle having two origins (but especially the muscle that fl
 bicepses	BICEPS: any skeletal muscle having two origins (but especially the muscle that flexes the forearm)
 bichir	an African freshwater fish with an elongated body
 bichirs	BICHIR: an African freshwater fish with an elongated body
+bichon	a small, curly-coated white dog
+bichons	BICHON: a small, curly-coated white dog
 bicker	argue over petty things
 bickered	BICKER: argue over petty things
 bickerer	one who argues over petty things
@@ -105,6 +108,7 @@ bigamists	BIGAMIST: someone who marries one person while already legally married
 bigamous	of illegal marriage to a second person while legally married to a first
 bigamy	the state of having two spouses at the same time
 bigeye	red fishes of American coastal tropical waters having very large eyes and rough scales
+bigfoot	a large hairy ape-like creature said to live in the forests of North America
 bigged	BIG: above average in size or number or quantity or magnitude or extent
 bigger	large or big relative to something else
 biggest	BIG: above average in size or number or quantity or magnitude or extent
@@ -155,6 +159,8 @@ bilberries	BILBERRY: blue-black berries similar to American blueberries
 bilberry	blue-black berries similar to American blueberries
 bilbies	BILBY: bandicoot with leathery ears like a rabbit
 bilby	bandicoot with leathery ears like a rabbit
+bildungsroman	a novel about someone's growing up
+bildungsromane	BILDUNGSROMAN: a novel about someone's growing up
 bile	a digestive juice secreted by the liver and stored in the gallbladder; aids in the digestion of fats
 bilge	where the sides of the vessel curve in to form the bottom
 bilged	BILGE: where the sides of the vessel curve in to form the bottom
@@ -284,6 +290,8 @@ biodiesel	fuel made from plant oils or animal fats
 biodiversity	the diversity of plant and animal life in a particular habitat (or in the world as a whole)
 bioecology	the study of living things and their environment
 bioengineering	the branch of engineering science in which biological science is used to study the relation between workers and their environments
+bioethicist	someone who studies the ethics of medicine and biology
+bioethicists	BIOETHICIST: someone who studies the ethics of medicine and biology
 bioethics	the branch of ethics that studies moral values in the biomedical sciences
 biofeedback	a training program in which a person is given information about physiological processes (heart rate or blood pressure) that is not normally available with the goal of gaining conscious control of them
 biofilm	a thin layer of microbes clinging to a surface
@@ -302,6 +310,7 @@ biographies	BIOGRAPHY: an account of the series of events making up a person's l
 biography	an account of the series of events making up a person's life
 biohazard	hazard to humans or the environment resulting from biological agents or conditions
 biohazards	BIOHAZARD: hazard to humans or the environment resulting from biological agents or conditions
+bioinformatics	the use of computing to study biological data
 biologic	pertaining to biology or to life and living things
 biological	pertaining to biology or to life and living things
 biologically	with respect to biology
@@ -309,6 +318,7 @@ biologist	a scientist who studies living organisms
 biologists	BIOLOGIST: a scientist who studies living organisms
 biology	the science that studies living organisms
 bioluminescence	luminescence produced by physiological processes (as in the firefly)
+bioluminescent	(of living organisms) emitting light
 biomarker	a measurable sign of a biological state
 biomarkers	BIOMARKER: a measurable sign of a biological state
 biomass	the total mass of living matter in a given unit area
@@ -370,6 +380,8 @@ biplane	old fashioned airplane; has two wings one above the other
 biplanes	BIPLANE: old fashioned airplane; has two wings one above the other
 bipolar	of or relating to manic depressive illness
 biracial	consisting of or combining two races
+birb	a bird, affectionately
+birbs	BIRB: a bird, affectionately
 birch	any betulaceous tree or shrub of the genus Betula having a thin peeling bark
 birched	BIRCH: any betulaceous tree or shrub of the genus Betula having a thin peeling bark
 bircher	BIRCH: any betulaceous tree or shrub of the genus Betula having a thin peeling bark
@@ -396,6 +408,7 @@ birdied	BIRDIE: shoot in one stroke under par
 birdieing	BIRDIE: shoot in one stroke under par
 birdies	BIRDIE: shoot in one stroke under par
 birding	BIRD: warm-blooded egg-laying vertebrates characterized by feathers and forelimbs modified as wings
+birdlife	the birds of a place
 birdlike	resembling a bird
 birdman	a man who keeps or studies birds; also an aviator
 birds	BIRD: warm-blooded egg-laying vertebrates characterized by feathers and forelimbs modified as wings
@@ -408,7 +421,11 @@ birdwatching	BIRDWATCH: watch and study birds in their natural habitat
 birdying	BIRDIE: score one under par on a golf hole
 biretta	a stiff cap with ridges across the crown; worn by Roman Catholic clergy
 birettas	BIRETTA: a stiff cap with ridges across the crown; worn by Roman Catholic clergy
+biro	a pen that has a small metal ball as the point of transfer of ink to paper
+biros	BIRO: a pen that has a small metal ball as the point of transfer of ink to paper
 birth	the time when something begins (especially life)
+birthdate	the date on which someone was born
+birthdates	BIRTHDATE: the date on which someone was born
 birthday	an anniversary of the day on which a person was born (or the celebration of it)
 birthdays	BIRTHDAY: an anniversary of the day on which a person was born (or the celebration of it)
 birthed	BIRTH: the time when something begins (especially life)
@@ -426,6 +443,8 @@ birthrights	BIRTHRIGHT: a right or privilege that you are entitled to at birth
 births	BIRTH: the time when something begins (especially life)
 birthstone	a gem linked to the month of one's birth
 birthstones	BIRTHSTONE: a gem linked to the month of one's birth
+biryani	an Indian dish made with highly seasoned rice and meat or fish or vegetables
+biryanis	BIRYANI: an Indian dish made with highly seasoned rice and meat or fish or vegetables
 biscotti	BISCOTTO: crisp twice-baked Italian biscuits
 biscuit	small round bread leavened with baking-powder or soda
 biscuits	BISCUIT: small round bread leavened with baking-powder or soda

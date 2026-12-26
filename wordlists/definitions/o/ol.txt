@@ -31,3 +31,5 @@ olives	OLIVE: of a yellow-green color similar to that of an unripe olive
 olivine	a mineral consisting of magnesium iron silicate; a source of magnesium
 olm	European aquatic salamander with permanent external gills that lives in caves
 olms	OLM: European aquatic salamander with permanent external gills that lives in caves
+olympiad	a staging of the Olympic Games; an international contest in a school subject
+olympiads	OLYMPIAD: a staging of the Olympic Games; an international contest in a school subject

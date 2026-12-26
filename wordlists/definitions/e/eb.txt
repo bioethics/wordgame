@@ -2,6 +2,8 @@ ebb	flow back or recede
 ebbed	EBB: flow back or recede
 ebbing	a gradual decline (in size or strength or power or number)
 ebbs	EBB: flow back or recede
+ebike	a bicycle with an electric motor
+ebikes	EBIKE: a bicycle with an electric motor
 ebonies	EBONY: a very dark black
 ebony	a very dark black
 ebook	a book published in digital form, to be read on a screen

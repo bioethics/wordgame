@@ -225,6 +225,8 @@ toolshed	a shed for storing tools
 toolsheds	TOOLSHED: a shed for storing tools
 tooltip	a small box of help text shown when the pointer hovers over something
 tooltips	TOOLTIP: a small box of help text shown when the pointer hovers over something
+toon	a cartoon character
+toons	TOON: a cartoon character
 toot	a blast of a horn
 tooted	TOOT: a blast of a horn
 tooter	one who toots
@@ -395,6 +397,8 @@ tossing	TOSS: throw or toss with a light motion
 tossup	an unpredictable phenomenon
 tossups	TOSSUP: an unpredictable phenomenon
 tost	TOSS: tossed
+tostada	a crisp fried tortilla with toppings
+tostadas	TOSTADA: a crisp fried tortilla with toppings
 tot	a young child
 total	the whole amount
 totaled	TOTAL: the whole amount
@@ -532,6 +536,8 @@ towing	TOW: the act of hauling something (as a vehicle) by means of a hitch or r
 towline	a rope used in towing
 towlines	TOWLINE: a rope used in towing
 town	an urban area with a fixed boundary that is smaller than a city
+townhome	a house in a row, sharing walls with its neighbours
+townhomes	TOWNHOME: a house in a row, sharing walls with its neighbours
 townhouse	a house in a connected row
 townhouses	TOWNHOUSE: a house in a connected row
 townie	resident of a college town not affiliated with the college

@@ -42,6 +42,7 @@ weaponry	weapons considered collectively
 weapons	WEAPON: any instrument or instrumentality used in fighting or hunting
 wear	be dressed in
 wearable	suitable for wear or able to be worn
+wearables	WEARABLE: a small computer worn on the body, such as a smartwatch
 wearer	a person who wears or carries or displays something as a body covering or accessory
 wearers	WEARER: a person who wears or carries or displays something as a body covering or accessory
 wearied	exhausted
@@ -225,6 +226,8 @@ weightlifters	WEIGHTLIFTER: an athlete who lifts barbells
 weightlifting	bodybuilding by exercise that involves lifting weights
 weights	WEIGHT: the vertical force exerted by a mass as a result of gravity
 weighty	having relatively great weight; heavy
+weimaraner	large breed of hound having a smooth greyish coat; originated in Germany
+weimaraners	WEIMARANER: large breed of hound having a smooth greyish coat; originated in Germany
 weir	a low dam built across a stream to raise its level or divert its flow
 weird	suggesting the operation of supernatural influences
 weirded	WEIRD: strike as odd
@@ -329,6 +332,8 @@ westing	distance travelled westward
 westward	toward the west
 westwards	toward the west
 wet	wetness caused by water
+weta	a large, spiny, flightless New Zealand insect
+wetas	WETA: a large, spiny, flightless New Zealand insect
 wether	male sheep especially a castrated one
 wetland	a low area where the land is saturated with water
 wetlands	WETLAND: a low area where the land is saturated with water

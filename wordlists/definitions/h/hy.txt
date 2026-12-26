@@ -98,6 +98,7 @@ hydroxy	being or containing a hydroxyl group
 hydroxyl	the monovalent group -OH in such compounds as bases and some acids and alcohols
 hyena	doglike nocturnal mammal of Africa and southern Asia that feeds chiefly on carrion
 hyenas	HYENA: doglike nocturnal mammal of Africa and southern Asia that feeds chiefly on carrion
+hygge	cosy contentment, in the Danish style
 hygiene	a condition promoting sanitary practices
 hygienic	tending to promote or preserve health
 hygienically	in a hygienic manner
@@ -132,12 +133,15 @@ hyperbolic	enlarged beyond truth or reasonableness
 hypercritical	inclined to judge too severely
 hypercritically	in an excessively critical way
 hypercube	a cube-like shape in four or more dimensions
+hyperdrive	in science fiction, an engine that goes faster than light
+hyperdrives	HYPERDRIVE: in science fiction, an engine that goes faster than light
 hyperglycemia	abnormally high blood sugar usually associated with diabetes
 hyperinflation	extremely rapid rise in prices
 hyperlink	a link from a hypertext file to another location or file; typically activated by clicking on a highlighted word or icon at a particular location on the screen
 hyperlinked	HYPERLINK: connected by a clickable link
 hyperlinking	HYPERLINK: connecting by a clickable link
 hyperlinks	HYPERLINK: a link from a hypertext file to another location or file; typically activated by clicking on a highlighted word or icon at a particular location on the screen
+hyperlocal	to do with a very small area
 hypermarket	a huge supermarket (usually built on the outskirts of a town)
 hypermarkets	HYPERMARKET: a huge supermarket (usually built on the outskirts of a town)
 hypermedia	a multimedia system in which related items of information are connected and can be presented together

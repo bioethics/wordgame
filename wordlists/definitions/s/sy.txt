@@ -156,6 +156,7 @@ synonyms	SYNONYM: two words that can be interchanged in a context are said to be
 synonymy	the semantic relation that holds between two words that can (in a given context) express the same meaning
 synopses	SYNOPSIS: a brief summary
 synopsis	a sketchy summary of the main points of an argument or theory
+synoptic	giving a general view of the whole
 synovial	relating to or secreting synovia
 syntactic	of or relating to or conforming to the rules of syntax
 syntactical	of or relating to or conforming to the rules of syntax
@@ -183,6 +184,7 @@ synthetize	combine into a whole
 synthetized	SYNTHETIZE: combine into a whole
 synthetizes	SYNTHETIZE: combine into a whole
 synthetizing	SYNTHETIZE: combine into a whole
+synthpop	pop music made mainly with synthesisers
 synths	SYNTH: an electronic musical instrument
 syphilis	a common venereal disease caused by the treponema pallidum spirochete; symptoms change through progressive stages; can be congenital (transmitted through the placenta)
 syphilitic	of or relating to or infected with syphilis
@@ -191,6 +193,8 @@ syphon	a tube running from the liquid in a vessel to a lower level outside the v
 syphoned	SYPHON: a tube running from the liquid in a vessel to a lower level outside the vessel so that gravity forces the liquid through the tube
 syphoning	SYPHON: a tube running from the liquid in a vessel to a lower level outside the vessel so that gravity forces the liquid through the tube
 syphons	SYPHON: a tube running from the liquid in a vessel to a lower level outside the vessel so that gravity forces the liquid through the tube
+syrah	another name for shiraz
+syrahs	SYRAH: another name for shiraz
 syringe	a medical instrument used to inject or withdraw fluids
 syringed	SYRINGE: a medical instrument used to inject or withdraw fluids
 syringes	SYRINGE: a medical instrument used to inject or withdraw fluids

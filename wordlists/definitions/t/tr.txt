@@ -18,17 +18,21 @@ tracheotomy	a surgical operation that creates an opening into the trachea with a
 tracing	the act of drawing a plan or diagram or outline
 tracings	TRACING: the act of drawing a plan or diagram or outline
 track	a line or route along which something travels or moves
+trackable	capable of being traced or tracked
 trackage	the railway tracks of a system; the right to run trains on another's track
 trackball	an electronic device consisting of a rotatable ball in a housing; used to position the cursor and move images on a computer screen
 trackballs	TRACKBALL: an electronic device consisting of a rotatable ball in a housing; used to position the cursor and move images on a computer screen
 tracked	TRACK: a line or route along which something travels or moves
 tracker	someone who tracks down game
 trackers	TRACKER: someone who tracks down game
+trackies	tracksuit trousers
 tracking	TRACK: a line or route along which something travels or moves
 trackless	having no tracks
 trackpad	a flat panel moved over with a finger to control a computer's pointer
 trackpads	TRACKPAD: a flat panel moved over with a finger to control a computer's pointer
+trackpants	tracksuit trousers
 tracks	TRACK: a line or route along which something travels or moves
+trackside	beside a track
 tracksuit	a loose warm outfit worn for exercise
 tracksuits	TRACKSUIT: a loose warm outfit worn for exercise
 tract	an extended area of land
@@ -41,6 +45,7 @@ tracts	TRACT: an extended area of land
 trad	traditional jazz as revived in the 1950s
 tradable	able to be traded
 trade	the commercial exchange (buying and selling on domestic or international markets) of goods and services
+tradecraft	skill acquired through experience in a trade; often used to discuss skill in espionage
 traded	TRADE: the commercial exchange (buying and selling on domestic or international markets) of goods and services
 trademark	a distinctive characteristic or attribute
 trademarked	TRADEMARK: a distinctive characteristic or attribute
@@ -54,6 +59,8 @@ trades	TRADE: the commercial exchange (buying and selling on domestic or interna
 tradesman	a merchant who owns or manages a shop
 tradesmen	TRADESMAN: a merchant who owns or manages a shop
 tradespeople	people engaged in trade
+tradie	a tradesperson, such as a plumber or electrician
+tradies	TRADIE: a tradesperson, such as a plumber or electrician
 trading	buying or selling securities or commodities
 tradition	an inherited pattern of thought or action
 traditional	consisting of or derived from tradition
@@ -88,6 +95,8 @@ trailblazing	pioneering and leading the way
 trailed	TRAIL: a track or mark left by something that has passed
 trailer	an unpowered vehicle towed behind a car or truck; also a short preview of a film
 trailers	TRAILER: an unpowered vehicle towed behind a car or truck; also a short preview of a film
+trailhead	the beginning of a trail
+trailheads	TRAILHEAD: the beginning of a trail
 trailing	TRAIL: a track or mark left by something that has passed
 trails	TRAIL: a track or mark left by something that has passed
 train	create by training and teaching
@@ -107,6 +116,8 @@ trains	TRAIN: create by training and teaching
 trainspotter	a person who collects train numbers as a hobby
 trainspotters	TRAINSPOTTER: a person who collects train numbers as a hobby
 trainspotting	the hobby of recording train numbers
+trainwreck	a disaster that is hard to look away from
+trainwrecks	TRAINWRECK: a disaster that is hard to look away from
 traipse	walk or tramp about
 traipsed	TRAIPSE: walk or tramp about
 traipses	TRAIPSE: walk or tramp about
@@ -735,6 +746,8 @@ trilateral	involving three parties
 trilaterals	TRILATERAL: involving three parties
 trilbies	TRILBY: a hat made of felt with a creased crown
 trilby	a hat made of felt with a creased crown
+trilemma	a choice between three unwelcome options
+trilemmas	TRILEMMA: a choice between three unwelcome options
 trilingual	using or knowing three languages
 trill	a note that alternates rapidly with another note a semitone above it
 trilled	TRILL: a note that alternates rapidly with another note a semitone above it

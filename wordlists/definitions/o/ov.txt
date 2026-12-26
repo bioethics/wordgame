@@ -120,6 +120,7 @@ overdoses	OVERDOSE: dose too heavily
 overdosing	OVERDOSE: dose too heavily
 overdraft	a draft in excess of the credit balance
 overdrafts	OVERDRAFT: a draft in excess of the credit balance
+overdramatic	making too much drama of things
 overdraw	draw more money from than is available
 overdrawing	OVERDRAW: draw more money from than is available
 overdrawn	having withdrawn more than the bank balance
@@ -224,6 +225,7 @@ overheated	heated beyond a safe or desirable point
 overheating	OVERHEAT: get excessively and undesirably hot
 overheats	OVERHEAT: get excessively and undesirably hot
 overhung	OVERHANG: hang over
+overhyped	promoted beyond its merits
 overindulge	overeat or eat immodestly; make a pig of oneself
 overindulged	OVERINDULGE: overeat or eat immodestly; make a pig of oneself
 overindulgence	excessive indulgence
@@ -346,6 +348,7 @@ overrunning	OVERRUN: invade in great numbers
 overruns	OVERRUN: invade in great numbers
 overs	OVER: at or to a point across intervening space etc.
 oversampling	sampling at a higher rate than necessary
+oversaturated	having too much of something
 oversaw	OVERSEE: supervise
 oversea	being or passing over or across the sea
 overseas	beyond or across the sea

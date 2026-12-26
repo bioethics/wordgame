@@ -2,6 +2,8 @@ koala	sluggish tailless Australian arboreal marsupial with grey furry ears and c
 koalas	KOALA: sluggish tailless Australian arboreal marsupial with grey furry ears and coat; feeds on eucalyptus leaves and bark
 koan	a paradoxical anecdote or a riddle that has no solution; used in Zen Buddhism to show the inadequacy of logical reasoning
 koans	KOAN: a paradoxical anecdote or a riddle that has no solution; used in Zen Buddhism to show the inadequacy of logical reasoning
+kobold	a goblin or household spirit in German folklore
+kobolds	KOBOLD: a goblin or household spirit in German folklore
 kohl	a cosmetic preparation used by women in Egypt and Arabia to darken the edges of their eyelids
 kohlrabi	fleshy turnip-shaped edible stem of the kohlrabi plant
 kohlrabies	KOHLRABI: a vegetable with a swollen edible stem

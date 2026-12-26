@@ -27,6 +27,10 @@ facedown	with the face downward
 faceless	without a face or identity
 facelift	plastic surgery to remove wrinkles and other signs of aging from your face; an incision is made near the hair line and skin is pulled back and excess tissue is excised
 facelifts	FACELIFT: plastic surgery to remove wrinkles and other signs of aging from your face; an incision is made near the hair line and skin is pulled back and excess tissue is excised
+facemask	a covering for the face, worn for protection
+facemasks	FACEMASK: a covering for the face, worn for protection
+faceoff	a confrontation; the start of play in ice hockey
+faceoffs	FACEOFF: a confrontation; the start of play in ice hockey
 facepalm	the gesture of putting a hand to the face in dismay
 facepalmed	FACEPALM: the gesture of putting a hand to the face in dismay
 facepalming	FACEPALM: the gesture of putting a hand to the face in dismay
@@ -91,6 +95,8 @@ factory	a plant consisting of one or more buildings with facilities for manufact
 factotum	a servant employed to do a variety of jobs
 factotums	FACTOTUM: a servant employed to do a variety of jobs
 facts	FACT: a piece of information about circumstances that exist or events that have occurred
+factsheet	a page of information on a subject
+factsheets	FACTSHEET: a page of information on a subject
 factual	existing in act or fact
 factually	as a fact or based on fact
 facultative	able to exist under more than one set of conditions
@@ -270,11 +276,15 @@ famishing	FAMISH: be hungry; go without food
 famous	widely known and esteemed
 famously	in a manner or to an extent that is well known
 fan	a device for creating a current of air by movement of a surface or surfaces
+fanart	pictures by fans of the characters they love
+fanarts	FANART: pictures by fans of the characters they love
 fanatic	a person motivated by irrational enthusiasm (as for a cause)
 fanatical	marked by excessive enthusiasm for and intense devotion to a cause or idea
 fanatically	in a passionately fanatic manner
 fanaticism	excessive intolerance of opposing views
 fanatics	FANATIC: a person motivated by irrational enthusiasm (as for a cause)
+fanbase	all the fans of a performer, team or show
+fanbases	FANBASE: all the fans of a performer, team or show
 fanboy	an obsessive male fan
 fanboys	FANBOY: an obsessive male fan
 fanciable	attractive
@@ -301,6 +311,8 @@ fanfics	FANFIC: stories written by fans about existing characters
 fanfiction	stories written by fans using the characters or world of someone else's work
 fang	canine tooth of a carnivorous animal; used to seize and tear its prey
 fanged	having fangs
+fangirl	a female fan, especially an obsessive one; to behave like one
+fangirls	FANGIRL: a female fan, especially an obsessive one; to behave like one
 fanglike	resembling a fang
 fangs	FANG: canine tooth of a carnivorous animal; used to seize and tear its prey
 fanlight	a semicircular window over a door or window; usually has sash bars like the ribs of a fan
@@ -367,6 +379,8 @@ farmlands	FARMLAND: a rural area where farming is practiced
 farms	FARM: workplace consisting of farm buildings and cultivated land as a unit
 farmstead	a farm together with its buildings
 farmsteads	FARMSTEAD: a farm together with its buildings
+farmworker	someone who works on a farm
+farmworkers	FARMWORKER: someone who works on a farm
 farmyard	an area adjacent to farm buildings
 farmyards	FARMYARD: an area adjacent to farm buildings
 faro	a card game in which players bet against the dealer on the cards he will draw from a dealing box
@@ -450,6 +464,8 @@ fatalities	FATALITY: a death resulting from an accident or a disaster
 fatality	a death resulting from an accident or a disaster
 fatally	with fatal consequences or implications
 fatalness	the quality of being fatal
+fatass	a fat person
+fatasses	FATASS: a fat person
 fate	an event (or a course of events) that will inevitably happen in the future
 fated	FATE: an event (or a course of events) that will inevitably happen in the future
 fateful	having momentous consequences; of decisive importance
@@ -527,6 +543,8 @@ faunas	FAUNA: all the animal life in a particular region or period
 fauns	FAUN: ancient Italian deity in human shape, with horns, pointed ears and a goat's tail; equivalent to Greek satyr
 faux	not genuine or real; being an imitation of the genuine article
 fave	favourite
+favela	a Brazilian shanty town
+favelas	FAVELA: a Brazilian shanty town
 faves	FAVE: favourite
 favor	promote over another
 favorable	encouraging or approving or pleasing

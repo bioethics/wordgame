@@ -113,6 +113,7 @@ culvert	a transverse and totally enclosed drain under a road or railway
 culverts	CULVERT: a transverse and totally enclosed drain under a road or railway
 cum	the thick white fluid containing spermatozoa that is ejaculated by the male genital tract
 cumbersome	difficult to handle or use especially because of size or weight
+cumbia	a Latin American dance and music, first from Colombia
 cumin	aromatic seeds of the cumin herb of the carrot family
 cummerbund	a broad pleated sash worn as formal dress with a tuxedo
 cummerbunds	CUMMERBUND: a broad pleated sash worn as formal dress with a tuxedo
@@ -199,6 +200,7 @@ curiosities	CURIOSITY: a state in which you want to learn more about something
 curiosity	a state in which you want to learn more about something
 curious	beyond or deviating from the usual or expected
 curiously	in a manner differing from the usual or expected
+curium	a radioactive transuranic metallic element; produced by bombarding plutonium with helium nuclei
 curl	form a curl, curve, or kink
 curled	CURL: form a curl, curve, or kink
 curler	a mechanical device consisting of a cylindrical tube around which the hair is wound to curl it
@@ -330,12 +332,14 @@ customer	someone who pays for goods or services
 customers	CUSTOMER: someone who pays for goods or services
 customhouse	a government building where customs are collected and where ships are cleared to enter or leave the country
 customhouses	CUSTOMHOUSE: a government building where customs are collected and where ships are cleared to enter or leave the country
+customisable	able to be altered to suit the user
 customisation	the act of changing something to suit a need
 customisations	CUSTOMISATION: the act of changing something to suit a need
 customise	make to specifications
 customised	CUSTOMISE: make to specifications
 customises	CUSTOMISE: make to specifications
 customising	CUSTOMISE: make to specifications
+customizable	able to be altered to suit the user
 customization	the act of changing something to suit a need
 customizations	CUSTOMIZATION: the act of changing something to suit a need
 customize	make to specifications
@@ -386,3 +390,4 @@ cuttlefishes	CUTTLEFISH: ten-armed oval-bodied cephalopod with narrow fins as lo
 cutup	a person who clowns around
 cutups	CUTUP: a person who clowns around
 cutwater	the front edge of a ship's bow
+cuz	because

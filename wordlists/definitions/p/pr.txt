@@ -58,6 +58,7 @@ pranking	PRANK: acting like a clown or buffoon
 pranks	PRANK: acting like a clown or buffoon
 prankster	someone who plays practical jokes on others
 pranksters	PRANKSTER: someone who plays practical jokes on others
+praseodymium	a soft yellowish-white trivalent metallic element of the rare earth group; can be recovered from bastnasite or monazite by an ion-exchange process
 prat	the fleshy part of the human body that you sit on
 prate	speak (about unimportant matters) rapidly and incessantly
 prated	PRATE: speak (about unimportant matters) rapidly and incessantly
@@ -111,6 +112,7 @@ prearranges	PREARRANGE: arrange beforehand
 prearranging	PREARRANGE: arrange beforehand
 prebend	the stipend assigned by a cathedral to a canon
 prebendary	a canon who receives a prebend for serving the church
+prebuilt	built beforehand
 precalculus	the mathematics studied before calculus
 precalculuses	PRECALCULUS: the mathematics studied before calculus
 precancerous	of or relating to a growth that is not malignant but is likely to become so if not treated
@@ -368,6 +370,7 @@ preloading	PRELOAD: load in advance
 preloads	PRELOAD: load in advance
 prelude	something that serves as a preceding event or introduces what follows
 preludes	PRELUDE: something that serves as a preceding event or introduces what follows
+premade	made beforehand
 premarital	relating to events before a marriage
 premature	too soon or too hasty
 prematurely	too soon; in a premature manner
@@ -397,6 +400,7 @@ premisses	PREMISS: a statement that is assumed to be true and from which a concl
 premium	payment for insurance
 premiums	PREMIUM: payment for insurance
 premixed	mixed in advance
+premodern	from before modern times
 premolar	a tooth having two cusps or points; located between the incisors and the molars
 premolars	PREMOLAR: a tooth having two cusps or points; located between the incisors and the molars
 premonition	a feeling of evil to come
@@ -473,6 +477,8 @@ prepossessing	creating a favorable impression
 preposterous	so unreasonable as to invite derision
 preposterously	so as to arouse or deserve laughter
 prepped	PREP: preparatory school work done outside school (especially at home)
+prepper	someone who stocks up for a coming disaster
+preppers	PREPPER: someone who stocks up for a coming disaster
 preppie	a student of or person like a private school
 preppier	PREPPIE: a student of or person like a private school
 preppies	PREPPIE: a student of or person like a private school
@@ -958,6 +964,8 @@ probe	question or examine thoroughly and closely
 probed	PROBE: question or examine thoroughly and closely
 probes	PROBE: question or examine thoroughly and closely
 probing	PROBE: question or examine thoroughly and closely
+probiotic	containing live bacteria thought to be good for the gut; a food or pill of this kind
+probiotics	PROBIOTIC: containing live bacteria thought to be good for the gut; a food or pill of this kind
 probity	complete and confirmed integrity; having strong moral principles
 problem	a state of difficulty that needs to be resolved
 problematic	open to doubt or debate
@@ -1110,6 +1118,8 @@ proficiently	in a proficient manner
 proficients	PROFICIENT: a person skilled at something
 profile	an analysis (often in graphical form) representing the extent to which something exhibits various characteristics
 profiled	PROFILE: an analysis (often in graphical form) representing the extent to which something exhibits various characteristics
+profiler	someone who works out what an unknown criminal is like
+profilers	PROFILER: someone who works out what an unknown criminal is like
 profiles	PROFILE: an analysis (often in graphical form) representing the extent to which something exhibits various characteristics
 profiling	PROFILE: an analysis (often in graphical form) representing the extent to which something exhibits various characteristics
 profit	the excess of revenues over outlays in a given period of time (including depreciation and other non-cash expenses)
@@ -1249,6 +1259,7 @@ promenade	a leisurely walk (usually in some public place)
 promenaded	PROMENADE: a leisurely walk (usually in some public place)
 promenades	PROMENADE: a leisurely walk (usually in some public place)
 promenading	PROMENADE: a leisurely walk (usually in some public place)
+promethium	a soft silvery metallic element of the rare earth group having no stable isotope; was discovered in radioactive form as a fission product of uranium
 prominence	the state of being prominent: widely known or eminent
 prominent	having a quality that thrusts itself into attention
 prominently	in a prominent way
@@ -1459,6 +1470,7 @@ proscribing	PROSCRIBE: command against
 proscription	a decree that prohibits something
 proscriptions	PROSCRIPTION: a decree that prohibits something
 prose	ordinary writing as distinguished from verse
+prosecco	a sparkling Italian white wine
 prosecute	conduct a prosecution in a court of law
 prosecuted	PROSECUTE: conduct a prosecution in a court of law
 prosecutes	PROSECUTE: conduct a prosecution in a court of law
@@ -1527,9 +1539,12 @@ prostrating	PROSTRATE: get into a prostrate position, as in submission
 prostration	an abrupt failure of function or complete physical exhaustion
 prostrations	PROSTRATION: an abrupt failure of function or complete physical exhaustion
 prosy	lacking wit or imagination
+protactinium	a short-lived radioactive metallic element formed from uranium and disintegrating into actinium and then into lead
 protagonist	a person who backs a politician or a team etc.
 protagonists	PROTAGONIST: a person who backs a politician or a team etc.
+protea	a South African shrub with large cone-like flowers
 protean	taking on different forms
+proteas	PROTEA: a South African shrub with large cone-like flowers
 protease	any enzyme that catalyzes the splitting of proteins into smaller peptide fractions and amino acids by a process known as proteolysis
 proteases	PROTEASE: any enzyme that catalyzes the splitting of proteins into smaller peptide fractions and amino acids by a process known as proteolysis
 protect	shield from danger, injury, destruction, or damage

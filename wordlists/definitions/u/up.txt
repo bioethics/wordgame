@@ -24,6 +24,8 @@ updated	UPDATE: modernize or bring up to date
 updater	a program or person that brings something up to date
 updates	UPDATE: modernize or bring up to date
 updating	UPDATE: modernize or bring up to date
+updo	a hairstyle with the hair pinned up
+updos	UPDO: a hairstyle with the hair pinned up
 updraft	a strong upward air current
 updrafts	UPDRAFT: a strong upward air current
 updraught	an upward current of air
@@ -33,7 +35,9 @@ upended	turned up on end
 upending	turning upside down; setting on end
 upends	UPEND: set, turn, or stand on end
 upfront	frank and honest
+upgradable	able to be upgraded
 upgrade	rate higher; raise in value or esteem
+upgradeable	able to be upgraded
 upgraded	UPGRADE: rate higher; raise in value or esteem
 upgrades	UPGRADE: rate higher; raise in value or esteem
 upgrading	UPGRADE: rate higher; raise in value or esteem
@@ -66,6 +70,8 @@ upliftings	UPLIFTING: the rise of something
 uplifts	UPLIFT: fill with high spirits; fill with optimism
 uplighter	a lamp that shines light upward
 uplighters	UPLIGHTER: a lamp that shines light upward
+uplink	a signal sent up to a satellite
+uplinks	UPLINK: a signal sent up to a satellite
 upload	transfer a file or program to a central computer from a smaller computer or a computer at a remote location
 uploaded	UPLOAD: transfer a file or program to a central computer from a smaller computer or a computer at a remote location
 uploading	UPLOAD: transfer a file or program to a central computer from a smaller computer or a computer at a remote location

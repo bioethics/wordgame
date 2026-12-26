@@ -98,6 +98,8 @@ tigress	a female tiger
 tigresses	TIGRESS: a female tiger
 tike	a young person of either sex
 tikes	TIKE: a young person of either sex
+tiki	a carved Polynesian figure; a style of bar with a South Seas theme
+tikis	TIKI: a carved Polynesian figure; a style of bar with a South Seas theme
 tikka	pieces of meat marinated in spices and cooked in a tandoor
 tikkas	TIKKA: pieces of meat marinated in spices and cooked in a tandoor
 til	until
@@ -137,6 +139,8 @@ timbre	the distinctive property of a complex sound (a voice or noise or musical 
 timbres	TIMBRE: the distinctive property of a complex sound (a voice or noise or musical sound)
 time	an instance or single occasion for some event
 timed	regularly spaced in time
+timeframe	the period in which something is planned to happen
+timeframes	TIMEFRAME: the period in which something is planned to happen
 timekeeper	an official who keeps track of the time elapsed
 timekeepers	TIMEKEEPER: an official who keeps track of the time elapsed
 timekeeping	the act or process of determining the time
@@ -198,6 +202,7 @@ tinder	material for starting a fire
 tinderbox	a box for holding tinder
 tinderboxes	TINDERBOX: a box for holding tinder
 tine	prong on a fork or pitchfork or antler
+tinea	a fungal infection of the skin, such as athlete's foot
 tines	TINE: prong on a fork or pitchfork or antler
 tinfoil	foil made of tin or an alloy of tin and lead
 tinful	the amount a tin holds

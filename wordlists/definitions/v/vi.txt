@@ -83,6 +83,7 @@ victualling	VICTUAL: any substance that can be used as food
 victuals	any substance that can be used as food
 vicuna	small wild cud-chewing Andean animal similar to the guanaco but smaller; valued for its fleecy undercoat
 vicunas	VICUNA: small wild cud-chewing Andean animal similar to the guanaco but smaller; valued for its fleecy undercoat
+vid	a video
 video	the visible part of a television transmission
 videocassette	a cassette for videotape
 videocassettes	VIDEOCASSETTE: a cassette for videotape
@@ -92,6 +93,11 @@ videoconferencing	VIDEOCONFERENCE: a meeting held by video link
 videodisc	a digital recording (as of a movie) on an optical disk that can be played on a computer or a television set
 videodiscs	VIDEODISC: a digital recording (as of a movie) on an optical disk that can be played on a computer or a television set
 videoed	VIDEO: record on video
+videogame	a game played on a screen
+videogames	VIDEOGAME: a game played on a screen
+videographer	someone who makes videos
+videographers	VIDEOGRAPHER: someone who makes videos
+videography	the making of videos
 videoing	VIDEO: record on video
 videophone	a telephone that shows the caller's picture
 videophones	VIDEOPHONE: a telephone that shows the caller's picture
@@ -101,6 +107,7 @@ videotaped	VIDEOTAPE: a video recording made on magnetic tape
 videotapes	VIDEOTAPE: a video recording made on magnetic tape
 videotaping	VIDEOTAPE: a video recording made on magnetic tape
 videotex	an interactive system displaying text on a screen
+vids	VID: a video
 vie	compete for something; engage in a contest; measure oneself against others
 vied	VIE: compete for something; engage in a contest; measure oneself against others
 vies	VIE: compete for something; engage in a contest; measure oneself against others
@@ -152,6 +159,8 @@ villager	one who has lived in a village most of their life
 villagers	VILLAGER: one who has lived in a village most of their life
 villages	VILLAGE: a community of people smaller than a town
 villain	a wicked or evil person; someone who does evil deliberately
+villainess	a woman villain
+villainesses	VILLAINESS: a woman villain
 villainies	VILLAINY: the quality of evil by virtue of villainous behavior
 villainous	extremely wicked
 villainously	in a villainous way
@@ -168,6 +177,8 @@ villus	a minute hairlike projection on mucous membrane
 vim	a healthy capacity for vigorous activity
 vinaigrette	oil and vinegar with mustard and garlic
 vinaigrettes	VINAIGRETTE: oil and vinegar with mustard and garlic
+vindaloo	a very hot Indian curry
+vindaloos	VINDALOO: a very hot Indian curry
 vindicate	show to be right by providing justification or proof
 vindicated	VINDICATE: show to be right by providing justification or proof
 vindicates	VINDICATE: show to be right by providing justification or proof
@@ -397,3 +408,5 @@ vizier	a high official in a Muslim government (especially in the Ottoman Empire)
 viziers	VIZIER: a high official in a Muslim government (especially in the Ottoman Empire)
 vizor	a brim that projects to the front to shade the eyes
 vizors	VIZOR: a brim that projects to the front to shade the eyes
+vizsla	Hungarian hunting dog resembling the Weimaraner but having a rich deep red coat
+vizslas	VIZSLA: Hungarian hunting dog resembling the Weimaraner but having a rich deep red coat

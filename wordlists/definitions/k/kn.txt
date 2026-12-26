@@ -35,6 +35,8 @@ kneeler	a board (sometimes cushioned) for someone to kneel on
 kneelers	KNEELER: a board (sometimes cushioned) for someone to kneel on
 kneeling	KNEEL: rest one's weight on one's knees
 kneels	KNEEL: rest one's weight on one's knees
+kneepad	a pad worn to protect the knee
+kneepads	KNEEPAD: a pad worn to protect the knee
 knees	KNEE: hinge joint in the human leg connecting the tibia and fibula with the femur and protected in front by the patella
 knell	the sound of a bell rung slowly to announce a death or a funeral or the end of something
 knelled	KNELL: the sound of a bell rung slowly to announce a death or a funeral or the end of something

@@ -11,6 +11,7 @@ orangeades	ORANGEADE: sweetened beverage of diluted orange juice
 orangeries	ORANGERY: a place where oranges are grown; a plantation of orange trees in warm climes or a greenhouse in cooler areas
 orangery	a place where oranges are grown; a plantation of orange trees in warm climes or a greenhouse in cooler areas
 oranges	ORANGE: round yellow to orange fruit of any of several citrus trees
+orangey	somewhat orange
 orangutan	large long-armed ape of Borneo and Sumatra having arboreal habits
 orangutang	large long-armed ape of Borneo and Sumatra having arboreal habits
 orangutangs	ORANGUTANG: large long-armed ape of Borneo and Sumatra having arboreal habits
@@ -209,6 +210,8 @@ orphanages	ORPHANAGE: a public institution for the care of orphans
 orphaned	ORPHAN: a child who has lost both parents
 orphaning	ORPHAN: a child who has lost both parents
 orphans	ORPHAN: a child who has lost both parents
+orreries	ORRERY: planetarium consisting of an apparatus that illustrates the relative positions and motions of bodies in the solar system by rotation and revolution of balls moved by wheelwork; sometimes incorporated in a clock
+orrery	planetarium consisting of an apparatus that illustrates the relative positions and motions of bodies in the solar system by rotation and revolution of balls moved by wheelwork; sometimes incorporated in a clock
 orthodontia	the branch of dentistry dealing with the prevention or correction of irregularities of the teeth
 orthodontic	of or relating to or involving or practicing orthodontics
 orthodontics	the branch of dentistry dealing with the prevention or correction of irregularities of the teeth
@@ -233,3 +236,4 @@ orthopedist	a specialist in correcting deformities of the skeletal system (espec
 orthopedists	ORTHOPEDIST: a specialist in correcting deformities of the skeletal system (especially in children)
 orthorhombic	of a crystal with three unequal perpendicular axes
 orthotics	supports worn in shoes to correct foot problems
+orzo	pasta shaped like pearls of barley; frequently prepared with lamb in Greek cuisine

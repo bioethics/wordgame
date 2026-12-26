@@ -35,6 +35,8 @@ arboreal	of or relating to or formed by trees
 arboreta	ARBORETUM: a garden for growing trees
 arboretum	a facility where trees and shrubs are cultivated for exhibition
 arboretums	ARBORETUM: a facility where trees and shrubs are cultivated for exhibition
+arborist	a specialist in treating damaged trees
+arborists	ARBORIST: a specialist in treating damaged trees
 arbors	ARBOR: a framework that supports climbing plants
 arborvitae	any of several Asian and North American conifers of the genera Thuja and Thujopsis
 arborvitaes	ARBORVITAE: any of several Asian and North American conifers of the genera Thuja and Thujopsis
@@ -150,6 +152,8 @@ area	a particular geographical region of indefinite boundary (usually serving so
 areas	AREA: a particular geographical region of indefinite boundary (usually serving some special purpose or distinguished by its people or culture or geography)
 arena	a particular environment or walk of life
 arenas	ARENA: a particular environment or walk of life
+arepa	a flat round corn cake from Colombia and Venezuela, often filled
+arepas	AREPA: a flat round corn cake from Colombia and Venezuela, often filled
 ares	Greek god of war; son of Zeus and Hera; identified with Roman Mars
 argali	wild sheep of semidesert regions in central Asia
 argalis	ARGALI: wild sheep of semidesert regions in central Asia
@@ -290,6 +294,7 @@ arresters	ARRESTER: a restraint that slows airplanes as they land on the flight 
 arresting	ARREST: take into custody
 arrests	ARREST: take into custody
 arrhythmia	an abnormal rate of muscle contractions in the heart
+arrhythmias	ARRHYTHMIA: an abnormal rate of muscle contractions in the heart
 arrhythmic	lacking a steady rhythm
 arrival	accomplishment of an objective
 arrivals	ARRIVAL: accomplishment of an objective
@@ -323,6 +328,8 @@ arsenals	ARSENAL: a military structure where arms and ammunition and other milit
 arsenic	a white powdered poisonous trioxide of arsenic; used in manufacturing glass and as a pesticide (rat poison) and weed killer
 arsenide	a compound of arsenic with a more positive element
 arses	ARSE: the fleshy part of the human body that you sit on
+arsewipe	a contemptible person
+arsewipes	ARSEWIPE: a contemptible person
 arsing	ARSE: wasting time or messing about
 arson	malicious burning to destroy property
 arsonist	a criminal who illegally sets fire to property

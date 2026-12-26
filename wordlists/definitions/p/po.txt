@@ -125,6 +125,8 @@ polarized	POLARIZE: cause to vibrate in a definite pattern
 polarizer	a filter that lets through light vibrating in one direction
 polarizes	POLARIZE: cause to vibrate in a definite pattern
 polarizing	POLARIZE: cause to vibrate in a definite pattern
+polaroid	an instant photograph
+polaroids	POLAROID: an instant photograph
 pole	a long (usually round) rod of wood or metal or plastic
 poleax	an ax used to slaughter cattle; has a hammer opposite the blade
 poleaxe	an ax used to slaughter cattle; has a hammer opposite the blade
@@ -250,6 +252,7 @@ poly	a polytechnic
 polyacrylamide	a synthetic polymer used in water treatment and gels
 polyamide	a polymer containing repeated amide groups
 polyamories	POLYAMORY: the practice of having several romantic relationships at once with consent
+polyamorous	having several loving relationships at once, openly
 polyamory	the practice of having several romantic relationships at once with consent
 polyandry	polygamy in which a woman has more than one husband at a time
 polycarbonate	a strong, clear tough plastic
@@ -332,6 +335,10 @@ pomander	a ball of sweet-smelling substances
 pomanders	POMANDER: a ball of sweet-smelling substances
 pomegranate	large globular fruit having many seeds with juicy red pulp in a tough brownish-red rind
 pomegranates	POMEGRANATE: large globular fruit having many seeds with juicy red pulp in a tough brownish-red rind
+pomelo	a very large citrus fruit like a sweet grapefruit
+pomelos	POMELO: a very large citrus fruit like a sweet grapefruit
+pomeranian	breed of very small compact long-haired dogs of the spitz type
+pomeranians	POMERANIAN: breed of very small compact long-haired dogs of the spitz type
 pommel	strike, usually with the fist
 pommeled	POMMEL: strike, usually with the fist
 pommeling	POMMEL: strike, usually with the fist
@@ -415,9 +422,12 @@ poodle	an intelligent dog with a heavy curly solid-colored coat that is usually 
 poodles	POODLE: an intelligent dog with a heavy curly solid-colored coat that is usually clipped; an old breed sometimes trained as sporting dogs or as performing dogs
 pooed	POO: faeces
 poof	offensive term for a homosexual man
+poofier	POOFY: puffed up and fluffy
+poofiest	POOFY: puffed up and fluffy
 poofs	POOF: offensive term for a homosexual man
 poofter	an offensive word for a gay man
 poofters	POOFTER: an offensive word for a gay man
+poofy	puffed up and fluffy
 pooh	faeces, or an exclamation of scorn
 poohed	POOH: faeces, or an exclamation of scorn
 poohing	POOH: faeces, or an exclamation of scorn
@@ -474,6 +484,8 @@ poppy	annual or biennial or perennial herbs having showy flowers
 poppycock	senseless talk
 poppyseed	the tiny seed of the poppy used in baking
 pops	POP: bulge outward
+popsicle	a frozen flavoured treat on a stick
+popsicles	POPSICLE: a frozen flavoured treat on a stick
 populace	people in general considered as a whole
 populaces	POPULACE: people in general considered as a whole
 popular	regarded with great favor, approval, or affection especially by the general public
@@ -507,6 +519,7 @@ porcelains	PORCELAIN: ceramic ware made of a more or less translucent ceramic
 porch	a structure attached to the exterior of a building often forming a covered entrance
 porches	PORCH: a structure attached to the exterior of a building often forming a covered entrance
 porcine	relating to or suggesting swine
+porcini	a brown wild mushroom prized in Italian cooking
 porcupine	relatively large rodents with sharp erectile bristles mingled with the fur
 porcupines	PORCUPINE: relatively large rodents with sharp erectile bristles mingled with the fur
 pore	any tiny hole admitting passage of a liquid (fluid or gas)
@@ -665,6 +678,7 @@ postcards	POSTCARD: a card for sending messages by post without an envelope
 postcode	a code of letters and digits added to a postal address to aid in the sorting of mail
 postcodes	POSTCODE: a code of letters and digits added to a postal address to aid in the sorting of mail
 postcolonial	relating to the period after colonial rule ended
+postcolonialism	the study of the effects of colonial rule after it ends
 postdate	be later in time
 postdated	POSTDATE: be later in time
 postdates	POSTDATE: be later in time
@@ -881,6 +895,9 @@ powering	POWER: possession of controlling influence
 powerless	lacking power
 powerlessly	in a powerless manner
 powerlessness	the quality of lacking strength or power; being weak and feeble
+powerlifter	someone who competes at lifting heavy weights
+powerlifters	POWERLIFTER: someone who competes at lifting heavy weights
+powerlifting	the sport of lifting heavy weights in three set lifts
 powerpoint	a slide presentation; also a power socket (Australian)
 powers	POWER: possession of controlling influence
 powertrain	the parts of a vehicle that produce and deliver power to the wheels

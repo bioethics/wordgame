@@ -193,6 +193,7 @@ rearranges	REARRANGE: put into a new order or arrangement
 rearranging	REARRANGE: put into a new order or arrangement
 rearrested	REARREST: arrest again
 rears	REAR: the back of a military formation or procession
+rearview	showing what is behind, as a car's mirror does
 rearward	direction toward the rear
 rearwards	REARWARD: direction toward the rear
 reason	a rational motive for a belief or action
@@ -250,6 +251,10 @@ reawaken	awaken once again
 reawakened	REAWAKEN: awaken once again
 reawakening	REAWAKEN: awaken once again
 reawakens	REAWAKEN: awaken once again
+rebalance	bring back into balance
+rebalanced	REBALANCE: bring back into balance
+rebalances	REBALANCE: bring back into balance
+rebalancing	REBALANCE: bring back into balance
 rebate	a refund of some fraction of the amount paid
 rebated	REBATE: a refund of some fraction of the amount paid
 rebates	REBATE: a refund of some fraction of the amount paid
@@ -278,6 +283,10 @@ rebound	spring back; spring away from an impact
 rebounded	REBOUND: spring back; spring away from an impact
 rebounding	REBOUND: spring back; spring away from an impact
 rebounds	REBOUND: spring back; spring away from an impact
+rebrand	give a product or company a new name or image
+rebranded	REBRAND: give a product or company a new name or image
+rebranding	REBRAND: give a product or company a new name or image
+rebrands	REBRAND: give a product or company a new name or image
 rebroadcast	a broadcast that repeated at a later time
 rebroadcasted	REBROADCAST: a broadcast that repeated at a later time
 rebroadcasting	REBROADCAST: a broadcast that repeated at a later time
@@ -317,6 +326,9 @@ recalculating	RECALCULATE: calculate anew
 recalculation	the act of calculating again (usually to eliminate errors or to include additional data)
 recalculations	RECALCULATION: the act of calculating again (usually to eliminate errors or to include additional data)
 recalibrate	adjust again for accuracy
+recalibrated	RECALIBRATE: adjust again for accuracy
+recalibrates	RECALIBRATE: adjust again for accuracy
+recalibrating	RECALIBRATE: adjust again for accuracy
 recalibration	adjustment again for accuracy
 recall	recall knowledge from memory; have a recollection
 recalled	RECALL: recall knowledge from memory; have a recollection
@@ -645,6 +657,7 @@ recreates	RECREATE: give new life or energy to
 recreating	RECREATE: give new life or energy to
 recreation	an activity that diverts or amuses or stimulates
 recreational	of or relating to recreation
+recreationally	for enjoyment
 recreations	RECREATION: an activity that diverts or amuses or stimulates
 recriminate	return an accusation against someone or engage in mutual accusations; charge in return
 recriminated	RECRIMINATE: return an accusation against someone or engage in mutual accusations; charge in return
@@ -745,6 +758,8 @@ reddens	REDDEN: turn red, as if in embarrassment or shame
 redder	RED: red color or pigment; the chromatic color resembling the hue of blood
 reddest	RED: red color or pigment; the chromatic color resembling the hue of blood
 reddish	of a color at the end of the color spectrum (next to orange); resembling the color of blood or cherries or tomatoes or rubies
+redditor	someone who uses the website Reddit
+redditors	REDDITOR: someone who uses the website Reddit
 redecorate	redo the decoration of an apartment or house
 redecorated	REDECORATE: redo the decoration of an apartment or house
 redecorates	REDECORATE: redo the decoration of an apartment or house
@@ -1137,6 +1152,10 @@ refrain	the part of a song where a soloist is joined by a group of singers
 refrained	REFRAIN: the part of a song where a soloist is joined by a group of singers
 refraining	REFRAIN: the part of a song where a soloist is joined by a group of singers
 refrains	REFRAIN: the part of a song where a soloist is joined by a group of singers
+reframe	put in a new frame; express in a different way
+reframed	REFRAME: put in a new frame; express in a different way
+reframes	REFRAME: put in a new frame; express in a different way
+reframing	REFRAME: put in a new frame; express in a different way
 refreeze	freeze again
 refreezes	REFREEZE: freeze again
 refreezing	REFREEZE: freeze again
@@ -1149,6 +1168,7 @@ refreshing	imparting vitality and energy
 refreshingly	in a manner that relieves fatigue and restores vitality
 refreshment	snacks and drinks served as a light meal
 refreshments	REFRESHMENT: snacks and drinks served as a light meal
+refried	fried again, as Mexican beans are
 refrigerant	any substance used to provide cooling (as in a refrigerator)
 refrigerants	REFRIGERANT: any substance used to provide cooling (as in a refrigerator)
 refrigerate	cool or chill in or as if in a refrigerator
@@ -1237,6 +1257,7 @@ regexes	REGEX: a pattern used to match text in computing
 regexp	a pattern used to match text in computing
 regexps	REGEXP: a pattern used to match text in computing
 reggae	popular music originating in the West Indies; repetitive bass riffs and regular chords played on the off beat by a guitar
+reggaeton	a dance music from Puerto Rico with rap and Caribbean rhythms
 regicide	the act of killing a king
 regicides	REGICIDE: the act of killing a king
 regime	the organization that is the governing authority of a political unit
@@ -1361,11 +1382,18 @@ rehire	hire again
 rehired	REHIRE: hire again
 rehires	REHIRE: hire again
 rehiring	REHIRE: hire again
+rehome	find a new home for, especially a pet
+rehomed	REHOME: find a new home for, especially a pet
+rehomes	REHOME: find a new home for, especially a pet
+rehoming	REHOME: find a new home for, especially a pet
 rehouse	put up in a new or different housing
 rehoused	REHOUSE: put up in a new or different housing
 rehouses	REHOUSE: put up in a new or different housing
 rehousing	REHOUSE: put up in a new or different housing
 rehydrate	restore water to
+rehydrated	REHYDRATE: restore water to
+rehydrates	REHYDRATE: restore water to
+rehydrating	REHYDRATE: restore water to
 reification	regarding something abstract as a material thing
 reign	have sovereign power
 reigned	REIGN: have sovereign power
@@ -1376,6 +1404,10 @@ reignites	REIGNITE: ignite anew, as of something burning
 reigniting	REIGNITE: ignite anew, as of something burning
 reigns	REIGN: have sovereign power
 reiki	a Japanese therapy based on channelling energy through the hands
+reimagine	think of or present in a new way
+reimagined	REIMAGINE: think of or present in a new way
+reimagines	REIMAGINE: think of or present in a new way
+reimagining	REIMAGINE: think of or present in a new way
 reimbursable	able to be paid back
 reimburse	pay back for some expense incurred
 reimbursed	REIMBURSE: pay back for some expense incurred
@@ -1600,7 +1632,8 @@ relighted	RELIGHT: light again
 relighting	RELIGHT: light again
 relights	RELIGHT: light again
 religion	a strong belief in a supernatural power or powers that control human destiny
-religionists	RELIGIONIST: a person addicted to religion or a religious zealot
+religionist	a religious person, especially a zealous one
+religionists	RELIGIONIST: a religious person, especially a zealous one
 religions	RELIGION: a strong belief in a supernatural power or powers that control human destiny
 religiosity	exaggerated or affected piety and religious zeal
 religious	concerned with sacred matters or religion or the church
@@ -1804,6 +1837,7 @@ renascence	a second or new birth
 renascences	RENASCENCE: a second or new birth
 renascent	rising again as to new life and vigor
 rend	tear or be torn violently
+rendang	a dry, spicy Indonesian curry of meat cooked in coconut milk
 rended	REND: tear or be torn violently
 render	cause to become
 rendered	RENDER: cause to become
@@ -1888,6 +1922,10 @@ reoccur	happen again
 reoccurred	REOCCUR: happen again
 reoccurring	REOCCUR: happen again
 reoccurs	REOCCUR: happen again
+reoffend	commit another crime
+reoffended	REOFFEND: commit another crime
+reoffending	REOFFEND: commit another crime
+reoffends	REOFFEND: commit another crime
 reopen	open again or anew
 reopened	REOPEN: open again or anew
 reopening	REOPEN: open again or anew
@@ -2086,6 +2124,10 @@ repossesses	REPOSSESS: regain possession of something
 repossessing	REPOSSESS: regain possession of something
 repossession	the action of regaining possession (especially the seizure of collateral securing a loan that is in default)
 repossessions	REPOSSESSION: the action of regaining possession (especially the seizure of collateral securing a loan that is in default)
+repost	post again online; something posted again
+reposted	REPOST: post again online; something posted again
+reposting	REPOST: post again online; something posted again
+reposts	REPOST: post again online; something posted again
 repot	put in a new, usually larger, pot
 repots	REPOT: put in a new, usually larger, pot
 repotted	REPOT: put in a new, usually larger, pot
@@ -3022,6 +3064,10 @@ rewatched	REWATCH: watch again; a second viewing
 rewatches	REWATCH: watch again; a second viewing
 rewatching	watching again; a second or later viewing
 rewatchings	REWATCHING: watching again; a second or later viewing
+rewild	return land to its wild state
+rewilded	REWILD: return land to its wild state
+rewilding	returning land to its wild state
+rewilds	REWILD: return land to its wild state
 rewind	wind (up) again
 rewindable	able to be wound back
 rewinder	a device that winds something back

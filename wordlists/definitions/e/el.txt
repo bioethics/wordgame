@@ -236,6 +236,7 @@ elusive	difficult to describe
 elusively	in a elusive way
 elusiveness	the quality of being difficult to grasp or pin down
 elution	the process of extracting one material from another by washing with a solvent to remove adsorbed material from an adsorbent (as in washing of loaded ion-exchange resins to remove captured ions); used to obtain uranium ions
+elven	of elves
 elver	young eel
 elvers	ELVER: young eel
 elves	an acronym for emissions of light and very low frequency perturbations due to electromagnetic pulse sources; extremely bright extremely short (less than a msec) electrical flashes forming a huge ring (up to 400 km diameter) in the ionosphere

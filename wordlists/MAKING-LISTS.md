@@ -536,6 +536,15 @@ What the session history, the commits and the author's Drive show:
   MULTITHREADING, SERVERLESS. **Not a rule
   for the whole dictionary**: 39% of it scores below 2.0, RUNTY (1.39) and
   TRIFFID (1.45) included.
+- **26 December, later.** The same net thrown over everyday words: 1,511 forms of
+  890 bases (HEADSHOT, LIGHTBULB, ROADMAP, foods, dogs, dinosaurs, Australian
+  plants). Same bar, but 424 of the bases are below it or doubtful for another
+  reason, and went in by group: print-shop words, Australian and New Zealand
+  words, elements, and so on. TRILEMMA and SORITES came in this time.
+  970 of the forms went on themed lists. The doubtful words, the near misses and
+  the reasons are in
+  [everyday-review-26-december.md](everyday-review-26-december.md), awaiting the
+  author's verdict.
 
 Not found anywhere these sessions can reach: the tool or chat that produced
 the ranked lists and the later batches. The ranking, the drift into

@@ -35,6 +35,8 @@ nudges	NUDGE: to push against gently
 nudging	NUDGE: to push against gently
 nudibranch	any of various marine gastropods of the suborder Nudibranchia having a shell-less and often beautifully colored body
 nudibranchs	NUDIBRANCH: any of various marine gastropods of the suborder Nudibranchia having a shell-less and often beautifully colored body
+nudie	a film or picture showing naked people; naked
+nudies	NUDIE: a film or picture showing naked people; naked
 nudism	going without clothes as a social practice
 nudist	a person who practices nudity for reasons of health or religion
 nudists	NUDIST: a person who practices nudity for reasons of health or religion
@@ -99,6 +101,8 @@ numismatic	relating to coins
 numismatics	NUMISMATIC: relating to coins
 numismatist	a collector and student of money (and coins in particular)
 numismatists	NUMISMATIST: a collector and student of money (and coins in particular)
+numpties	NUMPTY: a foolish person
+numpty	a foolish person
 numskull	a stupid person; these words are used to express a low opinion of someone's intelligence
 numskulls	NUMSKULL: a stupid person; these words are used to express a low opinion of someone's intelligence
 nun	a woman religious

@@ -44,7 +44,10 @@ yap	bark in a high-pitched tone
 yapped	YAP: bark in a high-pitched tone
 yapper	YAP: bark in a high-pitched tone
 yappers	YAPPER: a noisy small dog or talkative person
+yappier	YAPPY: given to yapping
+yappiest	YAPPY: given to yapping
 yapping	YAP: bark in a high-pitched tone
+yappy	given to yapping
 yaps	YAP: bark in a high-pitched tone
 yard	a unit of length equal to 3 feet; defined as 91.44 centimeters; originally taken to be the average length of a stride
 yardage	distance measured in the aggregate number of yards

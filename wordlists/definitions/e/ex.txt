@@ -747,6 +747,7 @@ extravagantly	in an abundant manner
 extravaganza	any lavishly staged or spectacular entertainment
 extravaganzas	EXTRAVAGANZA: any lavishly staged or spectacular entertainment
 extravehicular	outside a spacecraft
+extraversion	the tendency to be outgoing
 extravert	an outgoing, sociable person
 extraverted	being concerned with the social and physical environment
 extraverts	EXTRAVERT: an outgoing, sociable person

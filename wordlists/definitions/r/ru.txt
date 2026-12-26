@@ -41,6 +41,12 @@ rubiest	RUBY: a transparent piece of ruby that has been cut and polished and is 
 ruble	the basic unit of money in Russia
 rubles	RUBLE: the basic unit of money in Russia
 rubric	an authoritative rule of conduct or procedure
+rubricate	mark or print in red
+rubricated	RUBRICATE: mark or print in red
+rubricates	RUBRICATE: mark or print in red
+rubricating	RUBRICATE: mark or print in red
+rubricator	someone who added the red letters to a manuscript or early book
+rubricators	RUBRICATOR: someone who added the red letters to a manuscript or early book
 rubrics	RUBRIC: an authoritative rule of conduct or procedure
 rubs	RUB: move over something with pressure
 ruby	a transparent piece of ruby that has been cut and polished and is valued as a precious gem
@@ -48,6 +54,8 @@ ruched	RUCHE: gathered into pleats or folds
 ruck	a crowd especially of ordinary or undistinguished persons or things
 rucked	RUCK: a crowd especially of ordinary or undistinguished persons or things
 rucking	RUCK: a crowd especially of ordinary or undistinguished persons or things
+ruckman	in Australian Rules, the player who contests the ball at a bounce
+ruckmen	RUCKMAN: in Australian Rules, the player who contests the ball at a bounce
 rucks	RUCK: a crowd especially of ordinary or undistinguished persons or things
 rucksack	a bag carried by a strap on your back or shoulder
 rucksacks	RUCKSACK: a bag carried by a strap on your back or shoulder

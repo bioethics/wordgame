@@ -23,6 +23,7 @@ ablated
 ablative
 ablaze
 able
+abled
 abler
 ablest
 ably
@@ -286,6 +287,7 @@ agricultural
 agronomic
 aground
 ahead
+ahistorical
 aided
 ailing
 aimless
@@ -437,6 +439,7 @@ analytic
 analytical
 analyzed
 anamorphic
+anaphylactic
 anarchic
 anarchistic
 anatomic
@@ -466,9 +469,11 @@ anguished
 angular
 anhydrous
 animal
+animalistic
 animate
 animated
 animating
+animatronic
 animist
 animistic
 anionic
@@ -553,6 +558,7 @@ aortic
 apace
 apart
 apathetic
+apeshit
 aphrodisiac
 apical
 apiece
@@ -800,6 +806,7 @@ auspicious
 austere
 austerer
 austerest
+austral
 authentic
 authenticated
 authorial
@@ -963,6 +970,7 @@ barest
 barfly
 bargain
 bargainer
+bariatric
 baritone
 barmier
 barmiest
@@ -998,6 +1006,7 @@ bastardised
 bastardized
 bated
 bats
+batshit
 battered
 battier
 battiest
@@ -1179,6 +1188,7 @@ biographic
 biographical
 biologic
 biological
+bioluminescent
 biomechanical
 biomedical
 bionic
@@ -1401,7 +1411,9 @@ booziest
 boozy
 border
 bordered
+borderless
 borderline
+boreal
 bored
 boring
 boringly
@@ -1425,6 +1437,7 @@ bottom
 bottomed
 bottomless
 bouffant
+bougie
 bouncier
 bounciest
 bouncing
@@ -1573,7 +1586,9 @@ brusque
 brusquely
 brusquer
 brusquest
+brut
 brutal
+brutalist
 brutally
 brute
 brutish
@@ -1669,6 +1684,7 @@ butter
 butterier
 butteriest
 buttery
+butthurt
 buttoned
 buttressed
 buxom
@@ -2084,6 +2100,7 @@ circus
 cissy
 citric
 citrus
+citrusy
 city
 citywide
 civic
@@ -2370,6 +2387,7 @@ complimentary
 composed
 composite
 compositional
+compostable
 compound
 compounded
 comprehended
@@ -2480,6 +2498,7 @@ consensual
 consenting
 consequent
 consequential
+consequentialist
 conservative
 conserved
 considerable
@@ -2662,6 +2681,7 @@ countable
 counter
 counterbalanced
 counterclockwise
+countercultural
 counterfactual
 counterfeit
 counterintuitive
@@ -2777,7 +2797,11 @@ crestfallen
 cretinous
 criminal
 crimson
+cringey
+cringier
+cringiest
 cringing
+cringy
 crinkled
 crinklier
 crinkliest
@@ -2932,6 +2956,8 @@ custodial
 custom
 customary
 customer
+customisable
+customizable
 cut
 cutaneous
 cute
@@ -2993,6 +3019,7 @@ dandy
 dang
 danger
 dangerous
+dangly
 danish
 dank
 danker
@@ -3696,6 +3723,7 @@ doubtful
 doubtfully
 doubting
 doubtlessly
+douchey
 doughier
 doughiest
 doughtier
@@ -3839,6 +3867,7 @@ dullest
 dully
 duly
 dumb
+dumbass
 dumber
 dumbest
 dumbfounded
@@ -3866,6 +3895,7 @@ dustiest
 dusty
 dutiful
 dwarf
+dwarven
 dwindling
 dyadic
 dyed
@@ -3974,6 +4004,7 @@ egoistic
 egotistic
 egotistical
 egregious
+eidetic
 eight
 eighteen
 eighteenth
@@ -4032,6 +4063,7 @@ elongated
 eloquent
 else
 elusive
+elven
 elvish
 emaciated
 emancipated
@@ -4738,6 +4770,7 @@ flamboyant
 flameproof
 flaming
 flammable
+flappy
 flaring
 flash
 flasher
@@ -4812,6 +4845,7 @@ flooded
 flooder
 floodlighted
 floodlit
+floofy
 floored
 flop
 floppier
@@ -5118,6 +5152,9 @@ fucking
 fuddled
 fueled
 fugitive
+fuglier
+fugliest
+fugly
 fulfilled
 full
 fuller
@@ -5260,6 +5297,8 @@ geeky
 gelatinous
 gelded
 gemmed
+genderfluid
+genderqueer
 genealogical
 general
 generalised
@@ -5453,6 +5492,9 @@ goofiest
 goofy
 gooier
 gooiest
+goopier
+goopiest
+goopy
 gorgeous
 gorgeously
 gorier
@@ -5548,6 +5590,7 @@ greener
 greenest
 greenhouse
 greenish
+greenlit
 greenly
 gregarious
 grey
@@ -5566,7 +5609,10 @@ grimly
 grimmer
 grimmest
 grimy
+grippier
+grippiest
 gripping
+grippy
 grislier
 grisliest
 grisly
@@ -5906,6 +5952,7 @@ hesitating
 heterocyclic
 heterodox
 heterogeneous
+heteronormative
 heterosexual
 heterozygous
 heuristic
@@ -5948,6 +5995,7 @@ hippie
 hippy
 hired
 hirsute
+hissy
 histologic
 histological
 historic
@@ -6076,6 +6124,7 @@ huge
 hugely
 huger
 hugest
+huggable
 hugger
 hulking
 human
@@ -6155,6 +6204,7 @@ hyperactive
 hyperbaric
 hyperbolic
 hypercritical
+hyperlocal
 hypersensitive
 hypertensive
 hypertrophic
@@ -6265,6 +6315,7 @@ immunological
 immunosuppressive
 immutable
 impacted
+impactful
 impaired
 impalpable
 impartial
@@ -6587,6 +6638,7 @@ iniquitous
 initial
 initiative
 initiatory
+injectable
 injudicious
 injunctive
 injured
@@ -6696,6 +6748,7 @@ intentional
 intently
 inter
 interactive
+interagency
 interbred
 intercellular
 intercessory
@@ -6750,6 +6803,7 @@ interrupted
 interscholastic
 intersecting
 intersectional
+interspecies
 interstate
 interstellar
 interstitial
@@ -7011,6 +7065,7 @@ kept
 ketogenic
 key
 keyed
+keyless
 khaki
 killing
 kin
@@ -7313,6 +7368,7 @@ liked
 likelier
 likeliest
 likely
+likeminded
 likest
 lilac
 lilting
@@ -7478,6 +7534,7 @@ loveliest
 lovelorn
 lovely
 lovesick
+lovestruck
 loving
 lovingly
 low
@@ -7605,7 +7662,10 @@ malleable
 malnourished
 malodorous
 malted
+maltier
+maltiest
 maltreated
+malty
 mammalian
 mammary
 mammoth
@@ -7645,6 +7705,7 @@ many
 marauding
 marble
 marbled
+mardy
 marginal
 marine
 mariner
@@ -7667,6 +7728,7 @@ marvellous
 marvelous
 masculine
 masked
+maskless
 masochistic
 mass
 massive
@@ -8151,6 +8213,7 @@ multiethnic
 multifaceted
 multifarious
 multifunctional
+multigenerational
 multilateral
 multilevel
 multilingual
@@ -8166,6 +8229,7 @@ multipurpose
 multiracial
 multistorey
 multistory
+multitalented
 multitudinous
 multivariate
 mum
@@ -8182,6 +8246,9 @@ murkiest
 murkily
 murky
 murmuring
+musclier
+muscliest
+muscly
 muscular
 musculoskeletal
 mushier
@@ -8354,6 +8421,8 @@ nettled
 nettlesome
 neural
 neuralgic
+neurodivergent
+neurodiverse
 neurogenic
 neurologic
 neurological
@@ -8361,6 +8430,8 @@ neuromuscular
 neuronal
 neurosurgical
 neurotic
+neurotoxic
+neurotypical
 neuter
 neutered
 neutral
@@ -8448,6 +8519,7 @@ noncommittal
 noncompetitive
 nonconforming
 nonconformist
+nonconsensual
 noncustodial
 nondairy
 nondenominational
@@ -8571,6 +8643,7 @@ nuclear
 nucleated
 nude
 nudest
+nudie
 nudist
 nuggety
 null
@@ -8603,6 +8676,7 @@ oafish
 oafishly
 oak
 oaken
+oaky
 obdurate
 obedient
 obese
@@ -8715,6 +8789,7 @@ olfactory
 oligarchic
 oligarchical
 olive
+ombre
 ominous
 omnibus
 omnidirectional
@@ -8786,6 +8861,7 @@ oracular
 oral
 orally
 orange
+orangey
 oratorical
 orbicular
 orbital
@@ -8890,6 +8966,7 @@ overcast
 overcautious
 overconfident
 overdone
+overdramatic
 overdressed
 overdue
 overeager
@@ -8901,6 +8978,7 @@ overhand
 overhanded
 overhead
 overheated
+overhyped
 overjoyed
 overland
 overloaded
@@ -8918,6 +8996,7 @@ overprotective
 overreaching
 overriding
 overripe
+oversaturated
 oversea
 overseas
 oversensitive
@@ -8947,6 +9026,7 @@ owner
 oxidative
 oxidised
 oxidized
+oxymoronic
 pacey
 pacier
 paciest
@@ -9005,6 +9085,7 @@ paneled
 panicked
 panicky
 panoramic
+pansexual
 pantheist
 pantheistic
 panzer
@@ -9552,6 +9633,7 @@ politest
 politic
 political
 polluted
+polyamorous
 polyamory
 polychrome
 polycrystalline
@@ -9577,6 +9659,9 @@ pompously
 pondering
 ponderous
 pontifical
+poofier
+poofiest
+poofy
 poor
 poorer
 poorest
@@ -9666,6 +9751,7 @@ prayerful
 preachier
 preachiest
 preachy
+prebuilt
 precancerous
 precarious
 precast
@@ -9715,6 +9801,7 @@ prejudiced
 prejudicial
 preliminary
 preliterate
+premade
 premarital
 premature
 premed
@@ -9723,6 +9810,7 @@ premenstrual
 premier
 premiere
 premium
+premodern
 premonitory
 prenatal
 prenuptial
@@ -9851,6 +9939,7 @@ probably
 probationary
 probative
 probing
+probiotic
 problem
 problematic
 problematical
@@ -9978,6 +10067,8 @@ pry
 prying
 pseudo
 pseudonymous
+pseudoscientific
+psionic
 psychedelic
 psychiatric
 psychic
@@ -10050,6 +10141,9 @@ punitive
 punk
 punker
 punkest
+punnier
+punniest
+punny
 puny
 pupal
 pupillary
@@ -10252,6 +10346,7 @@ rarefied
 rarely
 rarer
 rarest
+rarified
 raring
 rascal
 rascally
@@ -10317,6 +10412,7 @@ rearguard
 rearing
 rearmost
 rearrest
+rearview
 rearward
 reasonable
 reasoned
@@ -10423,6 +10519,7 @@ refractive
 refractory
 refreshed
 refreshing
+refried
 refrigerant
 refrigerated
 refrigerating
@@ -10667,6 +10764,7 @@ ricketier
 ricketiest
 rickety
 riddled
+rideable
 ridged
 ridiculous
 rife
@@ -10720,6 +10818,7 @@ ritzy
 rival
 riveting
 road
+roadless
 roadside
 roadworthy
 roan
@@ -11794,6 +11893,7 @@ smokier
 smokiest
 smoking
 smoky
+smol
 smoldering
 smooth
 smoothed
@@ -12041,6 +12141,7 @@ spaciest
 spacious
 spaciously
 spacy
+spammy
 spangled
 spanking
 spar
@@ -12257,6 +12358,7 @@ stabler
 stablest
 stably
 staccato
+stackable
 stacked
 staff
 staffer
@@ -12643,6 +12745,7 @@ subordinate
 subordinating
 subscribed
 subscript
+subsea
 subsequent
 subservient
 subsidiary
@@ -12741,6 +12844,7 @@ supercharged
 supercilious
 superconductive
 supercritical
+superfast
 superficial
 superfine
 superfluous
@@ -12752,6 +12856,7 @@ supermassive
 supernatant
 supernatural
 supernumerary
+superpowered
 supersaturated
 superscript
 supersonic
@@ -12805,6 +12910,7 @@ surrounded
 surrounding
 survivable
 surviving
+sus
 susceptible
 suspect
 suspected
@@ -12896,6 +13002,7 @@ syncretic
 synergistic
 synonymous
 synonymously
+synoptic
 synovial
 syntactic
 syntactical
@@ -12959,9 +13066,11 @@ tangy
 tanned
 tanner
 tannest
+tannic
 tantalising
 tantalizing
 tantamount
+tantric
 tape
 taped
 taper
@@ -13181,6 +13290,7 @@ thermonuclear
 thermoplastic
 thermostatic
 thespian
+thicc
 thick
 thickened
 thickening
@@ -13444,8 +13554,10 @@ toy
 trabecular
 traceable
 tracheal
+trackable
 tracked
 trackless
+trackside
 tractable
 tractive
 tradable
@@ -13638,6 +13750,9 @@ tusked
 tutelary
 tutorial
 twain
+twangier
+twangiest
+twangy
 twee
 tweedier
 tweediest
@@ -13694,9 +13809,11 @@ ultimate
 ultimo
 ultra
 ultraconservative
+ultrafast
 ultramarine
 ultramodern
 ultrasonic
+ultrathin
 ultraviolet
 umber
 umbilical
@@ -13986,6 +14103,7 @@ undermanned
 undermentioned
 undernourished
 underprivileged
+underreported
 undersea
 undershot
 undersized
@@ -14312,6 +14430,7 @@ unlisted
 unlit
 unlivable
 unloaded
+unlockable
 unlocked
 unlovable
 unloved
@@ -14345,6 +14464,7 @@ unmerited
 unmindful
 unmissable
 unmistakable
+unmistakeable
 unmitigated
 unmixed
 unmodified
@@ -14400,6 +14520,7 @@ unperturbed
 unplaced
 unplanned
 unplayable
+unplayed
 unpleasant
 unpleasing
 unpoetic
@@ -14706,6 +14827,7 @@ unusable
 unused
 unusual
 unutterable
+unvaccinated
 unvaried
 unvarnished
 unvarying
@@ -14714,6 +14836,7 @@ unventilated
 unverifiable
 unverified
 unversed
+unviable
 unvisited
 unvoiced
 unwanted
@@ -14762,7 +14885,9 @@ upcoming
 upcountry
 upended
 upfront
+upgradable
 upgrade
+upgradeable
 uphill
 upland
 uplifted
@@ -15084,6 +15209,7 @@ warming
 warmly
 warning
 warped
+warrantless
 warring
 wartier
 wartiest
@@ -15092,6 +15218,7 @@ warty
 wary
 washable
 washed
+washy
 waspish
 waspishly
 waste
@@ -15312,6 +15439,7 @@ windy
 winged
 wingless
 winking
+winless
 winnable
 winning
 winningest
@@ -15487,6 +15615,9 @@ wryest
 wryly
 x
 xenophobic
+yappier
+yappiest
+yappy
 yawning
 ye
 yea

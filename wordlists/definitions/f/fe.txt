@@ -152,6 +152,8 @@ felt	FEEL: undergo an emotional sensation or be in a particular state of mind
 felted	made by combining fibers with a binder using heat and pressure
 felting	FELT: a fabric made of compressed matted animal fibers
 felts	FELT: a fabric made of compressed matted animal fibers
+felucca	a fast narrow sailing ship of the Mediterranean
+feluccas	FELUCCA: a fast narrow sailing ship of the Mediterranean
 fem	a woman or lesbian presenting in a feminine way
 female	an animal that produces gametes (ova) that can be fertilized by male gametes (spermatozoa)
 femaleness	the properties characteristic of the female sex
@@ -210,6 +212,7 @@ fermenting	FERMENT: a state of agitation or turbulent change or development
 ferments	FERMENT: a state of agitation or turbulent change or development
 fermion	any particle that obeys Fermi-Dirac statistics and is subject to the Pauli exclusion principle
 fermions	FERMION: any particle that obeys Fermi-Dirac statistics and is subject to the Pauli exclusion principle
+fermium	a radioactive transuranic metallic element produced by bombarding plutonium with neutrons
 fern	any of numerous flowerless and seedless vascular plants having true roots from a rhizome and fronds that uncurl upward; reproduce by spores
 ferns	FERN: any of numerous flowerless and seedless vascular plants having true roots from a rhizome and fronds that uncurl upward; reproduce by spores
 ferocious	marked by extreme and violent energy
@@ -304,11 +307,19 @@ fetidness	the attribute of having a strong offensive smell
 feting	FETE: have a celebration
 fetish	a form of sexual desire in which gratification depends to an abnormal degree on some object or item of clothing or part of the body
 fetishes	FETISH: a form of sexual desire in which gratification depends to an abnormal degree on some object or item of clothing or part of the body
+fetishise	make a fetish of
+fetishised	FETISHISE: make a fetish of
+fetishises	FETISHISE: make a fetish of
+fetishising	FETISHISE: make a fetish of
 fetishism	sexual arousal or gratification resulting from handling a fetish (or a specific part of the body other than the sexual organs)
 fetishist	one who engages in fetishism (especially of a sexual nature)
 fetishistic	relating to a fetish
 fetishistically	in a way relating to a fetish
 fetishists	FETISHIST: one who engages in fetishism (especially of a sexual nature)
+fetishize	make a fetish of
+fetishized	FETISHIZE: make a fetish of
+fetishizes	FETISHIZE: make a fetish of
+fetishizing	FETISHIZE: make a fetish of
 fetlock	projection behind and above a horse's hoof
 fetlocks	FETLOCK: projection behind and above a horse's hoof
 fetter	a shackle for the ankles or feet

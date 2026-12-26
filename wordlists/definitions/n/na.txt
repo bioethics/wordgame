@@ -48,6 +48,7 @@ naivety	lack of sophistication or worldliness
 naked	completely unclothed
 nakedly	in an exposed manner; without protection or defense
 nakedness	the state of being without clothing or covering of any kind
+naloxone	a potent narcotic antagonist (trade name Narcan) especially effective with morphine
 namaskar	a respectful Indian greeting with pressed palms
 name	assign a specified (usually proper) proper name to
 namecheck	mention by name
@@ -64,10 +65,14 @@ nameplates	NAMEPLATE: a plate bearing a name
 names	NAME: assign a specified (usually proper) proper name to
 namesake	a person with the same name as another
 namesakes	NAMESAKE: a person with the same name as another
+nametag	a badge or label showing a name
+nametags	NAMETAG: a badge or label showing a name
 naming	NAME: assign a specified (usually proper) proper name to
 nan	the mother of your father or mother
 nana	a grandmother
 nanas	NANA: a grandmother
+nanna	a grandmother
+nannas	NANNA: a grandmother
 nannies	NANNY: a woman who is the custodian of children
 nanny	a woman who is the custodian of children
 nannying	NANNY: look after children, or overprotect
@@ -77,6 +82,8 @@ nanometer	a metric unit of length equal to one billionth of a meter
 nanometers	NANOMETER: a metric unit of length equal to one billionth of a meter
 nanometre	a metric unit of length equal to one billionth of a meter
 nanometres	NANOMETRE: a metric unit of length equal to one billionth of a meter
+nanoparticle	a particle measured in billionths of a metre
+nanoparticles	NANOPARTICLE: a particle measured in billionths of a metre
 nanosecond	one billionth (10^-9) of a second; one thousandth of a microsecond
 nanoseconds	NANOSECOND: one billionth (10^-9) of a second; one thousandth of a microsecond
 nanotechnologies	NANOTECHNOLOGY: the branch of engineering that deals with things smaller than 100 nanometers (especially with the manipulation of individual molecules)
@@ -84,6 +91,7 @@ nanotechnologist	an expert in technology at the molecular scale
 nanotechnologists	NANOTECHNOLOGIST: an expert in technology at the molecular scale
 nanotechnology	the branch of engineering that deals with things smaller than 100 nanometers (especially with the manipulation of individual molecules)
 nanotube	a fullerene molecule having a cylindrical or toroidal shape
+nanotubes	NANOTUBE: a fullerene molecule having a cylindrical or toroidal shape
 nans	NAN: the mother of your father or mother
 nap	a period of time spent sleeping
 napalm	gasoline jelled with aluminum soaps; highly incendiary liquid used in fire bombs and flamethrowers
@@ -134,6 +142,7 @@ narrating	NARRATE: provide commentary for a film, for example
 narration	a message that tells the particulars of an act or occurrence or course of events; presented in writing or drama or cinema or as a radio or television program
 narrations	NARRATION: a message that tells the particulars of an act or occurrence or course of events; presented in writing or drama or cinema or as a radio or television program
 narrative	a message that tells the particulars of an act or occurrence or course of events; presented in writing or drama or cinema or as a radio or television program
+narratively	in a narrative way
 narratives	NARRATIVE: a message that tells the particulars of an act or occurrence or course of events; presented in writing or drama or cinema or as a radio or television program
 narratological	relating to the study of narrative
 narratologist	a student of narrative
@@ -203,6 +212,7 @@ nationhood	the state of being a nation
 nations	NATION: a politically organized body of people under a single government
 nationwide	occurring or extending throughout a country or nation
 native	characteristic of or existing by virtue of geographic origin
+natively	in a native way
 natives	NATIVE: characteristic of or existing by virtue of geographic origin
 nativism	the policy of perpetuating native cultures (in opposition to acculturation)
 nativist	of or relating to or advocating nativism

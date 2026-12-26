@@ -153,6 +153,7 @@ multifarious	having many aspects or qualities
 multifariousness	noticeable heterogeneity
 multifunction	able to do several jobs
 multifunctional	able to do several jobs
+multigenerational	involving several generations
 multigrain	made with several kinds of grain
 multigym	a piece of exercise equipment with many stations
 multigyms	MULTIGYM: a piece of exercise equipment with many stations
@@ -206,6 +207,7 @@ multistage	occurring in more than one stage
 multistorey	having more than one story
 multistoreys	MULTISTOREY: a building with many floors
 multistory	having more than one story
+multitalented	having many talents
 multitask	do several things at once
 multitasked	MULTITASK: do several things at once
 multitasker	someone who does several things at once
@@ -278,6 +280,8 @@ munitioning	MUNITION: weapons considered collectively
 munitions	MUNITION: weapons considered collectively
 muntjac	small Asian deer with small antlers and a cry like a bark
 muntjacs	MUNTJAC: small Asian deer with small antlers and a cry like a bark
+muon	an elementary particle with a negative charge and a half-life of 2 microsecond; decays to electron and neutrino and antineutrino
+muons	MUON: an elementary particle with a negative charge and a half-life of 2 microsecond; decays to electron and neutrino and antineutrino
 muppet	a foolish person
 muppets	MUPPET: a foolish person
 mural	a painting that is applied to a wall surface
@@ -324,7 +328,10 @@ muscled	MUSCLE: one of the contractile organs of the body
 muscleman	a bully employed as a thug or bodyguard
 musclemen	MUSCLEMAN: a bully employed as a thug or bodyguard
 muscles	MUSCLE: one of the contractile organs of the body
+musclier	MUSCLY: having large muscles
+muscliest	MUSCLY: having large muscles
 muscling	MUSCLE: one of the contractile organs of the body
+muscly	having large muscles
 muscular	of or relating to or consisting of muscle
 muscularity	possessing muscular strength
 musculature	the muscular system of an organism

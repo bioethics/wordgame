@@ -15,6 +15,7 @@ erases	ERASE: remove from memory or existence
 erasing	ERASE: remove from memory or existence
 erasure	deletion by an act of expunging or erasing
 erasures	ERASURE: deletion by an act of expunging or erasing
+erbium	a trivalent metallic element of the rare earth group; occurs with yttrium
 ere	before
 ereader	a device for reading electronic books
 ereaders	EREADER: a device for reading electronic books

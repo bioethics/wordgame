@@ -93,6 +93,7 @@ hoick	pull or lift sharply
 hoicked	HOICK: pull or lift sharply
 hoicking	HOICK: pull or lift sharply
 hoicks	HOICK: pull or lift sharply
+hoisin	a thick, sweet Chinese sauce made from soya beans
 hoist	raise or haul up with or as if with mechanical help
 hoisted	HOIST: raise or haul up with or as if with mechanical help
 hoister	an operator of a hoist
@@ -151,6 +152,7 @@ hollows	HOLLOW: a cavity or space in something
 holly	any tree or shrub of the genus Ilex having red berries and shiny evergreen leaves with prickly edges
 hollyhock	any of various plants of the genus Althaea; similar to but having smaller flowers than genus Alcea
 hollyhocks	HOLLYHOCK: any of various plants of the genus Althaea; similar to but having smaller flowers than genus Alcea
+holmium	a trivalent metallic element of the rare earth group; occurs together with yttrium; forms highly magnetic compounds
 holocaust	an act of mass destruction and loss of life (especially in war or by fire)
 holocausts	HOLOCAUST: an act of mass destruction and loss of life (especially in war or by fire)
 hologram	the intermediate photograph (or photographic record) that contains information for reproducing a three-dimensional image by holography
@@ -163,6 +165,8 @@ holomorphic	of a complex function that is differentiable everywhere in its domai
 holothurian	echinoderm having a flexible sausage-shaped body, tentacles surrounding the mouth and tube feet; free-living mud feeders
 holotype	the original specimen from which the description of a new species is made
 hols	holidays
+holstein	a breed of dairy cattle from northern Holland
+holsteins	HOLSTEIN: a breed of dairy cattle from northern Holland
 holster	a sheath (usually leather) for carrying a handgun
 holstered	HOLSTER: put a gun into its case
 holstering	HOLSTER: put a gun into its case
@@ -179,6 +183,8 @@ homebodies	HOMEBODY: a person who seldom goes anywhere; one not given to wanderi
 homebody	a person who seldom goes anywhere; one not given to wandering or travel
 homeboy	a male friend from your neighborhood or hometown
 homeboys	HOMEBOY: a male friend from your neighborhood or hometown
+homebrew	an alcoholic beverage (especially beer) made at home
+homebrewing	making beer at home
 homebuyer	a person buying a house
 homebuyers	HOMEBUYER: a person buying a house
 homecoming	a coming to or returning home
@@ -208,6 +214,7 @@ homeostasis	metabolic equilibrium actively maintained by several complex biologi
 homeostatic	related to or characterized by homeostasis
 homeowner	someone who owns a home
 homeowners	HOMEOWNER: someone who owns a home
+homeownership	owning the home you live in
 homepage	the opening page of a web site
 homepages	HOMEPAGE: the opening page of a web site
 homeport	the port where a ship is based
@@ -220,11 +227,15 @@ homers	HOMER: a base hit on which the batter scores a run
 homes	HOME: where you live at a particular time
 homeschool	teach children at home instead of at school
 homeschooled	HOMESCHOOL: teach children at home instead of at school
+homeschooler	a child taught at home, or a parent who teaches one
+homeschoolers	HOMESCHOOLER: a child taught at home, or a parent who teaches one
 homeschooling	HOMESCHOOL: teach children at home instead of at school
 homeschools	HOMESCHOOL: teach children at home instead of at school
 homesick	longing to return home
 homesickness	a longing to return home
 homespun	a rough loosely woven fabric originally made with yarn that was spun at home
+homestay	a stay in the home of a local family
+homestays	HOMESTAY: a stay in the home of a local family
 homestead	dwelling that is usually a farmhouse and adjoining land
 homesteaded	HOMESTEAD: dwelling that is usually a farmhouse and adjoining land
 homesteader	someone who settles lawfully on government land with the intent to acquire title to it
@@ -501,6 +512,7 @@ hornet	large stinging paper wasp
 hornets	HORNET: large stinging paper wasp
 hornier	HORNY: feeling great sexual desire
 horniest	HORNY: feeling great sexual desire
+horniness	a state of sexual arousal
 horning	HORN: a noisemaker (as at parties or games) that makes a loud noise when you blow through it
 hornless	having no horns
 hornlessness	the quality of being hornless
@@ -508,6 +520,10 @@ hornlike	made of horn (or of a substance resembling horn)
 hornpipe	a British solo dance performed by sailors
 hornpipes	HORNPIPE: a British solo dance performed by sailors
 horns	HORN: a noisemaker (as at parties or games) that makes a loud noise when you blow through it
+hornswoggle	deprive of by deceit
+hornswoggled	HORNSWOGGLE: deprive of by deceit
+hornswoggles	HORNSWOGGLE: deprive of by deceit
+hornswoggling	HORNSWOGGLE: deprive of by deceit
 horny	feeling great sexual desire
 horological	relating to clocks and watches
 horologist	someone who makes or repairs watches
@@ -716,6 +732,8 @@ housebreaking	trespassing for an unlawful purpose; illegal entrance into premise
 housebreaks	HOUSEBREAK: train (a pet) to live cleanly in a house
 housebroke	HOUSEBREAK: trained a pet to live indoors
 housebroken	(of pets) trained to urinate and defecate outside or in a special place
+housecat	a domestic cat
+housecats	HOUSECAT: a domestic cat
 houseclean	clean and tidy up the house
 housecleaned	HOUSECLEAN: clean and tidy up the house
 housecleaning	the act of cleaning the rooms and furnishings of a house

@@ -1,3 +1,5 @@
+tuatara	a spiny, lizard-like New Zealand reptile, the last of its kind
+tuataras	TUATARA: a spiny, lizard-like New Zealand reptile, the last of its kind
 tub	a relatively large open container that you fill with water and use to wash the body
 tuba	the lowest brass wind instrument
 tubal	of or relating to occurring in a tube such as e.g. the Fallopian tube or Eustachian tube
@@ -104,6 +106,8 @@ tunelessly	in a tuneless fashion
 tuner	someone who tunes pianos
 tuners	TUNER: someone who tunes pianos
 tunes	TUNE: a succession of notes forming a distinctive sequence
+tuneup	an adjustment to make an engine run well
+tuneups	TUNEUP: an adjustment to make an engine run well
 tungara	a small frog of Central America
 tungaras	TUNGARA: a small frog of Central America
 tungsten	a heavy grey-white metallic element; the pure form is used mainly in electrical applications; it is found in several ores including wolframite and scheelite
@@ -131,6 +135,7 @@ tuple	an ordered list of values
 tuples	TUPLE: an ordered list of values
 tuppence	a former United Kingdom silver coin; United Kingdom bronze decimal coin worth two pennies
 tuppenny	costing twopence
+tupperware	plastic containers for storing food
 turban	a traditional Muslim headdress consisting of a long scarf wrapped around the head
 turbaned	wearing a turban
 turbans	TURBAN: a traditional Muslim headdress consisting of a long scarf wrapped around the head

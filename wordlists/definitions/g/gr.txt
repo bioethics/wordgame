@@ -82,6 +82,8 @@ grammes	GRAMME: a metric unit of weight equal to one thousandth of a kilogram
 gramophone	an antique record player; the sound of the vibrating needle is amplified acoustically
 gramophones	GRAMOPHONE: an antique record player; the sound of the vibrating needle is amplified acoustically
 gramps	the father of your father or mother
+grampus	a killer whale, or a large blunt-nosed dolphin
+grampuses	GRAMPUS: a killer whale, or a large blunt-nosed dolphin
 grams	GRAM: a metric unit of weight equal to one thousandth of a kilogram
 gran	the mother of your father or mother
 granaries	GRANARY: a storehouse for threshed grain or animal feed
@@ -91,6 +93,8 @@ grandad	the father of your father or mother
 grandaddies	GRANDADDY: grandfather
 grandaddy	grandfather
 grandads	GRANDAD: the father of your father or mother
+grandbabies	GRANDBABY: a young grandchild
+grandbaby	a young grandchild
 grandchild	a child of your son or daughter
 grandchildren	GRANDCHILD: a child of your son or daughter
 granddad	the father of your father or mother
@@ -139,6 +143,7 @@ grandstanding	GRANDSTAND: a stand at a racecourse or stadium consisting of tiers
 grandstands	GRANDSTAND: a stand at a racecourse or stadium consisting of tiers with rows of individual seats that are under a protective roof
 grange	an outlying farm
 granges	GRANGE: an outlying farm
+granita	a coarse Italian water ice
 granite	plutonic igneous rock having visibly crystalline texture; generally composed of feldspar and mica and quartz
 granites	GRANITE: plutonic igneous rock having visibly crystalline texture; generally composed of feldspar and mica and quartz
 granitic	hard as granite
@@ -174,6 +179,9 @@ grapevine	gossip spread by spoken communication
 grapevines	GRAPEVINE: gossip spread by spoken communication
 graph	a visual representation of the relations between certain quantities, represented as points, plotted with reference to a set of axes
 graphed	GRAPH: a visual representation of the relations between certain quantities, represented as points, plotted with reference to a set of axes
+grapheme	a written symbol that is used to represent speech
+graphemes	GRAPHEME: a written symbol that is used to represent speech
+graphene	a sheet of carbon one atom thick
 graphic	written or drawn or engraved
 graphical	relating to or presented by a graph
 graphically	in a diagrammatic manner
@@ -187,6 +195,7 @@ graphology	the study of handwriting (especially as an indicator of the writer's 
 graphs	GRAPH: a visual representation of the relations between certain quantities, represented as points, plotted with reference to a set of axes
 grapnel	a tool consisting of several hooks for grasping and holding; often thrown with a rope
 grapnels	GRAPNEL: a tool consisting of several hooks for grasping and holding; often thrown with a rope
+grappa	Italian brandy made from residue of grapes after pressing
 grapple	succeed in doing, achieving, or producing (something) with the limited or inadequate means available
 grappled	GRAPPLE: succeed in doing, achieving, or producing (something) with the limited or inadequate means available
 grappler	combatant who tries to throw opponent to the ground
@@ -257,6 +266,8 @@ graver	GRAVE: death of a person
 graves	GRAVE: death of a person
 graveside	the area next to a grave
 gravesides	GRAVESIDE: the area next to a grave
+gravesite	the place of a grave
+gravesites	GRAVESITE: the place of a grave
 gravest	GRAVE: death of a person
 gravestone	a stone that is used to mark a grave
 gravestones	GRAVESTONE: a stone that is used to mark a grave
@@ -293,6 +304,8 @@ grazed	GRAZE: feed as in a meadow or pasture
 grazer	an animal that feeds on grass
 grazers	GRAZER: an animal that feeds on grass
 grazes	GRAZE: feed as in a meadow or pasture
+grazier	a farmer who keeps cattle or sheep
+graziers	GRAZIER: a farmer who keeps cattle or sheep
 grazing	GRAZE: feed as in a meadow or pasture
 grease	a thick fatty oil (especially one used to lubricate machinery)
 greaseball	offensive term for a person of Italian descent
@@ -354,6 +367,7 @@ greenlight	approve
 greenlighted	GREENLIGHT: approve
 greenlighting	GREENLIGHT: approve
 greenlights	GREENLIGHT: approve
+greenlit	gave the go-ahead to
 greenly	with green color
 greenness	the lush appearance of flourishing vegetation
 greenroom	a backstage room in a theater where performers rest or have visitors
@@ -386,6 +400,8 @@ grep	search text for a pattern
 grepped	GREP: search text for a pattern
 grepping	GREP: search text for a pattern
 greps	GREP: search text for a pattern
+grevillea	an Australian shrub or tree with spidery flowers
+grevilleas	GREVILLEA: an Australian shrub or tree with spidery flowers
 grew	GROW: pass into a condition gradually, take on a specific property or attribute; become
 grey	of an achromatic color of any lightness intermediate between the extremes of white and black
 greyed	GREY: of an achromatic color of any lightness intermediate between the extremes of white and black
@@ -424,7 +440,11 @@ griffin	winged monster with the head of an eagle and the body of a lion
 griffins	GRIFFIN: winged monster with the head of an eagle and the body of a lion
 griffon	winged monster with the head of an eagle and the body of a lion
 griffons	GRIFFON: winged monster with the head of an eagle and the body of a lion
-grifter	a person who swindles you by means of deception or fraud
+grift	swindle people in small ways; the swindle itself
+grifted	GRIFT: swindle people in small ways; the swindle itself
+grifter	GRIFT: swindle people in small ways; the swindle itself
+grifting	GRIFT: swindle people in small ways; the swindle itself
+grifts	GRIFT: swindle people in small ways; the swindle itself
 grill	a restaurant where food is cooked on a grill
 grille	small opening (like a window in a door) through which business can be transacted
 grilled	GRILL: a restaurant where food is cooked on a grill
@@ -482,7 +502,10 @@ grippe	an acute febrile highly contagious viral disease
 gripped	GRIP: the act of grasping
 gripper	GRIP: the act of grasping
 grippers	GRIPPER: something that grips
+grippier	GRIPPY: giving a good grip
+grippiest	GRIPPY: giving a good grip
 gripping	GRIP: the act of grasping
+grippy	giving a good grip
 grips	GRIP: the act of grasping
 grislier	GRISLY: shockingly repellent; inspiring horror
 grisliest	GRISLY: shockingly repellent; inspiring horror
@@ -740,6 +763,8 @@ grunter	domestic swine
 grunters	GRUNTER: domestic swine
 grunting	GRUNT: the short low gruff noise of the kind made by hogs
 grunts	GRUNT: the short low gruff noise of the kind made by hogs
+gruyere	Swiss cheese with small holes
+gruyeres	GRUYERE: Swiss cheese with small holes
 gryphon	winged monster with the head of an eagle and the body of a lion
 gryphons	GRYPHON: winged monster with the head of an eagle and the body of a lion
 grysbok	a small southern African antelope

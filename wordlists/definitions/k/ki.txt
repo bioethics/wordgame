@@ -14,6 +14,8 @@ kickass	very impressive or forceful
 kickback	a commercial bribe paid by a seller to a purchasing agent in order to induce the agent to enter into the transaction
 kickbacks	KICKBACK: a commercial bribe paid by a seller to a purchasing agent in order to induce the agent to enter into the transaction
 kickball	a playground game like baseball played with a large ball
+kickboxer	someone who fights with punches and kicks
+kickboxers	KICKBOXER: someone who fights with punches and kicks
 kickboxing	a combat sport using punches and kicks
 kicked	KICK: drive or propel with the foot
 kicker	a player who kicks the football
@@ -214,6 +216,12 @@ kitchenware	hardware utensils for use in a kitchen
 kite	plaything consisting of a light frame covered with tissue paper; flown in wind at end of a string
 kited	KIT: a case for containing a set of articles
 kites	KIT: a case for containing a set of articles
+kitesurf	ride a board on water, pulled by a kite
+kitesurfed	KITESURF: ride a board on water, pulled by a kite
+kitesurfer	someone who rides a board on water, pulled by a kite
+kitesurfers	KITESURFER: someone who rides a board on water, pulled by a kite
+kitesurfing	KITESURF: ride a board on water, pulled by a kite
+kitesurfs	KITESURF: ride a board on water, pulled by a kite
 kith	your friends and acquaintances
 kiting	KIT: a case for containing a set of articles
 kitling	a kitten

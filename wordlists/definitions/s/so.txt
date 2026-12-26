@@ -29,6 +29,7 @@ soaring	ascending to a level markedly higher than the usual
 soaringly	in a soaring way
 soars	SOAR: rise rapidly
 sob	weep convulsively
+soba	Japanese buckwheat noodles
 sobbed	SOB: weep convulsively
 sobbing	SOB: weep convulsively
 sober	not affected by a chemical substance (especially alcohol)
@@ -98,6 +99,8 @@ sockets	SOCKET: a receptacle into which an electric device can be inserted
 sockeye	small salmon with red flesh; found in rivers and tributaries of the northern Pacific and valued as food; adults die after spawning
 sockeyes	SOCKEYE: small salmon with red flesh; found in rivers and tributaries of the northern Pacific and valued as food; adults die after spawning
 socking	SOCK: hosiery consisting of a cloth covering for the foot; worn inside the shoe; reaches to between the ankle and the knee
+sockpuppet	a false online identity used to deceive
+sockpuppets	SOCKPUPPET: a false online identity used to deceive
 socks	SOCK: hosiery consisting of a cloth covering for the foot; worn inside the shoe; reaches to between the ankle and the knee
 sod	surface layer of ground containing a mat of grass and grass roots
 soda	a sweet drink containing carbonated water and flavoring
@@ -167,6 +170,7 @@ sojourner	a temporary resident
 sojourners	SOJOURNER: a temporary resident
 sojourning	SOJOURN: a temporary stay (e.g., as a guest)
 sojourns	SOJOURN: a temporary stay (e.g., as a guest)
+soju	a clear Korean spirit
 sol	the syllable naming the fifth (dominant) note of any musical scale in solmization
 solace	the comfort you feel when consoled in times of disappointment
 solaced	SOLACE: the comfort you feel when consoled in times of disappointment
@@ -313,6 +317,7 @@ somewhat	to a small degree or extent
 somewhats	SOMEWHAT: to some extent
 somewhere	in or at or to some place
 sommelier	a waiter who manages wine service in a hotel or restaurant
+sommeliers	SOMMELIER: a waiter who manages wine service in a hotel or restaurant
 somnambulism	walking by a person who is asleep
 somnambulist	someone who walks about in their sleep
 somnambulists	SOMNAMBULIST: someone who walks about in their sleep
@@ -330,6 +335,8 @@ songbook	a book containing a collection of songs
 songbooks	SONGBOOK: a book containing a collection of songs
 songfest	an informal gathering for singing
 songfests	SONGFEST: an informal gathering for singing
+songline	in Aboriginal belief, a path across the land recorded in song
+songlines	SONGLINE: in Aboriginal belief, a path across the land recorded in song
 songs	SONG: a short musical composition with words
 songster	a person who sings
 songsters	SONGSTER: a person who sings
@@ -428,6 +435,7 @@ sorer	SORE: hurting
 sores	SORE: hurting
 sorest	SORE: hurting
 sorghum	a tropical cereal grass grown for grain, syrup and fodder
+sorites	the paradox of the heap: which grain's removal makes it no longer one
 sororities	SORORITY: a social club for female undergraduates
 sorority	a social club for female undergraduates
 sorption	the process in which one substance takes up or holds another (by either absorption or adsorption)
@@ -582,6 +590,8 @@ southwestward	toward the southwest
 southwestwards	SOUTHWESTWARD: toward the southwest
 souvenir	something of sentimental value
 souvenirs	SOUVENIR: something of sentimental value
+souvlaki	Greek pieces of meat grilled on a skewer
+souvlakis	SOUVLAKI: Greek pieces of meat grilled on a skewer
 sovereign	(of political bodies) not controlled by outside forces
 sovereigns	SOVEREIGN: (of political bodies) not controlled by outside forces
 sovereignty	government free from external control
@@ -599,4 +609,5 @@ soy	thin sauce made of fermented soy beans
 soya	the most highly proteinaceous vegetable known; the fruit of the soybean plant is used in a variety of foods and as fodder (especially as a replacement for animal protein)
 soybean	the most highly proteinaceous vegetable known; the fruit of the soybean plant is used in a variety of foods and as fodder (especially as a replacement for animal protein)
 soybeans	SOYBEAN: the most highly proteinaceous vegetable known; the fruit of the soybean plant is used in a variety of foods and as fodder (especially as a replacement for animal protein)
+soymilk	a milk substitute containing soybean flour and water; used in some infant formulas and in making tofu
 sozzled	very drunk

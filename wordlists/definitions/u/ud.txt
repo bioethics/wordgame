@@ -1,2 +1,3 @@
 udder	mammary gland of bovids (cows and sheep and goats)
 udders	UDDER: mammary gland of bovids (cows and sheep and goats)
+udon	thick Japanese wheat noodles

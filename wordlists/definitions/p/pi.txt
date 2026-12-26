@@ -19,6 +19,7 @@ picador	the horseman who pricks the bull with a lance early in the bullfight to 
 picadors	PICADOR: the horseman who pricks the bull with a lance early in the bullfight to goad the bull and to make it keep its head low
 picante	spicy hot
 picaresque	involving clever rogues or adventurers especially as in a type of fiction
+picas	PICA: a printer's measure of about a sixth of an inch
 picayune	small and of little importance
 piccalilli	relish of chopped pickled cucumbers and green peppers and onion
 piccolo	a small flute; pitched an octave above the standard flute
@@ -49,6 +50,7 @@ pickiest	PICKY: exacting especially about details
 picking	PICK: select carefully from a group
 pickings	the act of someone who picks up or takes something
 pickle	vegetables (especially cucumbers) preserved in brine or vinegar
+pickleball	a game like tennis, played on a small court with bats and a plastic ball
 pickled	PICKLE: vegetables (especially cucumbers) preserved in brine or vinegar
 pickles	PICKLE: vegetables (especially cucumbers) preserved in brine or vinegar
 pickling	PICKLE: vegetables (especially cucumbers) preserved in brine or vinegar
@@ -106,6 +108,7 @@ piercing	PIERCE: cut or make a way through
 piercingly	extremely and sharply
 piercingness	the quality of being piercing
 piercings	PIERCING: a hole made in the body for jewellery
+pierogi	Polish filled dumplings
 piers	PIER: a platform built out from the shore into the water and supported by piles; provides access to ships and boats
 pies	PIE: dish baked in pastry-lined pan often with a pastry top
 pieta	a representation of the Virgin Mary mourning over the dead body of Jesus
@@ -127,9 +130,10 @@ pigeons	PIGEON: wild and domesticated birds having a heavy body and short legs
 pigged	PIG: domestic swine
 piggeries	PIGGERY: a farm where pigs are raised or kept
 piggery	a farm where pigs are raised or kept
-piggier	PIGGY: a young pig
-piggies	PIGGY: a young pig
-piggiest	PIGGY: a young pig
+piggie	a little pig
+piggier	PIGGY: like a pig, especially in being greedy
+piggies	PIGGIE: a little pig
+piggiest	PIGGY: like a pig, especially in being greedy
 pigging	PIG: domestic swine
 piggish	resembling swine; coarsely gluttonous or greedy
 piggishly	in a piggish manner
@@ -178,12 +182,15 @@ pilaffs	PILAFF: rice cooked in well-seasoned broth with onions or celery and usu
 pilafs	PILAF: rice cooked in well-seasoned broth with onions or celery and usually poultry or game or shellfish and sometimes tomatoes
 pilaster	a rectangular column that usually projects about a third of its width from the wall to which it is attached
 pilasters	PILASTER: a rectangular column that usually projects about a third of its width from the wall to which it is attached
+pilates	exercises to strengthen the body's core and posture
 pilau	rice cooked in well-seasoned broth with onions or celery and usually poultry or game or shellfish and sometimes tomatoes
 pilaus	PILAU: rice cooked in well-seasoned broth with onions or celery and usually poultry or game or shellfish and sometimes tomatoes
 pilaw	rice cooked in well-seasoned broth with onions or celery and usually poultry or game or shellfish and sometimes tomatoes
 pilaws	PILAW: rice cooked in well-seasoned broth with onions or celery and usually poultry or game or shellfish and sometimes tomatoes
 pilchard	small fishes found in great schools along coasts of Europe; smaller and rounder than herring
 pilchards	PILCHARD: small fishes found in great schools along coasts of Europe; smaller and rounder than herring
+pilcrow	the paragraph mark
+pilcrows	PILCROW: the paragraph mark
 pile	a collection of objects laid on top of each other
 piled	PILE: a collection of objects laid on top of each other
 piledriver	a machine for driving heavy posts into the ground
@@ -241,6 +248,8 @@ pilothouse	an enclosed compartment from which a vessel can be navigated
 pilothouses	PILOTHOUSE: an enclosed compartment from which a vessel can be navigated
 piloting	PILOT: operate an airplane
 pilots	PILOT: operate an airplane
+pilsner	a pale lager with strong flavor of hops; first brewed in the Bohemian town of Pilsen
+pilsners	PILSNER: a pale lager with strong flavor of hops; first brewed in the Bohemian town of Pilsen
 pimento	fully ripened sweet red pepper; usually cooked
 pimentos	PIMENTO: fully ripened sweet red pepper; usually cooked
 pimiento	fully ripened sweet red pepper; usually cooked
@@ -327,6 +336,8 @@ pinning	a mutual promise of a couple not to date anyone else; on college campuse
 pinniped	aquatic carnivorous mammal having a streamlined body specialized for swimming with limbs modified as flippers
 pinny	a sleeveless dress resembling an apron; worn over other clothing
 pinochle	a card game played with a pack of forty-eight cards (two of each suit for high cards); play resembles whist
+pinot	any of several grapes used for red and white wines
+pinots	PINOT: any of several grapes used for red and white wines
 pinpoint	a very brief moment
 pinpointed	PINPOINT: a very brief moment
 pinpointing	PINPOINT: a very brief moment
@@ -334,6 +345,7 @@ pinpoints	PINPOINT: a very brief moment
 pinprick	small puncture (as if made by a pin)
 pinpricks	PINPRICK: small puncture (as if made by a pin)
 pins	PIN: to hold fast or prevent from moving
+pinscher	any of three breeds of dogs whose ears and tail are usually cropped
 pinstripe	a fabric with very thin stripes
 pinstriped	having very thin stripes
 pinstripes	PINSTRIPE: a fabric with very thin stripes
@@ -396,6 +408,8 @@ pirated	PIRATE: someone who uses another person's words or ideas as if they were
 pirates	PIRATE: someone who uses another person's words or ideas as if they were his own
 piratical	characteristic of pirates
 pirating	PIRATE: someone who uses another person's words or ideas as if they were his own
+pirogue	a canoe made by hollowing out and shaping a large log
+pirogues	PIROGUE: a canoe made by hollowing out and shaping a large log
 pirouette	a rapid spin of the body (especially on the toes as in ballet)
 pirouetted	PIROUETTE: a rapid spin of the body (especially on the toes as in ballet)
 pirouettes	PIROUETTE: a rapid spin of the body (especially on the toes as in ballet)
@@ -403,6 +417,7 @@ pirouetting	PIROUETTE: a rapid spin of the body (especially on the toes as in ba
 pis	PI: the ratio of the circumference to the diameter of a circle; approximately equal to 3.14159265358979323846...
 piscatorial	relating to or characteristic of the activity of fishing
 piscina	a stone basin near an altar for washing sacred vessels
+pisco	a South American brandy
 piss	eliminate urine
 pissed	PISS: eliminate urine
 pisses	PISS: eliminate urine

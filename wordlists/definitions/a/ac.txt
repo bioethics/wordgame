@@ -157,7 +157,8 @@ accounted	ACCOUNT: a record or narrative description of past events
 accounting	a convincing explanation that reveals basic causes
 accounts	ACCOUNT: a record or narrative description of past events
 accouterments	ACCOUTERMENT: clothing that is worn or carried, but not part of your main clothing
-accoutrements	ACCOUTREMENT: clothing that is worn or carried, but not part of your main clothing
+accoutrement	an accessory or piece of equipment that goes with a person or activity
+accoutrements	ACCOUTREMENT: an accessory or piece of equipment that goes with a person or activity
 accredit	grant credentials to
 accreditation	the act of granting credit or recognition (especially with respect to educational institution that maintains suitable standards)
 accredited	ACCREDIT: grant credentials to
@@ -357,6 +358,7 @@ activators	ACTIVATOR: any agency bringing about activation; a molecule that incr
 active	tending to become more severe or wider in scope
 actively	in an active manner
 actives	ACTIVE: tending to become more severe or wider in scope
+activewear	attire worn for sport or for casual wear
 activism	a policy of taking direct action to achieve a political or social goal
 activist	a militant reformer
 activists	ACTIVIST: a militant reformer

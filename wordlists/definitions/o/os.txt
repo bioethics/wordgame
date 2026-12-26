@@ -11,6 +11,7 @@ oscilloscope	electronic equipment that provides visual images of varying electri
 oscilloscopes	OSCILLOSCOPE: electronic equipment that provides visual images of varying electrical quantities
 osier	any of various willows having pliable twigs used in basketry and furniture
 osiers	OSIER: any of various willows having pliable twigs used in basketry and furniture
+osmium	a hard brittle blue-grey or blue-black metallic element that is one of the platinum metals; the heaviest metal known
 osmosis	diffusion of molecules through a semipermeable membrane from a place of higher concentration to a place of lower concentration until the concentration on both sides is equal
 osmotic	of or relating to osmosis
 osprey	large harmless hawk found worldwide that feeds on fish and builds a bulky nest often occupied for years

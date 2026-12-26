@@ -42,6 +42,7 @@ inappropriately	in an inappropriate manner
 inappropriateness	the quality of being not particularly suitable or befitting
 inapt	not elegant or graceful in expression
 inarguable	against which no argument can be made
+inarguably	in an unarguable and undisputed manner
 inarticulate	without or deprived of the use of speech or words
 inarticulately	in an inarticulate manner
 inarticulateness	the quality of being inarticulate
@@ -107,6 +108,8 @@ incarnation	a new personification of a familiar idea
 incarnations	INCARNATION: a new personification of a familiar idea
 incautious	lacking in caution
 incautiously	without caution or prudence
+incel	a man who blames women for his lack of a sexual partner
+incels	INCEL: a man who blames women for his lack of a sexual partner
 incendiaries	INCENDIARY: a bomb that is designed to start fires; is most effective against flammable targets (such as fuel)
 incendiary	a bomb that is designed to start fires; is most effective against flammable targets (such as fuel)
 incense	a substance that produces a fragrant odor when burned
@@ -335,7 +338,10 @@ incumbencies	INCUMBENCY: the term during which some position is held
 incumbency	the term during which some position is held
 incumbent	the official who holds an office
 incumbents	INCUMBENT: the official who holds an office
+incunable	a book printed before 1501
+incunables	INCUNABLE: a book printed before 1501
 incunabula	books printed before 1501
+incunabulum	a book printed before 1501
 incur	make oneself subject to; bring upon oneself; become liable to
 incurable	incapable of being cured
 incurables	INCURABLE: incapable of being cured
@@ -809,6 +815,8 @@ influx	the process of flowing in
 influxes	INFLUX: the process of flowing in
 info	a message received and understood
 infobahn	the information superhighway
+infographic	a chart or picture that explains information
+infographics	INFOGRAPHIC: a chart or picture that explains information
 infomercial	a television commercial presented in the form of a short documentary
 infomercials	INFOMERCIAL: a television commercial presented in the form of a short documentary
 inform	impart knowledge of some fact, state of affairs, or event to
@@ -990,6 +998,8 @@ initiator	a person who initiates a course of action
 initiators	INITIATOR: a person who initiates a course of action
 initiatory	serving to set in motion
 inject	give an injection to
+injectable	able to be injected; a drug or cosmetic given this way
+injectables	INJECTABLE: a drug or cosmetic given by injection
 injected	INJECT: give an injection to
 injecting	INJECT: give an injection to
 injection	the forceful insertion of a substance under pressure
@@ -1520,6 +1530,7 @@ interactive	capable of acting on or influencing each other
 interactively	in a interactive way
 interactivity	the quality of responding to a user's input
 interacts	INTERACT: act together or towards others or with others
+interagency	between agencies
 interbank	between banks
 interbred	bred of closely related parents
 interbreed	breed animals or plants using parents of different races and varieties
@@ -1772,6 +1783,8 @@ interrelations	INTERRELATION: mutual or reciprocal relation or relatedness
 interrelationship	mutual or reciprocal relation or relatedness
 interrelationships	INTERRELATIONSHIP: mutual or reciprocal relation or relatedness
 interring	INTER: place in a grave or tomb
+interrobang	a question mark and an exclamation mark combined
+interrobangs	INTERROBANG: a question mark and an exclamation mark combined
 interrogate	pose a series of questions to
 interrogated	INTERROGATE: pose a series of questions to
 interrogates	INTERROGATE: pose a series of questions to
@@ -1803,6 +1816,7 @@ intersectionality	the overlap of social categories that shapes experience
 intersections	INTERSECTION: a point where lines intersect
 intersects	INTERSECT: meet at a point
 intersex	one having both male and female sexual characteristics and organs; at birth an unambiguous assignment of male or female cannot be made
+interspecies	arising or occurring between species
 intersperse	place at intervals in or among
 interspersed	INTERSPERSE: place at intervals in or among
 intersperses	INTERSPERSE: place at intervals in or among
@@ -1961,6 +1975,11 @@ intrust	confer a trust upon
 intrusted	INTRUST: confer a trust upon
 intrusting	INTRUST: confer a trust upon
 intrusts	INTRUST: confer a trust upon
+intubate	introduce a cannula or tube into
+intubated	INTUBATE: introduce a cannula or tube into
+intubates	INTUBATE: introduce a cannula or tube into
+intubating	INTUBATE: introduce a cannula or tube into
+intubation	the insertion of a cannula or tube into a hollow body organ
 intuit	know or grasp by intuition or feeling
 intuited	INTUIT: know or grasp by intuition or feeling
 intuiting	INTUIT: know or grasp by intuition or feeling

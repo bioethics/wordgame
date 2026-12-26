@@ -20,6 +20,8 @@ rabies	an acute viral disease of the nervous system of warm-blooded animals (usu
 raccoon	an omnivorous nocturnal mammal native to North America and Central America
 raccoons	RACCOON: an omnivorous nocturnal mammal native to North America and Central America
 race	any competition
+racecar	a car built for racing
+racecars	RACECAR: a car built for racing
 racecourse	a course over which races are run
 racecourses	RACECOURSE: a course over which races are run
 raced	RACE: any competition
@@ -198,6 +200,8 @@ rags	RAG: a small piece of cloth or paper
 ragtag	disparaging terms for the common people
 ragtags	RAGTAG: disparaging terms for the common people
 ragtime	music with a syncopated melody (usually for the piano)
+ragu	an Italian meat sauce for pasta
+ragus	RAGU: an Italian meat sauce for pasta
 ragweed	any of numerous chiefly North American weedy plants constituting the genus Ambrosia that produce highly allergenic pollen responsible for much hay fever and asthma
 ragworm	a marine worm used as fishing bait
 ragworms	RAGWORM: a marine worm used as fishing bait
@@ -210,8 +214,10 @@ raiders	RAIDER: someone who takes spoils or plunder (as in war)
 raiding	RAID: search without warning, make a sudden surprise attack on
 raids	RAID: search without warning, make a sudden surprise attack on
 rail	a barrier consisting of a horizontal bar and supports
+railcar	a wheeled vehicle adapted to the rails of railroad
 railcard	a card that gives cheaper train fares
 railcards	RAILCARD: a card that gives cheaper train fares
+railcars	RAILCAR: a wheeled vehicle adapted to the rails of railroad
 railed	RAIL: a barrier consisting of a horizontal bar and supports
 railer	a person who complains loudly
 railers	RAILER: a person who complains loudly
@@ -265,6 +271,7 @@ raises	RAISE: raise the level or amount of something
 raisin	dried grape
 raising	the event of something being raised upward
 raisins	RAISIN: dried grape
+raita	an Indian side dish of yogurt and chopped cucumbers and spices
 raja	a prince or king in India
 rajah	a prince or king in India
 rajahs	RAJAH: a prince or king in India
@@ -296,6 +303,8 @@ ramblings	RAMBLING: a long, wandering speech or walk
 rambunctious	noisy and lacking in restraint or discipline
 rambunctiously	in a rambunctious way
 rambunctiousness	the quality of being rambunctious
+rambutan	a tropical fruit with red, hairy skin
+rambutans	RAMBUTAN: a tropical fruit with red, hairy skin
 ramekin	a small fireproof dish used for baking and serving individual portions
 ramekins	RAMEKIN: a small fireproof dish used for baking and serving individual portions
 ramen	Japanese noodles served in broth
@@ -475,6 +484,7 @@ rareness	noteworthy scarcity
 rarer	RARE: not widely known; especially valued for its uncommonness
 rares	RARE: uncommon
 rarest	RARE: not widely known; especially valued for its uncommonness
+rarified	having low density
 raring	(usually followed by `to') full of eagerness
 rarities	RARITY: noteworthy scarcity
 rarity	noteworthy scarcity

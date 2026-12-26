@@ -11,6 +11,8 @@ leaden	darkened with overcast
 leadenly	in a leaden way
 leadenness	the quality of being leaden
 leader	a person who rules or guides or inspires others
+leaderboard	a list showing who is winning
+leaderboards	LEADERBOARD: a list showing who is winning
 leaderless	without leader
 leaders	the body of people who lead a group
 leadership	the activity of leading
@@ -399,6 +401,8 @@ letterboxes	LETTERBOX: a slot or box for receiving mail
 lettered	LETTER: a written message addressed to a person or organization
 letterer	a painter of letters
 letterers	LETTERER: a painter of letters
+letterform	the shape of a letter
+letterforms	LETTERFORM: the shape of a letter
 letterhead	a sheet of stationery with name and address of the organization printed at the top
 letterheads	LETTERHEAD: a sheet of stationery with name and address of the organization printed at the top
 lettering	letters inscribed (especially words engraved or carved) on something

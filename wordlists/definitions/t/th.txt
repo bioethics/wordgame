@@ -154,6 +154,8 @@ thermostatic	of or relating to a thermostat
 thermostatically	by thermostat; in a thermostatic manner
 thermostats	THERMOSTAT: a regulator for automatically regulating temperature by starting or stopping the supply of heat
 therms	THERM: a unit of heat equal to 100,000 British thermal units
+theropod	a two-legged dinosaur of the group that includes tyrannosaurus
+theropods	THEROPOD: a two-legged dinosaur of the group that includes tyrannosaurus
 thesauri	THESAURUS: a book of words grouped by similar meaning
 thesaurus	a book containing a classified list of synonyms
 thesauruses	THESAURUS: a book containing a classified list of synonyms
@@ -166,6 +168,7 @@ theta	the 8th letter of the Greek alphabet
 they	those people or things
 thiamin	a B vitamin that prevents beriberi; maintains appetite and growth
 thiamine	a B vitamin that prevents beriberi; maintains appetite and growth
+thicc	having full, attractive curves
 thick	not thin; of a specific thickness or of relatively great extent from one surface to the opposite usually in the smallest of the three solid dimensions
 thicken	make thick or thicker
 thickened	made or having become thick
@@ -363,6 +366,7 @@ thriftier	THRIFTY: careful and diligent in the use of resources
 thriftiest	THRIFTY: careful and diligent in the use of resources
 thriftily	in a thrifty manner
 thriftiness	frugality in the expenditure of money or resources
+thrifting	shopping for second-hand things
 thrifts	THRIFT: extreme care in spending money; reluctance to spend money unnecessarily
 thrifty	careful and diligent in the use of resources
 thrill	the swift release of a store of affective force
@@ -415,12 +419,16 @@ throughput	output relative to input; the amount passing through a system from in
 throughputs	THROUGHPUT: output relative to input; the amount passing through a system from input to output (especially of a computer program over a period of time)
 throughway	a broad highway designed for high-speed traffic
 throughways	THROUGHWAY: a broad highway designed for high-speed traffic
+throuple	a couple with three people in it
+throuples	THROUPLE: a couple with three people in it
 throve	THRIVE: grow or do well
 throw	propel through the air
 throwaway	intended to be thrown away after use
 throwaways	THROWAWAY: intended to be thrown away after use
 throwback	a reappearance of an earlier characteristic
 throwbacks	THROWBACK: a reappearance of an earlier characteristic
+throwdown	a contest or challenge
+throwdowns	THROWDOWN: a contest or challenge
 thrower	someone who projects something (especially by a rapid motion of the arm)
 throwers	THROWER: someone who projects something (especially by a rapid motion of the arm)
 throwing	THROW: propel through the air
@@ -448,6 +456,7 @@ thug	an aggressive and violent young criminal
 thuggery	violent or brutal acts as of thugs
 thuggish	violent and brutish
 thugs	THUG: an aggressive and violent young criminal
+thulium	a soft silvery metallic element of the rare earth group; isotope 170 emits X-rays and is used in small portable X-ray machines; it occurs in monazite and apatite and xenotime
 thumb	the thick short innermost digit of the forelimb
 thumbed	THUMB: the thick short innermost digit of the forelimb
 thumbing	THUMB: the thick short innermost digit of the forelimb
@@ -497,6 +506,7 @@ thunks	THUNK: a dull hollow sound
 thurible	a container for burning incense (especially one that is swung on a chain in a religious ritual)
 thuribles	THURIBLE: a container for burning incense (especially one that is swung on a chain in a religious ritual)
 thus	(used to introduce a logical conclusion) from that fact or reason or as a result
+thusly	in the way indicated
 thwack	a hard blow with a flat object
 thwacked	THWACK: a hard blow with a flat object
 thwacker	a person or thing that hits with a sharp smack

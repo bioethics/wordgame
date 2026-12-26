@@ -1,3 +1,4 @@
+siamese	a slender cat with blue eyes and dark ears and paws
 sibilant	a consonant characterized by a hissing sound (like s or sh)
 sibilants	SIBILANT: a consonant characterized by a hissing sound (like s or sh)
 sibling	a person's brother or sister
@@ -46,6 +47,9 @@ sidebar	a short news story presenting sidelights on a major story
 sidebars	SIDEBAR: a short news story presenting sidelights on a major story
 sideboard	a removable board fitted on the side of a wagon to increase its capacity
 sideboards	SIDEBOARD: a removable board fitted on the side of a wagon to increase its capacity
+sideboob	the side of a breast showing beyond the clothing
+sideboobs	SIDEBOOB: the side of a breast showing beyond the clothing
+sideburn	facial hair that has grown down the side of a man's face in front of the ears (especially when the rest of the beard is shaved off)
 sideburns	SIDEBURN: facial hair that has grown down the side of a man's face in front of the ears (especially when the rest of the beard is shaved off)
 sidecar	conveyance consisting of a small carrier attached to the side of a motorcycle
 sidecars	SIDECAR: conveyance consisting of a small carrier attached to the side of a motorcycle
@@ -61,6 +65,8 @@ sidelining	SIDELINE: a line that marks the side boundary of a playing field
 sidelong	(used especially of glances) directed to one side with or as if with doubt or suspicion or envy
 sideman	a supporting musician
 sidemen	SIDEMAN: a supporting musician
+sidenote	a note or remark aside from the main text
+sidenotes	SIDENOTE: a note or remark aside from the main text
 sidereal	of or relating to the stars or constellations
 sides	SIDE: a place within a region identified relative to a center or reference location
 sidesaddle	a saddle for a woman; rider sits with both feet on the same side of the horse
@@ -134,6 +140,8 @@ sighters	SIGHTER: a person who sees something
 sighting	SIGHT: an instance of visual perception
 sightings	SIGHTING: the act of observing
 sightless	lacking sight
+sightline	the line from someone's eye to what they are looking at
+sightlines	SIGHTLINE: the line from someone's eye to what they are looking at
 sightly	very pleasing to the eye
 sightread	perform music from a score without having seen the score before
 sights	SIGHT: an instance of visual perception
@@ -185,6 +193,7 @@ signification	the message that is intended or expressed or signified
 significations	SIGNIFICATION: the message that is intended or expressed or signified
 signified	SIGNIFY: denote or connote
 signifier	the phonological or orthographic sound or appearance of a word that can be used to describe or identify something
+signifiers	SIGNIFIER: the phonological or orthographic sound or appearance of a word that can be used to describe or identify something
 signifies	SIGNIFY: denote or connote
 signify	denote or connote
 signifying	SIGNIFY: denote or connote
@@ -199,6 +208,8 @@ signposted	SIGNPOST: a post bearing a sign that gives directions or shows the wa
 signposting	SIGNPOST: a post bearing a sign that gives directions or shows the way
 signposts	SIGNPOST: a post bearing a sign that gives directions or shows the way
 signs	SIGN: a perceptible indication of something not immediately apparent (as a visible clue that something has happened)
+signup	the act of registering for something
+signups	SIGNUP: the act of registering for something
 sika	small deer of Japan with slightly forked antlers
 sikas	SIKA: small deer of Japan with slightly forked antlers
 silage	fodder harvested while green and kept succulent by partial fermentation as in a silo
@@ -282,13 +293,16 @@ simmered	SIMMER: boil slowly at low temperature
 simmering	SIMMER: boil slowly at low temperature
 simmeringly	in a simmering way
 simmers	SIMMER: boil slowly at low temperature
+simp	fawn over someone who doesn't return the interest; someone who does so
 simpatico	likeable and in harmony
-simper	a silly self-conscious smile
-simpered	SIMPER: a silly self-conscious smile
+simped	SIMP: fawn over someone who doesn't return the interest; someone who does so
+simper	smile in a silly, self-conscious way
+simpered	SIMPER: smile in a silly, self-conscious way
 simperer	a smiler whose smile is silly and self-conscious and sometimes coy
 simperers	SIMPERER: a smiler whose smile is silly and self-conscious and sometimes coy
-simpering	SIMPER: a silly self-conscious smile
-simpers	SIMPER: a silly self-conscious smile
+simpering	SIMPER: smile in a silly, self-conscious way
+simpers	SIMPER: smile in a silly, self-conscious way
+simping	SIMP: fawn over someone who doesn't return the interest; someone who does so
 simple	having few parts; not complex or complicated or involved
 simpleminded	lacking intelligence or complexity of thought
 simpleness	the quality of being simple or uncompounded
@@ -308,6 +322,7 @@ simplifying	SIMPLIFY: make simpler or easier or reduce in complexity or extent
 simplistic	characterized by extreme and often misleading simplicity
 simplistically	in an overly simple way
 simply	and nothing more
+simps	SIMP: fawn over someone who doesn't return the interest; someone who does so
 sims	SIM: a computer simulation game
 simulacra	SIMULACRUM: an image or likeness
 simulacrum	an insubstantial or vague semblance
@@ -358,6 +373,7 @@ singes	SING: deliver by singing
 singing	the act of singing vocal music
 single	a base hit on which the batter stops safely at first base
 singled	SINGLE: a base hit on which the batter stops safely at first base
+singlehandedly	without help from anyone
 singleness	the quality of concentrating on one central objective
 singles	SINGLE: a base hit on which the batter stops safely at first base
 singlet	a collarless men's undergarment for the upper part of the body
@@ -469,6 +485,8 @@ situating	SITUATE: determine or indicate the place, site, or limits of, as if by
 situation	the general state of things; the combination of circumstances at a given time
 situational	relating to a particular situation
 situations	SITUATION: the general state of things; the combination of circumstances at a given time
+situationship	a romance that neither person has defined
+situationships	SITUATIONSHIP: a romance that neither person has defined
 situp	an exercise lifting the trunk from lying down
 situps	SITUP: an exercise lifting the trunk from lying down
 six	the cardinal number that is the sum of five and one

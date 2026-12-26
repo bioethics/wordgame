@@ -251,6 +251,8 @@ saloons	SALOON: a room or establishment where alcoholic drinks are served over a
 salsa	spicy sauce of tomatoes and onions and chili peppers to accompany Mexican foods
 salsas	SALSA: spicy sauce of tomatoes and onions and chili peppers to accompany Mexican foods
 salt	a compound formed by replacing hydrogen in an acid by a metal (or a radical that acts like a metal)
+saltbush	any of various shrubby plants of the genus Atriplex that thrive in dry alkaline soil
+saltbushes	SALTBUSH: any of various shrubby plants of the genus Atriplex that thrive in dry alkaline soil
 saltcellar	a small container for holding salt at the dining table
 saltcellars	SALTCELLAR: a small container for holding salt at the dining table
 salted	SALT: a compound formed by replacing hydrogen in an acid by a metal (or a radical that acts like a metal)
@@ -275,6 +277,8 @@ saltwater	water containing salts
 saltworks	a plant where salt is produced commercially
 salty	engagingly stimulating or provocative
 salubrious	promoting health; healthful
+saluki	old breed of tall swift keen-eyed hunting dogs resembling greyhounds; from Egypt and southwestern Asia
+salukis	SALUKI: old breed of tall swift keen-eyed hunting dogs resembling greyhounds; from Egypt and southwestern Asia
 salutary	tending to promote physical well-being; beneficial to health
 salutation	(usually plural) an acknowledgment or expression of good will (especially on meeting)
 salutations	SALUTATION: (usually plural) an acknowledgment or expression of good will (especially on meeting)
@@ -306,7 +310,11 @@ samarium	a grey lustrous metallic element of the rare earth group; is used in sp
 samba	a lively ballroom dance from Brazil
 sambaed	SAMBA: a lively ballroom dance from Brazil
 sambaing	SAMBA: a lively ballroom dance from Brazil
+sambal	a hot Indonesian or Malaysian chilli relish
+sambals	SAMBAL: a hot Indonesian or Malaysian chilli relish
 sambas	SAMBA: a lively ballroom dance from Brazil
+sambuca	an Italian liqueur made with elderberries and flavored with licorice
+sambucas	SAMBUCA: an Italian liqueur made with elderberries and flavored with licorice
 same	same in identity
 sameness	the quality of being alike
 sames	SAME: same in identity
@@ -317,6 +325,8 @@ samosa	small turnover of Indian origin filled with vegetables or meat and fried 
 samosas	SAMOSA: small turnover of Indian origin filled with vegetables or meat and fried and served hot
 samovar	a metal urn with a spigot at the base; used in Russia to boil water for tea
 samovars	SAMOVAR: a metal urn with a spigot at the base; used in Russia to boil water for tea
+samoyed	a thick-coated white dog from Siberia
+samoyeds	SAMOYED: a thick-coated white dog from Siberia
 sampan	an Asian skiff usually propelled by two oars
 sampans	SAMPAN: an Asian skiff usually propelled by two oars
 samphire	fleshy maritime plant having fleshy stems with rudimentary scalelike leaves and small spikes of minute flowers; formerly used in making glass
@@ -512,6 +522,8 @@ sashays	SASHAY: move sideways
 sashed	SASH: provided with a wide decorative band
 sashes	SASH: a framework that holds the panes of a window in the window frame
 sashimi	very thinly sliced raw fish
+sasquatch	large hairy humanoid creature said to live in wilderness areas of the United States and Canada
+sasquatches	SASQUATCH: large hairy humanoid creature said to live in wilderness areas of the United States and Canada
 sass	an impudent or insolent rejoinder
 sassafras	yellowwood tree with brittle wood and aromatic leaves and bark; source of sassafras oil; widely distributed in eastern North America
 sassafrases	SASSAFRAS: yellowwood tree with brittle wood and aromatic leaves and bark; source of sassafras oil; widely distributed in eastern North America
@@ -632,6 +644,7 @@ sauted	SAUTE: fry briefly over high heat
 sauteed	SAUTE: fry briefly over high heat
 sauteing	SAUTE: fry briefly over high heat
 sautes	SAUTE: fry briefly over high heat
+sauvignon	a grape used for both white and red wines
 savage	(of persons or their actions) able or disposed to inflict pain or suffering
 savaged	SAVAGE: (of persons or their actions) able or disposed to inflict pain or suffering
 savagely	in a vicious manner

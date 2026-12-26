@@ -75,6 +75,7 @@ meats	MEAT: the flesh of animals (including fishes and birds and snails) used as
 meaty	like or containing meat
 mecca	a place that attracts many visitors
 meccas	MECCA: a place that attracts many visitors
+mech	a giant fighting robot steered by a pilot
 mechanic	a craftsman skilled in operating machine tools
 mechanical	using (or as if using) mechanisms or tools or devices
 mechanically	in a mechanical manner; by a mechanism
@@ -94,6 +95,7 @@ mechanized	equipped with machinery
 mechanizes	MECHANIZE: make mechanical
 mechanizing	MECHANIZE: make mechanical
 mechatronics	engineering that combines mechanics, electronics and computing
+mechs	MECH: a giant fighting robot steered by a pilot
 med	a master's degree in education
 medal	an award for winning a championship or commemorating some other event
 medaled	MEDAL: win or be awarded a medal
@@ -166,6 +168,7 @@ mediums	MEDIUM: a means or instrumentality for storing or communicating informat
 mediumship	the practice of a spiritualist medium
 medley	a musical composition consisting of a series of songs or other musical pieces from various sources
 medleys	MEDLEY: a musical composition consisting of a series of songs or other musical pieces from various sources
+meds	medicines
 medulla	lower or hindmost part of the brain; continuous with spinal cord; (`bulb' is an old term for medulla oblongata)
 medullae	MEDULLA: the inner part of an organ or the marrow of a bone
 medullary	of or relating to the medulla of any body part
@@ -196,6 +199,8 @@ megabyte	a unit of information equal to 1000 kilobytes or 10^6 (1,000,000) bytes
 megabytes	MEGABYTE: a unit of information equal to 1000 kilobytes or 10^6 (1,000,000) bytes
 megachurch	a very large church with a huge congregation
 megachurches	MEGACHURCH: a very large church with a huge congregation
+megacities	MEGACITY: a city of more than ten million people
+megacity	a city of more than ten million people
 megacycle	one million periods per second
 megacycles	MEGACYCLE: one million periods per second
 megafauna	large animals of a region or period
@@ -204,6 +209,8 @@ megahertzes	MEGAHERTZ: one million periods per second
 megalith	memorial consisting of a very large stone forming part of a prehistoric structure (especially in western Europe)
 megalithic	of or relating to megaliths or the people who erected megaliths
 megaliths	MEGALITH: memorial consisting of a very large stone forming part of a prehistoric structure (especially in western Europe)
+megalodon	a gigantic extinct shark
+megalodons	MEGALODON: a gigantic extinct shark
 megalomania	a psychological state characterized by delusions of grandeur
 megalomaniac	a pathological egotist
 megalomaniacs	MEGALOMANIAC: a pathological egotist
@@ -227,6 +234,8 @@ megs	MEG: the number that is represented as a one followed by 6 zeros
 meh	expressing indifference or boredom
 meiosis	cell division that produces reproductive cells in sexually reproducing organisms; the nucleus divides into four nuclei each containing half the chromosome number (leading to gametes in animals and spores in plants)
 meiotic	of or relating to meiosis
+melaleuca	an Australian shrub or tree with papery bark
+melaleucas	MELALEUCA: an Australian shrub or tree with papery bark
 melamine	a white crystalline organic base; used mainly in making melamine resins
 melancholia	extreme depression characterized by tearful sadness and irrational fears
 melancholic	characterized by or causing or expressing sadness
@@ -342,6 +351,7 @@ mendacious	given to lying
 mendaciously	in a mendacious and untruthful manner
 mendacity	the tendency to be untruthful
 mended	MEND: restore by replacing a part or putting together what is torn or broken
+mendelevium	a radioactive transuranic element synthesized by bombarding einsteinium with alpha particles (Md is the current symbol for mendelevium but Mv was formerly the symbol)
 mender	a skilled worker who mends or repairs things
 menders	MENDER: a skilled worker who mends or repairs things
 mendicant	a pauper who lives by begging
@@ -383,6 +393,8 @@ mentalists	MENTALIST: a performer who seems to read minds
 mentalities	MENTALITY: a habitual or characteristic mental attitude that determines how you will interpret and respond to situations
 mentality	a habitual or characteristic mental attitude that determines how you will interpret and respond to situations
 mentally	in your mind
+mentee	someone advised by a mentor
+mentees	MENTEE: someone advised by a mentor
 menthol	a crystalline compound that has the cool and minty taste and odor that occurs naturally in peppermint oil; used as a flavoring and in medicine to relieve itching, pain, and nasal congestion
 mentholated	containing, or impregnated with, menthol
 mention	make reference to
@@ -470,8 +482,12 @@ meritocratic	relating to or characteristic of a meritocracy
 meritorious	deserving reward or praise
 meritoriously	in a meritorious manner
 merits	MERIT: any admirable quality or attribute
+merkin	a wig for the pubic area
+merkins	MERKIN: a wig for the pubic area
 merlon	a solid section between two crenels in a crenelated battlement
 merlons	MERLON: a solid section between two crenels in a crenelated battlement
+merlot	a soft red wine, or the grape it is made from
+merlots	MERLOT: a soft red wine, or the grape it is made from
 mermaid	half woman and half fish; lives in the sea
 mermaids	MERMAID: half woman and half fish; lives in the sea
 merman	half man and half fish; lives in the sea
@@ -608,6 +624,8 @@ metastatic	relating to or affected by metastasis
 metatarsal	any bone of the foot between the ankle and the toes
 metatarsals	METATARSAL: any bone of the foot between the ankle and the toes
 metathesis	a linguistic process of transposition of sounds or syllables within a word or words within a sentence
+metaverse	a shared virtual world on the internet
+metaverses	METAVERSE: a shared virtual world on the internet
 mete	a line that indicates a boundary
 meted	METE: dole out or allot
 meteor	any of the small solid extraterrestrial bodies that hits the earth's atmosphere
@@ -692,6 +710,8 @@ mewled	MEWL: cry weakly or softly
 mewling	MEWL: cry weakly or softly
 mewls	MEWL: cry weakly or softly
 mews	MEW: cry like a cat
+mezcal	a Mexican spirit distilled from agave
+mezcals	MEZCAL: a Mexican spirit distilled from agave
 mezzanine	intermediate floor just above the ground floor
 mezzanines	MEZZANINE: intermediate floor just above the ground floor
 mezzo	a soprano with a voice between soprano and contralto

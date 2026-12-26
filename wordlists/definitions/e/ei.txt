@@ -2,6 +2,7 @@ eider	duck of the northern hemisphere much valued for the fine soft down of the 
 eiderdown	a soft quilt usually filled with the down of the eider
 eiderdowns	EIDERDOWN: a soft quilt usually filled with the down of the eider
 eiders	EIDER: duck of the northern hemisphere much valued for the fine soft down of the females
+eidetic	of visual imagery of almost photographic accuracy
 eidolon	a ghostly image or phantom
 eidolons	EIDOLON: a ghostly image or phantom
 eigenvalue	any number such that a given square matrix minus that number times the identity matrix has a zero determinant
@@ -22,6 +23,7 @@ eightieths	EIGHTIETH: the ordinal number of eighty in counting order
 eights	EIGHT: being one more than seven
 eighty	being ten more than seventy
 einstein	someone who has exceptional intellectual ability and originality
+einsteinium	a radioactive transuranic element produced by bombarding plutonium with neutrons
 einsteins	EINSTEIN: someone who has exceptional intellectual ability and originality
 eisteddfod	any of several annual Welsh festivals involving artistic competitions (especially in singing)
 eisteddfods	EISTEDDFOD: any of several annual Welsh festivals involving artistic competitions (especially in singing)

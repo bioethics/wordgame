@@ -13,6 +13,7 @@ atheistic	rejecting any belief in gods
 atheists	ATHEIST: someone who does not believe in the existence of a god
 atherosclerosis	a stage of arteriosclerosis involving fatty deposits (atheromas) inside the arterial walls, thus narrowing the arteries
 atherosclerotic	of or relating to atherosclerosis
+athleisure	sports clothes designed for everyday wear
 athlete	a person trained to compete in sports
 athletes	ATHLETE: a person trained to compete in sports
 athletic	relating to or befitting athletics or athletes

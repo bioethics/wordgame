@@ -11,6 +11,7 @@ dubious	fraught with uncertainty or doubt
 dubiously	in a questionable and dubious manner
 dubiousness	uncertainty about the truth or factuality or existence of something
 dubs	DUB: give a nickname to
+dubstep	electronic dance music with heavy bass and broken rhythms
 ducal	of or belonging to or suitable for a duke
 ducat	formerly a gold coin of various European countries
 ducats	DUCAT: formerly a gold coin of various European countries
@@ -24,8 +25,9 @@ duckbills	DUCKBILL: small densely furred aquatic monotreme of Australia and Tasm
 ducked	DUCK: to move (the head or body) quickly downwards or away
 ducker	one who ducks
 duckers	DUCKER: one who ducks
+duckie	a duck, especially a toy one; dear
 duckier	DUCKY: very nice
-duckies	DUCKY: a special loved one
+duckies	DUCKIE: a duck, especially a toy one; dear
 duckiest	DUCKY: very nice
 ducking	hunting ducks
 duckling	young duck
@@ -90,6 +92,7 @@ duke	a British peer of the highest rank
 dukedom	the domain controlled by a duke or duchess
 dukedoms	DUKEDOM: the domain controlled by a duke or duchess
 dukes	DUKE: a British peer of the highest rank
+dukkah	an Egyptian mix of crushed nuts, seeds and spices
 dulcet	pleasing to the ear
 dulcimer	a trapezoidal zither whose metal strings are struck with light hammers
 dulcimers	DULCIMER: a trapezoidal zither whose metal strings are struck with light hammers
@@ -106,16 +109,21 @@ dully	without liveliness
 dulness	dullness
 duly	in accordance with what is appropriate or suitable for the circumstances
 dumb	slow to learn or understand; lacking intellectual acuity
+dumbass	a stupid person
+dumbasses	DUMBASS: a stupid person
 dumbbell	an exercising weight; two spheres connected by a short bar that serves as a handle
 dumbbells	DUMBBELL: an exercising weight; two spheres connected by a short bar that serves as a handle
+dumbed	DUMB: make simpler or less intelligent, with "down"
 dumber	DUMB: slow to learn or understand; lacking intellectual acuity
 dumbest	DUMB: slow to learn or understand; lacking intellectual acuity
 dumbfound	be a mystery or bewildering to
 dumbfounded	as if struck dumb with astonishment and surprise
 dumbfounding	bewildering or striking dumb with wonder
 dumbfounds	DUMBFOUND: be a mystery or bewildering to
+dumbing	DUMB: make simpler or less intelligent, with "down"
 dumbly	in an inarticulate manner
 dumbness	the quality of being mentally slow and limited
+dumbs	DUMB: make simpler or less intelligent, with "down"
 dumbstruck	as if struck dumb with astonishment and surprise
 dumbwaiter	a small elevator used to convey food (or other goods) from one floor of a building to another
 dumbwaiters	DUMBWAITER: a small elevator used to convey food (or other goods) from one floor of a building to another
@@ -138,6 +146,7 @@ dumpling	small balls or strips of boiled or steamed dough
 dumplings	small balls or strips of boiled or steamed dough
 dumps	DUMP: throw away as refuse
 dumpster	a container designed to receive and transport and dump waste
+dumpsters	DUMPSTER: a container designed to receive and transport and dump waste
 dumpy	short and plump
 dun	horse of a dull brownish grey color
 dunce	a stupid person; these words are used to express a low opinion of someone's intelligence

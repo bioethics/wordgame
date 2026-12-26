@@ -107,6 +107,7 @@ flapped	FLAP: move in a wavy pattern or with a rising and falling motion
 flapper	a young woman in the 1920s who flaunted her unconventional conduct and dress
 flappers	FLAPPER: a young woman in the 1920s who flaunted her unconventional conduct and dress
 flapping	FLAP: move in a wavy pattern or with a rising and falling motion
+flappy	loose and tending to flap
 flaps	FLAP: move in a wavy pattern or with a rising and falling motion
 flare	a shape that spreads outward
 flared	FLARE: a shape that spreads outward
@@ -148,6 +149,7 @@ flatbeds	FLATBED: an open truck bed or trailer with no sides; used to carry larg
 flatboat	a flatbottom boat for carrying heavy loads (especially on canals)
 flatboats	FLATBOAT: a flatbottom boat for carrying heavy loads (especially on canals)
 flatbread	any of various breads made from usually unleavened dough
+flatbreads	FLATBREAD: any of various breads made from usually unleavened dough
 flatcar	freight car without permanent sides or roof
 flatcars	FLATCAR: freight car without permanent sides or roof
 flatfeet	FLATFOOT: a condition of fallen arches in the foot
@@ -290,6 +292,8 @@ fleshly	marked by the appetites and passions of the body
 fleshpot	a place of sensual indulgence
 fleshpots	FLESHPOT: a place of sensual indulgence
 fleshy	usually describes a large person who is fat but has a large frame to carry it
+fleuron	a flower-shaped ornament used in printing
+fleurons	FLEURON: a flower-shaped ornament used in printing
 flew	FLY: travel through the air; be airborne
 flex	contract
 flexed	FLEX: contract
@@ -426,6 +430,9 @@ floodplains	FLOODPLAIN: a low plain adjacent to a river that is formed chiefly o
 floods	FLOOD: the rising of a body of water and its overflowing onto normally dry land
 floodwater	water from a flood
 floodwaters	FLOODWATER: water from a flood
+floof	a very fluffy animal; fluffiness
+floofs	FLOOF: a very fluffy animal; fluffiness
+floofy	very fluffy
 floor	the inside lower horizontal surface (as of a room, hallway, tent, or other structure)
 floorboard	a board in the floor
 floorboards	FLOORBOARD: a board in the floor

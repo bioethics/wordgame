@@ -9,6 +9,7 @@ braces	BRACE: prepare (oneself) for something unpleasant or difficult
 brachial	of or relating to an arm
 brachiopod	marine animal with bivalve shell having a pair of arms bearing tentacles for capturing food; found worldwide
 brachiopods	BRACHIOPOD: marine animal with bivalve shell having a pair of arms bearing tentacles for capturing food; found worldwide
+brachiosaurus	a huge plant-eating dinosaur with a very long neck
 bracing	a structural member used to stiffen a framework
 bracken	large coarse fern often several feet high; essentially weed ferns; cosmopolitan
 brackens	BRACKEN: large coarse fern often several feet high; essentially weed ferns; cosmopolitan
@@ -210,6 +211,7 @@ breading	BREAD: food made from dough of flour or meal and usually raised with ye
 breadline	a queue of people waiting for free food
 breadlines	BREADLINE: a queue of people waiting for free food
 breads	BREAD: food made from dough of flour or meal and usually raised with yeast or baking powder and then baked
+breadstick	a crisp stick-shaped roll; often served with soup
 breadsticks	BREADSTICK: a crisp stick-shaped roll; often served with soup
 breadth	the capacity to understand a broad range of topics
 breadths	BREADTH: the capacity to understand a broad range of topics
@@ -222,6 +224,9 @@ breakage	damage or loss caused by things being broken
 breakages	BREAKAGE: damage or loss caused by things being broken
 breakaway	the act of breaking away or withdrawing from
 breakaways	BREAKAWAY: the act of breaking away or withdrawing from
+breakdance	dance with spins and acrobatic moves on the floor
+breakdanced	BREAKDANCE: dance with spins and acrobatic moves on the floor
+breakdances	BREAKDANCE: dance with spins and acrobatic moves on the floor
 breakdancing	an acrobatic street dance
 breakdown	the act of disrupting an established order so it fails to continue
 breakdowns	BREAKDOWN: the act of disrupting an established order so it fails to continue
@@ -337,6 +342,8 @@ brewers	BREWER: someone who brews beer or ale from malt and hops and water
 brewery	a plant where beer is brewed by fermentation
 brewhouse	a building where beer is brewed
 brewing	the production of malt beverages (as beer or ale) from malt and hops by grinding and boiling them and fermenting the result with yeast
+brewmaster	the person in charge of brewing at a brewery
+brewmasters	BREWMASTER: the person in charge of brewing at a brewery
 brewpub	a combination brewery and restaurant; beer is brewed for consumption on the premises and served along with food
 brews	BREW: sit or let sit in boiling water so as to extract the flavor
 briar	Eurasian rose with prickly stems and fragrant leaves and bright pink flowers followed by scarlet hips
@@ -358,6 +365,7 @@ bricklayers	BRICKLAYER: a craftsman skilled in building with bricks
 bricklaying	the craft of laying bricks
 bricks	BRICK: rectangular block of clay baked by the sun or in a kiln; used as a building or paving material
 brickwork	masonry done with bricks and mortar
+brickworks	BRICKWORK: masonry done with bricks and mortar
 brickyard	a place where bricks are made and sold
 brickyards	BRICKYARD: a place where bricks are made and sold
 bridal	of or relating to a wedding
@@ -381,6 +389,7 @@ bridles	BRIDLE: headgear for a horse; includes a headstall and bit and reins to 
 bridleway	a track for horse riders
 bridleways	BRIDLEWAY: a track for horse riders
 bridling	BRIDLE: headgear for a horse; includes a headstall and bit and reins to give the rider or driver control
+brie	soft creamy white cheese; milder than Camembert
 brief	of short duration or distance
 briefcase	a case with a handle; for carrying papers or files or books
 briefcases	BRIEFCASE: a case with a handle; for carrying papers or files or books
@@ -394,6 +403,7 @@ briefness	the attribute of being brief or fleeting
 briefs	BRIEF: of short duration or distance
 brier	tangled mass of prickly plants
 briers	BRIER: tangled mass of prickly plants
+bries	BRIE: soft creamy white cheese; milder than Camembert
 brig	two-masted sailing vessel square-rigged on both masts
 brigade	army unit smaller than a division
 brigades	BRIGADE: army unit smaller than a division
@@ -555,6 +565,8 @@ brollies	BROLLY: colloquial terms for an umbrella
 brolly	colloquial terms for an umbrella
 bromance	a close friendship between two men
 bromances	BROMANCE: a close friendship between two men
+bromeliad	a tropical American plant, such as the pineapple, with leaves in a rosette
+bromeliads	BROMELIAD: a tropical American plant, such as the pineapple, with leaves in a rosette
 bromide	a trite or obvious remark
 bromides	BROMIDE: a trite or obvious remark
 bromine	a nonmetallic heavy volatile corrosive dark brown liquid element belonging to the halogens; found in sea water
@@ -694,12 +706,16 @@ brusquely	in a blunt direct manner
 brusqueness	an abrupt discourteous manner
 brusquer	BRUSQUE: marked by rude or peremptory shortness
 brusquest	BRUSQUE: marked by rude or peremptory shortness
+brut	(of champagne) extremely dry
 brutal	(of persons or their actions) able or disposed to inflict pain or suffering
 brutalisation	the activity of treating someone savagely or viciously
 brutalise	treat brutally
 brutalised	BRUTALISE: treat brutally
 brutalises	BRUTALISE: treat brutally
 brutalising	BRUTALISE: treat brutally
+brutalism	a style of architecture with massive, plain forms, often in bare concrete
+brutalist	in the style of architecture that uses massive, plain forms, often in bare concrete
+brutalists	BRUTALIST: in the style of architecture that uses massive, plain forms, often in bare concrete
 brutalities	BRUTALITY: the trait of extreme cruelty
 brutality	the trait of extreme cruelty
 brutalization	the activity of treating someone savagely or viciously

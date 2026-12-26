@@ -105,6 +105,8 @@ planetaria	PLANETARIUM: a building with a model of the night sky
 planetarium	a building housing an instrument for projecting the positions of the planets onto a domed ceiling
 planetariums	PLANETARIUM: a building housing an instrument for projecting the positions of the planets onto a domed ceiling
 planetary	of or relating to or resembling the physical or orbital characteristics of a planet or the planets
+planetoid	any of numerous small celestial bodies that move around the sun
+planetoids	PLANETOID: any of numerous small celestial bodies that move around the sun
 planets	PLANET: any of the nine large celestial bodies in the solar system that revolve around the sun and shine by reflected light; Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune, and Pluto in order of their proximity to the sun; viewed from the constellation Hercules, all the planets rotate around the sun in a counterclockwise direction
 plangent	loud and resounding
 planigale	a tiny Australian marsupial resembling a mouse
@@ -171,6 +173,8 @@ platens	PLATEN: the flat plate of a printing press that presses the paper agains
 plates	PLATE: base consisting of a rubber slab where the batter stands; it must be touched by a base runner in order to score
 platform	a raised horizontal surface
 platformed	PLATFORM: provide with a raised stage
+platformer	a video game of running and jumping between platforms
+platformers	PLATFORMER: a video game of running and jumping between platforms
 platforming	PLATFORM: provide with a raised stage
 platforms	PLATFORM: a raised horizontal surface
 platies	PLATY: small stocky Mexican fish; popular aquarium fish
@@ -240,6 +244,8 @@ playlist	a list of musical selections for performance or for broadcast by radio
 playlists	PLAYLIST: a list of musical selections for performance or for broadcast by radio
 playlunch	a mid-morning snack at school; recess (Australian)
 playmaker	a player in a team sport who leads attacks or maneuvers in such a way that a teammate can score
+playmakers	PLAYMAKER: a player in a team sport who leads attacks or maneuvers in such a way that a teammate can score
+playmaking	creating chances to score for teammates
 playmat	a soft mat for a baby or child to play on
 playmate	a companion at play
 playmates	PLAYMAT: a soft mat for a baby or child to play on
@@ -256,6 +262,8 @@ playsuit	a sports outfit for women or children; usually consists of shorts and a
 playsuits	PLAYSUIT: a sports outfit for women or children; usually consists of shorts and a blouse
 plaything	an artifact designed to be played with
 playthings	PLAYTHING: an artifact designed to be played with
+playthrough	a single playing of a game from start to finish
+playthroughs	PLAYTHROUGH: a single playing of a game from start to finish
 playtime	time for play or diversion
 playtimes	PLAYTIME: time for play or diversion
 playwright	someone who writes plays
@@ -369,6 +377,8 @@ plops	PLOP: the noise of a rounded object dropping into a liquid without a splas
 plosive	a consonant produced by stopping the flow of air at some point and suddenly releasing it
 plosives	PLOSIVE: a consonant produced by stopping the flow of air at some point and suddenly releasing it
 plot	a secret scheme to do something (especially something underhand or illegal)
+plotline	a story, or one strand of it
+plotlines	PLOTLINE: a story, or one strand of it
 plots	PLOT: a secret scheme to do something (especially something underhand or illegal)
 plotted	PLOT: a secret scheme to do something (especially something underhand or illegal)
 plotter	PLOT: a secret scheme to do something (especially something underhand or illegal)
@@ -429,6 +439,8 @@ plumbings	PLUMBING: utility consisting of the pipes and fixtures for the distrib
 plumbs	PLUMB: measure the depth of something
 plume	a feather or cluster of feathers worn as an ornament
 plumed	having or covered with or abounding in plumes
+plumeria	deciduous shrubs and trees of tropical America having branches like candelabra and fragrant white or pink flowers
+plumerias	PLUMERIA: deciduous shrubs and trees of tropical America having branches like candelabra and fragrant white or pink flowers
 plumes	PLUME: a feather or cluster of feathers worn as an ornament
 pluming	PLUME: a feather or cluster of feathers worn as an ornament
 plummer	PLUM: exactly
@@ -485,8 +497,10 @@ pluses	PLUS: a useful or valuable quality
 plush	characterized by extravagance and profusion
 plusher	PLUSH: characterized by extravagance and profusion
 plushest	PLUSH: characterized by extravagance and profusion
-plushier	PLUSHY: characterized by extravagance and profusion
-plushiest	PLUSHY: characterized by extravagance and profusion
+plushie	a soft toy
+plushier	PLUSHY: soft and luxurious
+plushies	PLUSHIE: a soft toy
+plushiest	PLUSHY: soft and luxurious
 plushy	characterized by extravagance and profusion
 plusses	PLUS: an advantage or a sign for addition
 plutocracies	PLUTOCRACY: a political system governed by the wealthy people

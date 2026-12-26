@@ -50,6 +50,8 @@ quaffer	a person who drinks heartily
 quaffers	QUAFFER: a person who drinks heartily
 quaffing	QUAFF: to swallow hurriedly or greedily or in one draught
 quaffs	QUAFF: to swallow hurriedly or greedily or in one draught
+quagga	mammal of South Africa that resembled a zebra; extinct since late 19th century
+quaggas	QUAGGA: mammal of South Africa that resembled a zebra; extinct since late 19th century
 quagmire	a soft wet area of low-lying land that sinks underfoot
 quagmires	QUAGMIRE: a soft wet area of low-lying land that sinks underfoot
 quahaug	an edible American clam; the heavy shells were used as money by some American Indians
@@ -72,6 +74,7 @@ quakers	QUAKER: a member of the Religious Society of Friends founded by George F
 quakes	QUAKE: shaking and vibration at the surface of the earth resulting from underground movement along a fault plane or from volcanic activity
 quaking	QUAKE: shaking and vibration at the surface of the earth resulting from underground movement along a fault plane or from volcanic activity
 quakingly	in a quaking way
+qualia	the felt qualities of experience, such as the redness of red
 qualification	an attribute that must be met or complied with and that fits a person for something
 qualifications	QUALIFICATION: an attribute that must be met or complied with and that fits a person for something
 qualified	meeting the proper standards and requirements and training for an office or position or task
@@ -180,11 +183,17 @@ quay	wharf usually built parallel to the shoreline
 quays	QUAY: wharf usually built parallel to the shoreline
 quayside	the edge of a wharf
 quaysides	QUAYSIDE: the edge of a wharf
+qubit	the basic unit of information in quantum computing
+qubits	QUBIT: the basic unit of information in quantum computing
 queasier	QUEASY: feeling nausea; feeling about to vomit
 queasiest	QUEASY: feeling nausea; feeling about to vomit
 queasily	in a queasy manner
 queasiness	a mild state of nausea
 queasy	feeling nausea; feeling about to vomit
+queef	a noisy release of air from the vagina
+queefed	QUEEF: a noisy release of air from the vagina
+queefing	QUEEF: a noisy release of air from the vagina
+queefs	QUEEF: a noisy release of air from the vagina
 queen	the only fertile female in a colony of social insects such as bees and ants and termites; its function is to lay eggs
 queened	QUEEN: the only fertile female in a colony of social insects such as bees and ants and termites; its function is to lay eggs
 queening	QUEEN: the only fertile female in a colony of social insects such as bees and ants and termites; its function is to lay eggs
@@ -222,6 +231,8 @@ query	an instance of questioning
 querying	QUERY: an instance of questioning
 quesadilla	a tortilla that is filled with cheese and heated
 quesadillas	QUESADILLA: a tortilla that is filled with cheese and heated
+queso	a dip of melted cheese
+quesos	QUESO: a dip of melted cheese
 quest	a search for an alternative that meets cognitive criteria
 quested	QUEST: a search for an alternative that meets cognitive criteria
 quester	someone making a search or inquiry
@@ -368,6 +379,8 @@ quizzical	perplexed (as if being expected to know something that you do not know
 quizzically	in a quizzical and questioning manner
 quizzing	QUIZ: an examination consisting of a few short questions
 quo	a thing, as in status quo
+quoin	a wedge used to lock type in place for printing; the outer corner of a building
+quoins	QUOIN: a wedge used to lock type in place for printing; the outer corner of a building
 quoit	game equipment consisting of a ring of iron or circle of rope used in playing the game of quoits
 quoited	QUOIT: throw a ring at a peg
 quoiting	QUOIT: throw a ring at a peg

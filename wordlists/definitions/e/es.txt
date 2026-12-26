@@ -68,6 +68,8 @@ espies	ESPY: catch sight of
 espionage	the systematic use of spies to get military or political secrets
 esplanade	a long stretch of open level ground (paved or grassy) for walking beside the seashore
 esplanades	ESPLANADE: a long stretch of open level ground (paved or grassy) for walking beside the seashore
+esport	a video game played as a competitive sport
+esports	ESPORT: a video game played as a competitive sport
 espousal	the act of accepting with approval; favorable reception
 espouse	choose and follow; as of theories, ideas, policies, strategies or plans
 espoused	ESPOUSE: choose and follow; as of theories, ideas, policies, strategies or plans

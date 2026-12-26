@@ -267,6 +267,8 @@ glottises	GLOTTIS: the vocal apparatus of the larynx; the true vocal folds and t
 glottochronological	pertaining to the study of the evolution of languages from a common source
 glottochronology	the determination of how long ago different languages evolved from a common source language
 glove	the handwear used by fielders in playing baseball
+glovebox	a small compartment in a car's dashboard
+gloveboxes	GLOVEBOX: a small compartment in a car's dashboard
 gloved	having the hands covered with gloves
 gloves	GLOVE: the handwear used by fielders in playing baseball
 gloving	GLOVE: put a glove on
@@ -308,6 +310,7 @@ glutathione	an antioxidant molecule found in cells
 gluteal	of or relating to or near the gluteus muscles
 glutei	GLUTEUS: a buttock muscle
 gluten	a protein substance that remains when starch is removed from cereal grains; gives cohesiveness to dough
+glutes	the muscles of the buttocks
 gluteus	any one of three large skeletal muscles that form the buttock and move the thigh
 glutinous	having the sticky properties of an adhesive
 glutinously	in a glutinous way

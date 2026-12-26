@@ -82,8 +82,14 @@ jetfoils	JETFOIL: a fast passenger boat that rides on underwater wings
 jetlag	tiredness after flying across time zones
 jetliner	a large jet plane that carries passengers
 jetliners	JETLINER: a large jet plane that carries passengers
+jetpack	an engine worn on the back for flying
+jetpacks	JETPACK: an engine worn on the back for flying
 jets	JET: an airplane powered by one or more jet engines
 jetsam	the part of a ship's equipment or cargo that is thrown overboard to lighten the load in a storm
+jetski	a small jet-powered craft ridden on water
+jetskis	JETSKI: a small jet-powered craft ridden on water
+jetstream	a band of fast wind high in the atmosphere
+jetstreams	JETSTREAM: a band of fast wind high in the atmosphere
 jetted	JET: an airplane powered by one or more jet engines
 jetties	JETTY: a protective structure of stone or concrete; extends from shore into the water to prevent a beach from washing away
 jetting	propelled violently in a usually narrow stream

@@ -16,6 +16,8 @@ cabbing	CAB: a compartment at the front of a motor vehicle or locomotive where d
 cabby	someone who drives a taxi for a living
 cabdriver	someone who drives a taxi for a living
 caber	a heavy wooden pole (such as the trunk of a young fir) that is tossed as a test of strength (in the Highlands of northern Scotland)
+cabernet	a dry red wine, or the grape it is made from
+cabernets	CABERNET: a dry red wine, or the grape it is made from
 cabers	CABER: a heavy wooden pole (such as the trunk of a young fir) that is tossed as a test of strength (in the Highlands of northern Scotland)
 cabin	small room on a ship or boat where people sleep
 cabinet	a piece of furniture resembling a cupboard with doors and shelves and drawers; for storage or display
@@ -138,6 +140,8 @@ cahoot	collusion
 cahoots	CAHOOT: collusion
 caiman	a semiaquatic reptile of Central and South America that resembles an alligator but has a more heavily armored belly
 caimans	CAIMAN: a semiaquatic reptile of Central and South America that resembles an alligator but has a more heavily armored belly
+caipirinha	a Brazilian cocktail of cachaça, lime and sugar
+caipirinhas	CAIPIRINHA: a Brazilian cocktail of cachaça, lime and sugar
 caique	a small eastern Mediterranean fishing boat
 caiques	CAIQUE: a small eastern Mediterranean fishing boat
 cairn	a mound of stones piled up as a memorial or to mark a boundary or path
@@ -150,6 +154,8 @@ cajoled	CAJOLE: influence or urge by gentle urging, caressing, or flattering
 cajolery	flattery intended to persuade
 cajoles	CAJOLE: influence or urge by gentle urging, caressing, or flattering
 cajoling	CAJOLE: influence or urge by gentle urging, caressing, or flattering
+cajon	a box-shaped drum the player sits on
+cajons	CAJON: a box-shaped drum the player sits on
 cake	a block of solid substance (such as soap or wax)
 caked	CAKE: a block of solid substance (such as soap or wax)
 cakehole	informal terms for the mouth
@@ -190,6 +196,8 @@ calculators	CALCULATOR: a small machine that is used for mathematical calculatio
 calculi	CALCULUS: a hard mass such as a kidney stone
 calculus	a hard lump produced by the concretion of mineral salts; found in hollow organs or ducts of the body
 calculuses	CALCULUS: a hard lump produced by the concretion of mineral salts; found in hollow organs or ducts of the body
+caldera	a large crater caused by the violent explosion of a volcano that collapses into a depression
+calderas	CALDERA: a large crater caused by the violent explosion of a volcano that collapses into a depression
 caldron	a very large pot that is used for boiling
 caldrons	CALDRON: a very large pot that is used for boiling
 calendar	a system of timekeeping that defines the beginning and length and divisions of the year
@@ -215,6 +223,7 @@ calico	coarse cloth with a bright print
 calicoes	CALICO: plain cotton cloth
 calicos	CALICO: coarse cloth with a bright print
 calif	the civil and religious leader of a Muslim state considered to be a representative of Allah on earth
+californium	a radioactive transuranic element; discovered by bombarding curium with alpha particles
 califs	CALIF: the civil and religious leader of a Muslim state considered to be a representative of Allah on earth
 caliper	an instrument for measuring the distance between two points (often used in the plural)
 calipered	CALIPER: an instrument for measuring the distance between two points (often used in the plural)
@@ -321,6 +330,8 @@ camelhair	a soft tan cloth made with the hair of a camel
 camellia	any of several shrubs or small evergreen trees having solitary white or pink or reddish flowers
 camellias	CAMELLIA: any of several shrubs or small evergreen trees having solitary white or pink or reddish flowers
 camels	CAMEL: cud-chewing mammal used as a draft or saddle animal in desert regions
+camembert	rich soft creamy French cheese
+camemberts	CAMEMBERT: rich soft creamy French cheese
 cameo	engraving or carving in low relief on a stone (as in a brooch or ring)
 cameos	CAMEO: engraving or carving in low relief on a stone (as in a brooch or ring)
 camera	equipment for taking photographs (usually consisting of a lightproof box with a lens at one end and light-sensitive film at the other)
@@ -356,6 +367,8 @@ campanology	the art or study of bell-ringing
 camped	CAMP: temporary living quarters specially built by the army for soldiers
 camper	someone living temporarily in a tent or lodge for recreation
 campers	CAMPER: someone living temporarily in a tent or lodge for recreation
+campervan	a van fitted out for sleeping and cooking in
+campervans	CAMPERVAN: a van fitted out for sleeping and cooking in
 campfire	a small outdoor fire for warmth or cooking (as at a camp)
 campfires	CAMPFIRE: a small outdoor fire for warmth or cooking (as at a camp)
 campground	a site where people on holiday can pitch a tent
@@ -450,6 +463,8 @@ cankered	CANKER: an ulceration (especially of the lips or lining of the mouth)
 cankering	CANKER: an ulceration (especially of the lips or lining of the mouth)
 cankerous	having an ulcer or canker
 cankers	CANKER: an ulceration (especially of the lips or lining of the mouth)
+cannabinoid	any of the active compounds found in cannabis
+cannabinoids	CANNABINOID: any of the active compounds found in cannabis
 cannabis	the most commonly used illicit drug; considered a soft drug, it consists of the dried leaves of the hemp plant; smoked or chewed for euphoric effect
 cannabises	CANNABIS: the most commonly used illicit drug; considered a soft drug, it consists of the dried leaves of the hemp plant; smoked or chewed for euphoric effect
 canned	CAN: be able to; also a metal container
@@ -635,8 +650,11 @@ capitulation	the act of surrendering (usually under agreed conditions)
 capitulations	CAPITULATION: the act of surrendering (usually under agreed conditions)
 caplet	a coated tablet shaped like a capsule
 caplets	CAPLET: a coated tablet shaped like a capsule
+capo	a clamp on a guitar's neck that raises its pitch; a Mafia boss
+capoeira	a Brazilian martial art that looks like dance
 capon	castrated male chicken
 capons	CAPON: castrated male chicken
+capos	CAPO: a clamp on a guitar's neck that raises its pitch; a Mafia boss
 capped	CAP: a tight-fitting headdress
 capper	CAP: a tight-fitting headdress
 capping	CAP: a tight-fitting headdress
@@ -692,10 +710,14 @@ capture	succeed in representing or expressing something intangible
 captured	CAPTURE: succeed in representing or expressing something intangible
 captures	CAPTURE: succeed in representing or expressing something intangible
 capturing	CAPTURE: succeed in representing or expressing something intangible
+capuchin	a small American monkey with a cap of dark hair; a Franciscan friar
+capuchins	CAPUCHIN: a small American monkey with a cap of dark hair; a Franciscan friar
 capybara	pig-sized tailless South American amphibious rodent with partly webbed feet; largest living rodent
+capybaras	CAPYBARA: pig-sized tailless South American amphibious rodent with partly webbed feet; largest living rodent
 car	a motor vehicle with four wheels; usually propelled by an internal combustion engine
 carabao	water buffalo of the Philippines
 carabiner	an oblong metal ring with a spring clip; used in mountaineering to attach a rope to a piton or to connect two ropes
+carabiners	CARABINER: an oblong metal ring with a spring clip; used in mountaineering to attach a rope to a piton or to connect two ropes
 caracal	a lynx of deserts of northern Africa and southern Asia
 caracals	CARACAL: a lynx of deserts of northern Africa and southern Asia
 caracul	hardy coarse-haired sheep of central Asia; lambs are valued for their soft curly black fur
@@ -735,6 +757,7 @@ carbohydrates	CARBOHYDRATE: an essential structural component of living cells an
 carbolic	a disinfectant derived from coal tar
 carbon	an abundant nonmetallic tetravalent element occurring in three allotropic forms: amorphous carbon and graphite and diamond; occurs in all organic compounds
 carbonaceous	relating to or consisting of or yielding carbon
+carbonara	sauce for pasta; contains eggs and bacon or ham and grated cheese
 carbonate	a salt or ester of carbonic acid (containing the anion CO3)
 carbonated	CARBONATE: a salt or ester of carbonic acid (containing the anion CO3)
 carbonates	CARBONATE: a salt or ester of carbonic acid (containing the anion CO3)
@@ -845,6 +868,7 @@ caressing	CARESS: a gentle affectionate stroking (or something resembling it)
 caret	a mark used by an author or editor to indicate where something is to be inserted into a text
 caretaker	a custodian who is hired to take care of something (property or a person)
 caretakers	CARETAKER: a custodian who is hired to take care of something (property or a person)
+caretaking	looking after a place or person
 carets	CARET: a mark used by an author or editor to indicate where something is to be inserted into a text
 careworn	showing the wearing effects of overwork or care or suffering
 carfare	the fare charged for riding a bus or streetcar
@@ -890,6 +914,7 @@ carnations	CARNATION: Eurasian plant with pink to purple-red spice-scented usual
 carnelian	a translucent red or orange variety of chalcedony
 carnelians	CARNELIAN: a translucent red or orange variety of chalcedony
 carnies	CARNY: a worker at a travelling fair
+carnitas	Mexican slow-cooked shredded pork
 carnival	a festival marked by merrymaking and processions
 carnivals	CARNIVAL: a festival marked by merrymaking and processions
 carnivore	any animal that feeds on flesh
@@ -1109,6 +1134,8 @@ cassino	a card game in which cards face up on the table are taken with eligible 
 cassinos	CASSINO: a card game in which cards face up on the table are taken with eligible cards in the hand
 cassock	a black garment reaching down to the ankles; worn by priests or choristers
 cassocks	CASSOCK: a black garment reaching down to the ankles; worn by priests or choristers
+cassoulet	a French stew of beans and meat
+cassoulets	CASSOULET: a French stew of beans and meat
 cassowaries	CASSOWARY: large black flightless bird of Australia and New Guinea having a horny head crest
 cassowary	large black flightless bird of Australia and New Guinea having a horny head crest
 cast	put or send forth
@@ -1437,6 +1464,8 @@ caving	CAVE: a geological formation consisting of an underground enclosure with 
 cavitation	the forming of bubbles in a liquid
 cavities	CAVITY: a sizeable hole (usually in the ground)
 cavity	a sizeable hole (usually in the ground)
+cavoodle	a cross between a cavalier King Charles spaniel and a poodle
+cavoodles	CAVOODLE: a cross between a cavalier King Charles spaniel and a poodle
 cavort	play boisterously
 cavorted	CAVORT: play boisterously
 cavorter	one who cavorts
@@ -1448,4 +1477,6 @@ caw	utter a cry, characteristic of crows, rooks, or ravens
 cawed	CAW: utter a cry, characteristic of crows, rooks, or ravens
 cawing	CAW: utter a cry, characteristic of crows, rooks, or ravens
 caws	CAW: utter a cry, characteristic of crows, rooks, or ravens
+cay	a small low island of sand or coral
 cayenne	ground pods and seeds of pungent red peppers of the genus Capsicum
+cays	CAY: a small low island of sand or coral

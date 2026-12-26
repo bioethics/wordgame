@@ -15,6 +15,8 @@ cybercafes	CYBERCAFE: a cafe whose customers sit at computer terminals and log o
 cybercrime	crime committed using a computer and the internet to steal a person's identity or sell contraband or stalk victims or disrupt operations with malevolent programs
 cybercriminal	someone who commits crimes by computer
 cybercriminals	CYBERCRIMINAL: someone who commits crimes by computer
+cybernaut	a computer user who uses the internet; someone who explores cyberspace
+cybernauts	CYBERNAUT: a computer user who uses the internet; someone who explores cyberspace
 cybernetic	of or relating the principles of cybernetics
 cybernetics	the field of science concerned with processes of communication and control (especially the comparison of these processes in biological and artificial systems)
 cyberpunk	a genre of fast-paced science fiction involving oppressive futuristic computerized societies
@@ -34,6 +36,8 @@ cyclamens	CYCLAMEN: Mediterranean plant widely cultivated as a houseplant for it
 cycle	an interval during which a recurring sequence of events occurs
 cycled	CYCLE: an interval during which a recurring sequence of events occurs
 cycles	CYCLE: an interval during which a recurring sequence of events occurs
+cycleway	a path for bicycles
+cycleways	CYCLEWAY: a path for bicycles
 cyclic	recurring in cycles
 cyclical	recurring in cycles
 cyclically	in repeating cycles

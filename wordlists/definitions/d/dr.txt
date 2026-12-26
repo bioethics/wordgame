@@ -81,6 +81,8 @@ dramatizing	DRAMATIZE: put into dramatic form
 dramaturgical	relating to the technical aspects of drama
 dramaturgies	DRAMATURGY: the art of writing and producing plays
 dramaturgy	the art of writing and producing plays
+dramedies	DRAMEDY: a show that mixes drama and comedy
+dramedy	a show that mixes drama and comedy
 drams	DRAM: a small drink of spirits, especially whisky
 drank	DRINK: take in liquids
 drape	arrange in a particular way
@@ -146,10 +148,11 @@ dreadfully	of a dreadful kind
 dreadfulness	a quality of extreme unpleasantness
 dreading	DREAD: fearful expectation or anticipation
 dreadingly	in a dreading way
-dreadlocks	DREADLOCK: one of many long thin braids of hair radiating from the scalp; popularized by Rastafarians
+dreadlock	one of many long, rope-like locks of hair
+dreadlocks	DREADLOCK: one of many long, rope-like locks of hair
 dreadnought	battleship that has big guns all of the same caliber
 dreadnoughts	DREADNOUGHT: battleship that has big guns all of the same caliber
-dreads	DREAD: fearful expectation or anticipation
+dreads	dreadlocks; also DREAD: fear greatly
 dream	a series of mental images and emotions occurring during sleep
 dreamboat	an extremely attractive person
 dreamboats	DREAMBOAT: an extremely attractive person
@@ -166,6 +169,7 @@ dreamless	untroubled by dreams
 dreamlike	resembling a dream
 dreams	DREAM: a series of mental images and emotions occurring during sleep
 dreamt	DREAM: a series of mental images and emotions occurring during sleep
+dreamtime	in Aboriginal belief, the time when the ancestors made the world
 dreamworld	a pleasing country existing only in dreams or imagination
 dreamworlds	DREAMWORLD: a pleasing country existing only in dreams or imagination
 dreamy	dreamy in mood or nature

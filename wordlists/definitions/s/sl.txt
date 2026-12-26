@@ -269,6 +269,7 @@ slimy	covered with or resembling slime
 sling	hurl as if with a sling
 slingback	a shoe that has a strap that wraps around the heel
 slingbacks	SLINGBACK: a shoe that has a strap that wraps around the heel
+slinger	a person who uses a sling to throw something
 slingers	SLINGER: a person who uses a sling to throw something
 slinging	throwing with a wide motion (as if with a sling)
 slings	SLING: hurl as if with a sling
@@ -480,8 +481,10 @@ slurry	a suspension of insoluble particles (as plaster of Paris or lime or clay 
 slurs	SLUR: a disparaging remark
 slush	partially melted snow
 slushes	SLUSH: partially melted snow
-slushier	SLUSHY: being or resembling melting snow
-slushiest	SLUSHY: being or resembling melting snow
+slushie	a flavoured drink of crushed ice
+slushier	SLUSHY: like melting snow
+slushies	SLUSHIE: a flavoured drink of crushed ice
+slushiest	SLUSHY: like melting snow
 slushy	being or resembling melting snow
 slut	a dirty untidy woman
 sluts	SLUT: a dirty untidy woman

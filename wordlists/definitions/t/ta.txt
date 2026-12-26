@@ -5,6 +5,7 @@ tabards	TABARD: a short sleeveless outer tunic emblazoned with a coat of arms; w
 tabbed	TAB: a short strip of material attached to or projecting from something in order to facilitate opening or identifying or handling it
 tabbies	TABBY: a cat with a grey or tawny coat mottled with black
 tabbing	TAB: a short strip of material attached to or projecting from something in order to facilitate opening or identifying or handling it
+tabbouleh	a finely chopped salad with tomatoes and parsley and mint and scallions and bulgur wheat
 tabby	a cat with a grey or tawny coat mottled with black
 tabernacle	a portable sanctuary in which the Jews carried the Ark of the Covenant on their exodus
 tabernacles	a major Jewish festival beginning on the eve of the 15th of Tishri and commemorating the shelter of the Israelites during their 40 years in the wilderness
@@ -100,6 +101,7 @@ tad	a slight amount or degree of difference
 tadpole	a larval frog or toad
 tadpoles	TADPOLE: a larval frog or toad
 tads	TAD: a slight amount or degree of difference
+taekwondo	a Korean martial art similar to karate
 taffeta	a crisp smooth lustrous fabric
 taffies	TAFFY: chewy candy of sugar or syrup boiled until thick and pulled until glossy
 taffrail	the railing around the stern of a ship
@@ -113,6 +115,7 @@ tagliatelle	pasta cut in narrow ribbons
 tagline	a short catchy phrase used in advertising to sum up a product or brand
 taglines	TAGLINE: a short catchy phrase used in advertising to sum up a product or brand
 tags	TAG: attach a tag or label to
+tahini	a thick Middle Eastern paste made from ground sesame seeds
 tahr	a wild goat of the Himalayas with curved horns
 tahrs	TAHR: a wild goat of the Himalayas with curved horns
 taiga	the coniferous forest belt of far northern regions
@@ -161,7 +164,8 @@ taipans	TAIPAN: large highly venomous snake of northeastern Australia
 take	carry out
 takeaway	prepared food that is intended to be eaten off of the premises
 takeaways	TAKEAWAY: prepared food that is intended to be eaten off of the premises
-takedown	being brought to the mat from a standing position
+takedown	a wrestling move that brings an opponent to the ground; a harsh criticism
+takedowns	TAKEDOWN: a wrestling move that brings an opponent to the ground; a harsh criticism
 taken	understood in a certain way; made sense of
 takeoff	a departure; especially of airplanes
 takeoffs	TAKEOFF: a departure; especially of airplanes
@@ -268,7 +272,9 @@ tanager	any of numerous New World woodland birds having brightly colored males
 tanagers	TANAGER: any of numerous New World woodland birds having brightly colored males
 tandem	a bicycle with two sets of pedals and two seats
 tandems	TANDEM: a bicycle with two sets of pedals and two seats
+tandoor	a clay oven used in northern India and Pakistan
 tandoori	cooked in a clay oven in the Indian style
+tandoors	TANDOOR: a clay oven used in northern India and Pakistan
 tang	a tart spicy quality
 tangelo	large sweet juicy hybrid between tangerine and grapefruit having a thick wrinkled skin
 tangelos	TANGELO: large sweet juicy hybrid between tangerine and grapefruit having a thick wrinkled skin
@@ -310,6 +316,7 @@ tanneries	TANNERY: workplace where skins and hides are tanned
 tanners	TANNER: a craftsman who tans skins and hides
 tannery	workplace where skins and hides are tanned
 tannest	TAN: a browning of the skin resulting from exposure to the rays of the sun
+tannic	having the bitter, drying taste of tannin
 tannin	any of various complex phenolic substances of plant origin; used in tanning and in medicine
 tanning	TAN: a browning of the skin resulting from exposure to the rays of the sun
 tannins	TANNIN: any of various complex phenolic substances of plant origin; used in tanning and in medicine
@@ -327,8 +334,13 @@ tantalizing	arousing desire or expectation for something unattainable or mocking
 tantalizingly	in a tantalizing manner
 tantalum	a hard grey lustrous metallic element that is highly resistant to corrosion; occurs in niobite and fergusonite and tantalite
 tantamount	being essentially equal to something
+tantra	a set of Hindu and Buddhist mystical teachings and rituals
+tantras	TANTRA: a set of Hindu and Buddhist mystical teachings and rituals
+tantric	to do with tantra, the mystical teachings, or with slow, ritual sex
 tantrum	a display of bad temper
 tantrums	TANTRUM: a display of bad temper
+tanuki	a Japanese wild dog that looks like a raccoon; a shape-shifter in folklore
+tanukis	TANUKI: a Japanese wild dog that looks like a raccoon; a shape-shifter in folklore
 tap	cut a female screw thread with a tap
 tapas	TAPA: a paperlike cloth made in the South Pacific by pounding tapa bark
 tapdance	dance and make rhythmic clicking sounds by means of metal plates nailed to the sole of the dance shoes
@@ -337,6 +349,8 @@ tapdances	TAPDANCE: dance and make rhythmic clicking sounds by means of metal pl
 tapdancing	TAPDANCE: dance and make rhythmic clicking sounds by means of metal plates nailed to the sole of the dance shoes
 tape	a long thin piece of cloth or paper as used for binding or fastening
 taped	secured or held in place by tape
+tapenade	a spread consisting of capers and black olives and anchovies made into a puree with olive oil
+tapenades	TAPENADE: a spread consisting of capers and black olives and anchovies made into a puree with olive oil
 taper	diminish gradually
 tapered	TAPER: diminish gradually
 tapering	TAPER: diminish gradually
@@ -372,6 +386,8 @@ tarball	a single file that bundles many files together
 tarballs	TARBALL: a single file that bundles many files together
 tardier	TARDY: after the expected or usual time; delayed
 tardiest	TARDY: after the expected or usual time; delayed
+tardigrade	a microscopic eight-legged animal that can survive almost anything
+tardigrades	TARDIGRADE: a microscopic eight-legged animal that can survive almost anything
 tardily	later than usual or than expected
 tardiness	the quality or habit of not adhering to a correct or usual or expected time
 tardy	after the expected or usual time; delayed

@@ -115,6 +115,7 @@ nightwatchman	a person guarding premises at night
 nightwatchmen	NIGHTWATCHMAN: a person guarding premises at night
 nightwear	garments designed to be worn in bed
 nighty	a nightdress
+nigiri	sushi made by laying a topping on a finger of rice
 nihilism	a revolutionary doctrine that advocates destruction of the social system for its own sake
 nihilist	someone who rejects all theories of morality or religious belief
 nihilistic	of or relating to nihilism
@@ -148,6 +149,7 @@ ningaui	a small mouselike Australian marsupial
 ningauis	NINGAUI: a small mouselike Australian marsupial
 ninja	a member of the ninja who were trained in martial arts and hired for espionage or sabotage or assassinations; a person skilled in ninjutsu
 ninjas	NINJA: a member of the ninja who were trained in martial arts and hired for espionage or sabotage or assassinations; a person skilled in ninjutsu
+ninjutsu	the traditional Japanese method of espionage; involves stealthy movements and the use of camouflage
 ninnies	NINNY: a stupid foolish person
 ninny	a stupid foolish person
 ninth	position nine in a countable series of things
@@ -164,6 +166,8 @@ nipple	the small projection of a mammary gland
 nipples	NIPPLE: the small projection of a mammary gland
 nippy	pleasantly cold and invigorating
 nips	NIP: squeeze tightly between the fingers
+niqab	a face veil covering the lower part of the face (up to the eyes) worn by observant Muslim women
+niqabs	NIQAB: a face veil covering the lower part of the face (up to the eyes) worn by observant Muslim women
 nirvana	the beatitude that transcends the cycle of reincarnation; characterized by the extinction of desire and suffering and individual consciousness
 nit	egg or young of an insect parasitic on mammals especially a sucking louse; often attached to a hair or item of clothing
 nite	night
@@ -189,11 +193,13 @@ nitrification	the oxidation of ammonium compounds in dead organic material into 
 nitrile	any of a class of organic compounds containing the cyano radical -CN
 nitrite	the radical -NO2 or any compound containing it (such as a salt or ester of nitrous acid)
 nitrites	NITRITE: the radical -NO2 or any compound containing it (such as a salt or ester of nitrous acid)
+nitro	nitroglycerine; nitrous oxide used to boost an engine
 nitrocellulose	a nitric acid ester; used in lacquers and explosives
 nitrogen	a common nonmetallic element that is normally a colorless odorless tasteless inert diatomic gas; constitutes 78 percent of the atmosphere by volume; a constituent of all living tissues
 nitrogenous	of or relating to or containing nitrogen
 nitroglycerin	a heavy yellow poisonous oily explosive liquid obtained by nitrating glycerol; used in making explosives and medically as a vasodilator (trade names Nitrospan and Nitrostat)
 nitroglycerine	a heavy yellow poisonous oily explosive liquid obtained by nitrating glycerol; used in making explosives and medically as a vasodilator (trade names Nitrospan and Nitrostat)
+nitros	NITRO: nitroglycerine; nitrous oxide used to boost an engine
 nitrous	of or containing nitrogen
 nits	NIT: egg or young of an insect parasitic on mammals especially a sucking louse; often attached to a hair or item of clothing
 nitty	full of nits

@@ -511,16 +511,17 @@ formative	minimal language unit that has a syntactic (or morphological) function
 formats	FORMAT: the organization of information according to preset specifications (usually for computer processing)
 formatted	FORMAT: the organization of information according to preset specifications (usually for computer processing)
 formatting	the organization of information according to preset specifications (usually for computer processing)
-forme	type locked in a frame ready for printing
-formed	FORME: type locked in a frame ready for printing
+forme	type locked up in its frame, ready for printing
+formed	FORM: give shape to, or take shape
 former	referring to the first of two things or persons mentioned (or the earlier one or ones of several)
 formerly	at a previous time
 formers	FORMER: referring to the first of two things or persons mentioned (or the earlier one or ones of several)
+formes	FORME: type locked up in its frame, ready for printing
 formfitting	fitting closely to the body
 formic	of or relating to or derived from ants
 formidable	extremely impressive in strength or excellence
 formidably	in a formidable manner
-forming	FORME: type locked in a frame ready for printing
+forming	FORM: give shape to, or take shape
 formless	having no definite form or distinct shape
 formlessly	in a formless manner
 formlessness	the quality of being formless

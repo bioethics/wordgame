@@ -1,3 +1,4 @@
+woah	used to express surprise
 wobbegong	an Australian shark with a flat body and mottled skin
 wobbegongs	WOBBEGONG: an Australian shark with a flat body and mottled skin
 wobble	move unsteadily
@@ -22,6 +23,7 @@ woes	WOE: misery resulting from affliction
 wok	pan with a convex bottom; used for frying in Chinese cooking
 woke	WAKE: be awake, be alert, be there
 woken	WAKE: be awake, be alert, be there
+wokeness	the quality of being woke
 woks	WOK: pan with a convex bottom; used for frying in Chinese cooking
 wolds	WOLD: a tract of open rolling country (especially upland)
 wolf	any of various predatory carnivorous canine mammals of North America and Eurasia that usually hunt in packs
@@ -66,6 +68,7 @@ wombs	WOMB: a hollow muscular organ in the pelvic cavity of females; contains th
 women	WOMAN: an adult female person (as opposed to a man)
 womenfolk	the women of a family or community
 womenfolks	WOMENFOLK: the women of a family or community
+womenswear	clothes for women
 won	WIN: be the winner in a contest or competition; be victorious
 wonder	the feeling aroused by something strange and surprising
 wondered	WONDER: the feeling aroused by something strange and surprising
@@ -98,6 +101,8 @@ woodblock	a block of wood engraved for printing
 woodblocks	WOODBLOCK: a block of wood engraved for printing
 woodcarving	a carving created by carving wood
 woodcarvings	WOODCARVING: a carving created by carving wood
+woodchip	a small chip of wood, or wallpaper with a rough surface made with them
+woodchips	WOODCHIP: a small chip of wood, or wallpaper with a rough surface made with them
 woodchuck	reddish brown North American marmot
 woodchucks	WOODCHUCK: reddish brown North American marmot
 woodcock	game bird of the sandpiper family that resembles a snipe
@@ -174,6 +179,8 @@ woolliest	WOOLLY: having a fluffy character or appearance
 woolliness	the quality of being woolly
 woolly	having a fluffy character or appearance
 wooly	having a fluffy character or appearance
+woomera	an Aboriginal tool for throwing spears
+woomeras	WOOMERA: an Aboriginal tool for throwing spears
 woos	WOO: seek someone's favor
 woozier	WOOZY: having or causing a whirling sensation; liable to falling
 wooziest	WOOZY: having or causing a whirling sensation; liable to falling
@@ -261,6 +268,7 @@ worktop	a flat surface in a kitchen for preparing food
 worktops	WORKTOP: a flat surface in a kitchen for preparing food
 workup	a detailed medical examination
 workups	WORKUP: a detailed medical examination
+workwear	heavy-duty clothes for manual or physical work
 workweek	hours or days of work in a calendar week
 workweeks	WORKWEEK: hours or days of work in a calendar week
 world	everything that exists anywhere

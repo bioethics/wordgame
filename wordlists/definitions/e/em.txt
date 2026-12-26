@@ -196,6 +196,7 @@ emitted	EMIT: expel (gases or odors)
 emitter	EMIT: expel (gases or odors)
 emitters	EMITTER: the electrode in a transistor where electrons originate
 emitting	EMIT: expel (gases or odors)
+emmental	Swiss cheese with large holes
 emo	emotionally expressive rock music, or a fan of it
 emoji	a small pictorial symbol used in digital messages
 emojis	EMOJI: a small pictorial symbol used in digital messages

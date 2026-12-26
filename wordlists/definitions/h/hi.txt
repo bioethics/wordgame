@@ -89,6 +89,8 @@ highland	elevated (e.g., mountainous) land
 highlander	a native of the Highlands of Scotland
 highlanders	HIGHLANDER: a native of the Highlands of Scotland
 highlands	a mountainous region of northern Scotland famous for its rugged beauty; known for the style of dress (the kilt and tartan) and the clan system (now in disuse)
+highlife	a West African dance music
+highlifes	HIGHLIFE: a West African dance music
 highlight	move into the foreground to make more visible or prominent
 highlighted	HIGHLIGHT: move into the foreground to make more visible or prominent
 highlighter	a fluorescent marker used to mark important passages in a text
@@ -121,6 +123,7 @@ hijackers	HIJACKER: a holdup man who stops a vehicle and steals from it
 hijacking	HIJACK: take arbitrarily or by force
 hijackings	HIJACKING: robbery of a traveller or vehicle in transit or seizing control of a vehicle by the use of force
 hijacks	HIJACK: take arbitrarily or by force
+hijinks	noisy and mischievous merrymaking
 hike	a long walk usually for exercise or pleasure
 hiked	HIKE: a long walk usually for exercise or pleasure
 hiker	a foot traveler; someone who goes on an extended walk (for pleasure)
@@ -211,8 +214,10 @@ hissed	HIS: belonging to him
 hisser	HIS: belonging to him
 hissers	HISSER: someone who communicates disapproval by hissing
 hisses	HISS: make a sharp hissing sound, as if to show disapproval
+hissies	HISSY: making a hissing sound; a tantrum
 hissing	a fricative sound (especially as an expression of disapproval)
 hissingly	in a hissing way
+hissy	making a hissing sound; a tantrum
 histamine	amine formed from histidine that stimulates gastric secretions and dilates blood vessels; released by the human immune system during allergic reactions
 histamines	HISTAMINE: amine formed from histidine that stimulates gastric secretions and dilates blood vessels; released by the human immune system during allergic reactions
 histidine	an essential amino acid found in proteins that is important for the growth and repair of tissue

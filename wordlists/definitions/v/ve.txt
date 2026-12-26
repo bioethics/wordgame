@@ -54,12 +54,18 @@ veining	VEIN: a blood vessel that carries blood from the capillaries toward the 
 veins	VEIN: a blood vessel that carries blood from the capillaries toward the heart
 velar	a consonant produced with the back of the tongue touching or near the soft palate
 velars	VELAR: a consonant produced with the back of the tongue touching or near the soft palate
+velcro	a fastener of two strips that stick together; to fasten with it
+velcroed	VELCRO: a fastener of two strips that stick together; to fasten with it
+velcroing	VELCRO: a fastener of two strips that stick together; to fasten with it
+velcros	VELCRO: a fastener of two strips that stick together; to fasten with it
 veld	elevated open grassland in southern Africa
 velds	VELD: elevated open grassland in southern Africa
 veldt	elevated open grassland in southern Africa
 veldts	VELDT: elevated open grassland in southern Africa
 vellum	a heavy creamy-colored paper resembling parchment
 vellums	VELLUM: a heavy creamy-colored paper resembling parchment
+velociraptor	small active carnivore that probably fed on protoceratops; possibly related more closely to birds than to other dinosaurs
+velociraptors	VELOCIRAPTOR: small active carnivore that probably fed on protoceratops; possibly related more closely to birds than to other dinosaurs
 velocities	VELOCITY: distance travelled per unit time
 velocity	distance travelled per unit time
 velodrome	a banked oval track for bicycle or motorcycle racing

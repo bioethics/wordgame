@@ -96,6 +96,7 @@ aureus	a gold coin of ancient Rome
 auricle	the externally visible cartilaginous structure of the external ear
 auricles	AURICLE: the externally visible cartilaginous structure of the external ear
 auricular	relating to or perceived by or shaped like the organ of hearing
+aurochs	a large wild ox, now extinct, from which cattle descend
 aurora	an atmospheric phenomenon consisting of bands of light caused by charged solar particles following the earth's magnetic lines of force
 aurorae	AURORA: a display of coloured lights in the night sky
 auroral	of or relating to the atmospheric phenomenon auroras
@@ -113,6 +114,7 @@ austerer	AUSTERE: severely simple
 austerest	AUSTERE: severely simple
 austerities	AUSTERITY: the trait of great self-denial (especially refraining from worldly pleasures)
 austerity	the trait of great self-denial (especially refraining from worldly pleasures)
+austral	of the south
 autecological	relating to the ecology of a single species
 autecology	the study of one species and its environment
 auteur	a filmmaker who has a personal style and keeps creative control over his or her works
@@ -158,6 +160,8 @@ authorship	the act of creating written works
 autism	an abnormal absorption with the self; marked by communication disorders and short attention span and inability to treat others as people
 autistic	characteristic of or affected with autism
 auto	a motor vehicle with four wheels; usually propelled by an internal combustion engine
+autobahn	an expressway in a German-speaking country
+autobahns	AUTOBAHN: an expressway in a German-speaking country
 autobiographer	someone who writes their own biography
 autobiographers	AUTOBIOGRAPHER: someone who writes their own biography
 autobiographical	relating to or in the style of an autobiography

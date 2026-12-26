@@ -8,6 +8,7 @@ lychee	Chinese fruit having a thin brittle shell enclosing a sweet jellylike pul
 lychees	LYCHEE: Chinese fruit having a thin brittle shell enclosing a sweet jellylike pulp and a single seed; often dried
 lychgate	a roofed gate to a churchyard, formerly used as a temporary shelter for the bier during funerals
 lychgates	LYCHGATE: a roofed gate to a churchyard, formerly used as a temporary shelter for the bier during funerals
+lycra	a stretchy fabric used for sports clothes
 lye	a strong solution of sodium or potassium hydroxide
 lying	the deliberate act of deviating from the truth
 lymph	a thin coagulable fluid (similar to plasma but) containing white blood cells (lymphocytes) and chyle; is conveyed to the blood stream by lymphatic vessels

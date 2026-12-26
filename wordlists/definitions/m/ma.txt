@@ -18,6 +18,8 @@ macaroon	chewy cookie usually containing almond paste
 macaroons	MACAROON: chewy cookie usually containing almond paste
 macaw	long-tailed brilliantly colored parrot of Central America and South America; among the largest and showiest of parrots
 macaws	MACAW: long-tailed brilliantly colored parrot of Central America and South America; among the largest and showiest of parrots
+macchiato	an espresso with a little foamed milk
+macchiatos	MACCHIATO: an espresso with a little foamed milk
 mace	a ceremonial staff carried as a symbol of office or authority
 maced	MACE: sprayed with irritant spray
 macerate	soften, usually by steeping in liquid, and cause to disintegrate as a result
@@ -67,7 +69,8 @@ macroeconomics	the branch of economics that studies the overall working of a nat
 macrologies	MACROLOGY: long-winded and superfluous speech
 macrology	long-winded and superfluous speech
 macromolecular	relating to or consisting of or characterized by macromolecules
-macromolecules	MACROMOLECULE: any very large complex molecule; found only in plants and animals
+macromolecule	a very large molecule, such as a protein
+macromolecules	MACROMOLECULE: a very large molecule, such as a protein
 macron	a diacritical mark (-) placed above a vowel to indicate a long sound
 macrons	MACRON: a diacritical mark (-) placed above a vowel to indicate a long sound
 macrophage	a large phagocyte; some are fixed and other circulate in the blood stream
@@ -91,6 +94,7 @@ madders	MADDER: Eurasian herb having small yellow flowers and red roots formerly
 maddest	MAD: roused to anger
 madding	MAD: roused to anger
 made	produced by a manufacturing process
+madeira	a fortified wine from the island of Madeira; a plain sponge cake
 madeleine	a small shell-shaped sponge cake
 madeleines	MADELEINE: a small shell-shaped sponge cake
 mademoiselle	small silvery drumfish often mistaken for white perch; found along coasts of United States from New York to Mexico
@@ -148,6 +152,7 @@ magisterially	in an authoritative and magisterial manner
 magistracy	the position of magistrate
 magistrate	a lay judge or civil authority who administers the law (especially one who conducts a court dealing with minor offenses)
 magistrates	MAGISTRATE: a lay judge or civil authority who administers the law (especially one who conducts a court dealing with minor offenses)
+maglev	high-speed rail technology; train is suspended on a magnetic cushion above a magnetized track and so travels free of friction
 magma	molten rock in the earth's crust
 magmatic	relating to molten rock beneath the earth
 magnanimity	liberality in bestowing gifts; extremely liberal and generous of spirit
@@ -220,6 +225,8 @@ mahjong	Chinese game played by 4 people with 144 tiles
 mahjongg	a Chinese tile game for four players
 mahoganies	MAHOGANY: wood of any of various mahogany trees; much used for cabinetwork and furniture
 mahogany	wood of any of various mahogany trees; much used for cabinetwork and furniture
+mahout	the driver and keeper of an elephant
+mahouts	MAHOUT: the driver and keeper of an elephant
 maid	a female domestic
 maidan	an open space in an Indian town, used for parades or as a park
 maiden	an unmarried girl (especially a virgin)
@@ -317,6 +324,8 @@ majorities	MAJORITY: the property resulting from being or relating to the greate
 majority	the property resulting from being or relating to the greater in number of two parts; the main part
 majorly	in a major way
 majors	the most important league in any sport (especially baseball)
+majuscule	a capital letter
+majuscules	MAJUSCULE: a capital letter
 make	engage in
 makeover	an overall beauty treatment (involving a person's hair style and cosmetics and clothing) intended to change or improve a person's appearance
 makeovers	MAKEOVER: an overall beauty treatment (involving a person's hair style and cosmetics and clothing) intended to change or improve a person's appearance
@@ -359,6 +368,8 @@ malapropisms	MALAPROPISM: the unintentional misuse of a word by confusion with o
 malaria	an infective disease caused by sporozoan parasites that are transmitted through the bite of an infected Anopheles mosquito; marked by paroxysms of chills and fever
 malarial	of or infected by or resembling malaria
 malarkey	empty rhetoric or insincere or exaggerated talk
+malbec	a dark red wine, or the grape it is made from
+malbecs	MALBEC: a dark red wine, or the grape it is made from
 malcontent	a person who is discontented or disgusted
 malcontented	dissatisfied and rebellious
 malcontentedly	in a dissatisfied and rebellious way
@@ -413,7 +424,9 @@ mallard	wild dabbling duck from which domestic ducks are descended; widely distr
 mallards	MALLARD: wild dabbling duck from which domestic ducks are descended; widely distributed
 malleability	the property of being physically malleable; the property of something that can be worked or hammered or shaped without breaking
 malleable	capable of being shaped or bent or drawn out
+mallee	a low-growing eucalypt with many stems from one root
 malleefowl	a ground-dwelling Australian bird that incubates eggs in a mound
+mallees	MALLEE: a low-growing eucalypt with many stems from one root
 mallet	a tool resembling a hammer but with a large head (usually wooden); used to drive wedges or ram down paving stones or for crushing or beating or flattening or smoothing
 mallets	MALLET: a tool resembling a hammer but with a large head (usually wooden); used to drive wedges or ram down paving stones or for crushing or beating or flattening or smoothing
 mallow	any of various plants of the family Malvaceae
@@ -434,6 +447,8 @@ malpractices	MALPRACTICE: professional wrongdoing that results in injury or dama
 malt	a cereal grain (usually barley) that is kiln-dried after having been germinated by soaking in water; used especially in brewing and distilling
 malted	of grain that has been converted into malt
 malteds	MALTED: of grain that has been converted into malt
+maltier	MALTY: tasting of malt
+maltiest	MALTY: tasting of malt
 malting	MALT: a cereal grain (usually barley) that is kiln-dried after having been germinated by soaking in water; used especially in brewing and distilling
 maltose	a white crystalline sugar formed during the digestion of starches
 maltreat	treat badly
@@ -442,6 +457,7 @@ maltreating	MALTREAT: treat badly
 maltreatment	cruel or inhumane treatment
 maltreats	MALTREAT: treat badly
 malts	MALT: a cereal grain (usually barley) that is kiln-dried after having been germinated by soaking in water; used especially in brewing and distilling
+malty	tasting of malt
 malware	malicious software, designed to break into a system
 mam	mother, in informal speech
 mama	informal terms for a mother
@@ -494,6 +510,7 @@ manana	an indefinite time in the future
 mananas	MANANA: an indefinite time in the future
 manatee	sirenian mammal of tropical coastal waters of America; the flat tail is rounded
 manatees	MANATEE: sirenian mammal of tropical coastal waters of America; the flat tail is rounded
+manchego	a firm Spanish cheese made from sheep's milk
 mandala	any of various geometric designs (usually circular) symbolizing the universe; used chiefly in Hinduism and Buddhism as an aid to meditation
 mandalas	MANDALA: any of various geometric designs (usually circular) symbolizing the universe; used chiefly in Hinduism and Buddhism as an aid to meditation
 mandamus	an extraordinary writ commanding an official to perform a ministerial act that the law recognizes as an absolute duty and not a matter for the official's discretion; used only when all other judicial remedies fail
@@ -551,6 +568,8 @@ mangling	MANGLE: destroy or injure severely
 mango	large oval tropical fruit having smooth skin, juicy aromatic pulp, and a large hairy seed
 mangoes	MANGO: a sweet tropical fruit
 mangos	MANGO: large oval tropical fruit having smooth skin, juicy aromatic pulp, and a large hairy seed
+mangosteen	a tropical fruit with a thick purple rind and sweet white flesh
+mangosteens	MANGOSTEEN: a tropical fruit with a thick purple rind and sweet white flesh
 mangrove	a tropical tree or shrub bearing fruit that germinates while still on the tree and having numerous prop roots that eventually form an impenetrable mass and are important in land building
 mangroves	MANGROVE: a tropical tree or shrub bearing fruit that germinates while still on the tree and having numerous prop roots that eventually form an impenetrable mass and are important in land building
 mangy	having many worn or threadbare spots in the nap
@@ -573,6 +592,8 @@ manias	MANIA: an irrational but irresistible motive for a belief or action
 manic	affected with or marked by frenzy or mania uncontrolled by reason
 manically	in a wildly excited way
 manics	MANIC: people in a state of wild excitement
+manicule	a small printed hand with a pointing finger
+manicules	MANICULE: a small printed hand with a pointing finger
 manicure	professional care for the hands and fingernails
 manicured	MANICURE: professional care for the hands and fingernails
 manicures	MANICURE: professional care for the hands and fingernails
@@ -669,6 +690,8 @@ mantelpiece	shelf that projects from wall above fireplace
 mantelpieces	MANTELPIECE: shelf that projects from wall above fireplace
 mantels	MANTEL: shelf that projects from wall above fireplace
 mantes	MANTIS: an insect that holds its front legs as if praying
+manticore	a mythical monster having the head of man (with horns) and the body of a lion and the tail of a scorpion
+manticores	MANTICORE: a mythical monster having the head of man (with horns) and the body of a lion and the tail of a scorpion
 mantilla	a woman's silk or lace scarf
 mantillas	MANTILLA: a woman's silk or lace scarf
 mantis	predacious long-bodied large-eyed insect of warm regions; rests with forelimbs raised as in prayer
@@ -693,6 +716,8 @@ manufacturer	a business engaged in manufacturing some product
 manufacturers	MANUFACTURER: a business engaged in manufacturing some product
 manufactures	MANUFACTURE: put together out of artificial or natural components or parts
 manufacturing	the act of making something (a product) from raw materials
+manuka	a New Zealand tea tree, whose nectar makes a prized honey
+manukas	MANUKA: a New Zealand tea tree, whose nectar makes a prized honey
 manumission	the formal act of freeing from slavery
 manumissions	MANUMISSION: the formal act of freeing from slavery
 manumit	free from slavery or servitude
@@ -724,6 +749,7 @@ marabou	large African black-and-white carrion-eating stork; its downy underwing 
 marabous	MARABOU: large African black-and-white carrion-eating stork; its downy underwing feathers are used to trim garments
 maraca	a percussion instrument consisting of a hollow gourd containing pebbles or beans; often played in pairs
 maracas	MARACA: a percussion instrument consisting of a hollow gourd containing pebbles or beans; often played in pairs
+marae	a Maori meeting place
 maras	MARA: hare-like rodent of the pampas of Argentina
 maraschino	cherry preserved in true or imitation maraschino liqueur
 maraschinos	MARASCHINO: cherry preserved in true or imitation maraschino liqueur
@@ -750,6 +776,7 @@ marchesa	an Italian noblewoman
 marching	the act of marching; walking with regular steps (especially in a procession of some kind)
 marchioness	the wife or widow of a marquis
 marchionesses	MARCHIONESS: the wife or widow of a marquis
+mardy	sulky or bad-tempered
 mare	female equine animal
 mares	MARE: female equine animal
 margarine	a spread made chiefly from vegetable oils and used as a substitute for butter
@@ -872,6 +899,7 @@ marrows	MARROW: the fatty network of connective tissue that fills the cavities o
 marry	take in marriage
 marrying	MARRY: take in marriage
 mars	a small reddish planet that is the 4th from the sun and is periodically visible to the naked eye; minerals rich in iron cover its surface and are responsible for its characteristic color
+marsala	dark sweet or semisweet dessert wine from Sicily
 marsh	low-lying wet land with grassy vegetation; usually is a transition zone between land and water
 marshal	place in proper rank
 marshaled	MARSHAL: place in proper rank
@@ -928,10 +956,12 @@ marvelously	(used as an intensifier) extremely well
 marvels	MARVEL: be amazed at
 marzipan	almond paste and egg whites
 mas	MA: informal terms for a mother
+masala	a mixture of ground spices used in Indian cooking
 mascara	makeup that is used to darken and thicken the eye lashes
 mascaraed	wearing eye make-up that darkens the lashes
 mascaraing	applying eye make-up that darkens the lashes
 mascaras	MASCARA: makeup that is used to darken and thicken the eye lashes
+mascarpone	soft mild Italian cream cheese
 mascot	a character, animal or object that is adopted by a team or group as a symbolic figure
 mascots	MASCOT: a character, animal or object that is adopted by a team or group as a symbolic figure
 masculine	of grammatical gender
@@ -951,6 +981,7 @@ masked	MASK: a covering to disguise or conceal the face
 masker	a participant in a masquerade
 maskers	MASKER: a participant in a masquerade
 masking	the act of concealing the existence of something by obstructing the view of it
+maskless	not wearing a mask
 masks	MASK: a covering to disguise or conceal the face
 masochism	sexual pleasure obtained from receiving punishment (physical or psychological)
 masochist	someone who obtains pleasure from receiving punishment

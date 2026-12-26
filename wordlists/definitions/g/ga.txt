@@ -22,6 +22,8 @@ gable	the vertical triangular wall between the sloping ends of gable roof
 gabled	(of a roof) constructed with a single slope on each side of the ridge supported at the end by a gable or vertical triangular portion of an end wall
 gables	GABLE: the vertical triangular wall between the sloping ends of gable roof
 gabs	GAB: talk profusely
+gacha	a video game system in which players pay for random prizes
+gachas	GACHA: a video game system in which players pay for random prizes
 gad	wander aimlessly in search of pleasure
 gadabout	a restless seeker after amusement or social companionship
 gadabouts	GADABOUT: a restless seeker after amusement or social companionship
@@ -58,6 +60,7 @@ gaggles	GAGGLE: a flock of geese
 gaging	GAGE: street names for marijuana
 gags	GAG: a humorous anecdote or remark intended to provoke laughter
 gaiety	a gay feeling
+gaijin	in Japan, a foreigner
 gaily	in a gay manner
 gain	obtain
 gained	GAIN: obtain
@@ -192,6 +195,7 @@ gametes	GAMETE: a mature sexual reproductive cell having a single set of unpaire
 gamey	(used of the smell of meat) smelling spoiled or tainted
 gamier	GAMY: (used of the smell of meat) smelling spoiled or tainted
 gamiest	GAMY: (used of the smell of meat) smelling spoiled or tainted
+gamification	the use of points and prizes to make a task feel like a game
 gamin	(sometimes offensive) a homeless boy who has been abandoned and roams the streets
 gamine	a girl of impish appeal
 gamines	GAMINE: a girl of impish appeal
@@ -432,6 +436,7 @@ gatehouse	a house built at a gateway; usually the gatekeeper's residence
 gatehouses	GATEHOUSE: a house built at a gateway; usually the gatekeeper's residence
 gatekeeper	someone who controls access to something
 gatekeepers	GATEKEEPER: someone who controls access to something
+gatekeeping	controlling who gets access to something
 gatepost	either of two posts that bound a gate
 gateposts	GATEPOST: either of two posts that bound a gate
 gates	GATE: a movable barrier in a fence or wall

@@ -16,6 +16,7 @@ labials	LABIAL: of or relating to the lips of the mouth
 labiodental	a consonant whose articulation involves the lips and teeth
 labiodentals	LABIODENTAL: a consonant whose articulation involves the lips and teeth
 labium	a liplike structure that bounds a bodily orifice (especially any of the four labiate folds of a woman's vulva)
+labneh	a soft Middle Eastern cheese made from strained yoghurt
 labor	a social class comprising those who do manual labor or work for wages
 laboratories	LABORATORY: a workplace for the conduct of scientific research
 laboratory	a workplace for the conduct of scientific research
@@ -35,7 +36,11 @@ labourers	LABOURER: someone who works with their hands; someone engaged in manua
 labouring	LABOUR: a social class comprising those who do manual labor or work for wages
 labours	LABOUR: a social class comprising those who do manual labor or work for wages
 laboursaving	designed to replace or conserve human and especially manual labor
+labradoodle	a cross between a labrador and a poodle
+labradoodles	LABRADOODLE: a cross between a labrador and a poodle
+labrador	a large, friendly dog with a short black, yellow or brown coat
 labradorite	a feldspar mineral with a shimmering play of colours
+labradors	LABRADOR: a large, friendly dog with a short black, yellow or brown coat
 labs	LAB: a workplace for the conduct of scientific research
 laburnum	flowering shrubs or trees having bright yellow flowers; all parts of the plant are poisonous
 laburnums	LABURNUM: flowering shrubs or trees having bright yellow flowers; all parts of the plant are poisonous
@@ -153,9 +158,13 @@ lake	a body of (usually fresh) water surrounded by land
 lakefront	land bordering a lake
 lakefronts	LAKEFRONT: land bordering a lake
 lakes	LAKE: a body of (usually fresh) water surrounded by land
+lakeshore	the shore of a lake
+lakeshores	LAKESHORE: the shore of a lake
 lakeside	the shore of a lake
 lakh	the cardinal number that is the fifth power of ten
 lakhs	LAKH: the cardinal number that is the fifth power of ten
+laksa	a spicy noodle soup from Malaysia and Singapore
+laksas	LAKSA: a spicy noodle soup from Malaysia and Singapore
 lallygag	be about
 lallygagged	LALLYGAG: be about
 lallygagging	LALLYGAG: be about
@@ -331,6 +340,8 @@ languor	a relaxed comfortable feeling
 languorous	lacking spirit or liveliness
 languorously	in a languorous manner
 languors	LANGUOR: a relaxed comfortable feeling
+langur	slender long-tailed monkey of Asia
+langurs	LANGUR: slender long-tailed monkey of Asia
 lank	long and thin and often limp
 lanker	LANK: long and thin and often limp
 lankest	LANK: long and thin and often limp
@@ -340,6 +351,8 @@ lankiness	a tall and thin physique
 lanky	tall and thin and having long slender limbs
 lanolin	a yellow viscous animal oil extracted from wool; a mixture of fatty acids and esters; used in some ointments and cosmetics
 lansquenet	a German mercenary foot soldier
+lantana	a flowering shrub
+lantanas	LANTANA: a flowering shrub
 lantern	light in a transparent protective case
 lanterns	LANTERN: light in a transparent protective case
 lanthanum	a white soft metallic element that tarnishes readily; occurs in rare earth minerals and is usually classified as a rare earth
@@ -480,6 +493,8 @@ latchkeys	LATCHKEY: key for raising or drawing back a latch or opening an outsid
 late	being or occurring at an advanced period of time or after a usual or expected time
 latecomer	someone who arrives late
 latecomers	LATECOMER: someone who arrives late
+lateen	a triangular sail on a long sloping spar
+lateens	LATEEN: a triangular sail on a long sloping spar
 lately	in the recent past
 latencies	LATENCY: the state of being not yet evident or active
 latency	the state of being not yet evident or active

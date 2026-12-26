@@ -1,4 +1,6 @@
+uke	a ukulele
 ukelele	a small four-stringed guitar
 ukeleles	UKELELE: a small four-stringed guitar
+ukes	UKE: a ukulele
 ukulele	a small guitar having four strings
 ukuleles	UKULELE: a small guitar having four strings

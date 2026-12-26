@@ -3,6 +3,7 @@ etailer	a retailer that sells online
 etailers	ETAILER: a retailer that sells online
 etailing	selling goods online
 etc	and so on
+etcetera	additional unspecified odds and ends; more of the same
 etch	make an etching of
 etched	ETCH: make an etching of
 etcher	someone who etches
@@ -27,6 +28,7 @@ ethic	the principles of right and wrong that are accepted by an individual or a 
 ethical	of or relating to the philosophical study of ethics
 ethically	in an ethical manner; from an ethical point of view; according to ethics
 ethicist	a philosopher who specializes in ethics
+ethicists	ETHICIST: a philosopher who specializes in ethics
 ethics	motivation based on ideas of right and wrong
 ethnic	denoting or deriving from or distinctive of the ways of living built up by a group of people
 ethnically	with respect to ethnicity

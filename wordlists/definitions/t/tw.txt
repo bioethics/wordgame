@@ -7,8 +7,11 @@ twaddling	TWADDLE: pretentious or silly talk or writing
 twain	two items of the same kind
 twang	a sharp vibrating sound (as of a plucked string)
 twanged	TWANG: a sharp vibrating sound (as of a plucked string)
+twangier	TWANGY: having a twang
+twangiest	TWANGY: having a twang
 twanging	TWANG: a sharp vibrating sound (as of a plucked string)
 twangs	TWANG: a sharp vibrating sound (as of a plucked string)
+twangy	having a twang
 twas	it was
 twat	a man who is a stupid incompetent fool
 twats	TWAT: a man who is a stupid incompetent fool
@@ -30,7 +33,8 @@ tweeter	a loudspeaker that reproduces higher audio frequency sounds
 tweeters	TWEETER: a loudspeaker that reproduces higher audio frequency sounds
 tweeting	TWEET: a weak chirping sound as of a small bird
 tweets	TWEET: a weak chirping sound as of a small bird
-tweezers	TWEEZER: a hand tool for holding consisting of a compound lever for grasping
+tweezer	a small pincer for picking up tiny things
+tweezers	small pincers for picking up tiny things
 twelfth	coming next after the eleventh and just before the thirteenth in position
 twelfths	TWELFTH: coming next after the eleventh and just before the thirteenth in position
 twelve	the cardinal number that is the sum of eleven and one

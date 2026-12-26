@@ -26,6 +26,7 @@ idempotent	unchanged in value following multiplication by itself
 identical	exactly alike; incapable of being perceived as different
 identically	with complete identity; in an identical manner
 identifiable	capable of being identified
+identifiably	in an identifiable manner
 identification	the act of designating or identifying something
 identifications	IDENTIFICATION: the act of designating or identifying something
 identified	having the identity known or established

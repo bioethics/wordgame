@@ -1,4 +1,6 @@
 crab	decapod having eyes on short stalks and a broad flattened carapace with a small abdomen folded under the thorax and pincers
+crabapple	a small sour apple used for jelly
+crabapples	CRABAPPLE: a small sour apple used for jelly
 crabbed	CRAB: decapod having eyes on short stalks and a broad flattened carapace with a small abdomen folded under the thorax and pincers
 crabber	CRAB: decapod having eyes on short stalks and a broad flattened carapace with a small abdomen folded under the thorax and pincers
 crabbier	CRABBY: annoyed and irritable
@@ -43,6 +45,8 @@ cradles	CRADLE: a baby bed with sides and rockers
 cradling	CRADLE: a baby bed with sides and rockers
 craft	the skilled practice of a practical occupation
 crafted	CRAFT: the skilled practice of a practical occupation
+crafter	someone who makes things by hand
+crafters	CRAFTER: someone who makes things by hand
 craftier	CRAFTY: marked by skill in deception
 craftiest	CRAFTY: marked by skill in deception
 craftily	in an artful manner
@@ -290,6 +294,8 @@ creeping	CREEP: move slowly; in the case of people or animals with the body near
 creepingly	in a creeping way
 creeps	CREEP: move slowly; in the case of people or animals with the body near the ground
 creepy	causing a sensation as of things crawling on your skin
+creepypasta	a horror story passed around the internet
+creepypastas	CREEPYPASTA: a horror story passed around the internet
 cremate	reduce to ashes
 cremated	CREMATE: reduce to ashes
 cremates	CREMATE: reduce to ashes
@@ -344,6 +350,8 @@ crewel	a loosely twisted wool used for embroidery
 crewels	CREWEL: a loosely twisted wool used for embroidery
 crewing	CREW: the men and women who man a vehicle (ship, aircraft, etc.)
 crewman	any member of a ship's crew
+crewmate	another member of the same crew
+crewmates	CREWMATE: another member of the same crew
 crewmen	CREWMAN: any member of a ship's crew
 crewneck	a close-fitting round neckline
 crewnecks	CREWNECK: a close-fitting round neckline
@@ -402,8 +410,12 @@ cringe	draw back, as with fear or pain
 cringed	CRINGE: draw back, as with fear or pain
 cringes	CRINGE: draw back, as with fear or pain
 cringeworthy	so awkward or embarrassing that it makes you wince
+cringey	causing embarrassment
+cringier	CRINGY: causing embarrassment
+cringiest	CRINGY: causing embarrassment
 cringing	CRINGE: draw back, as with fear or pain
 cringingly	in a cringing way
+cringy	causing embarrassment
 crinkle	make wrinkles or creases on a smooth surface; make a pressed, folded or wrinkled line in; `crisp' is archaic
 crinkled	uneven by virtue of having wrinkles or waves
 crinkles	CRINKLE: make wrinkles or creases on a smooth surface; make a pressed, folded or wrinkled line in; `crisp' is archaic
@@ -501,6 +513,8 @@ croissants	CROISSANT: very rich flaky crescent-shaped roll
 crone	an ugly evil-looking old woman
 crones	CRONE: an ugly evil-looking old woman
 cronies	CRONY: a close friend who accompanies his buddies in their activities
+cronut	a pastry that crosses a croissant with a doughnut
+cronuts	CRONUT: a pastry that crosses a croissant with a doughnut
 crony	a close friend who accompanies his buddies in their activities
 cronyism	favoritism shown to friends and associates (as by appointing them to positions without regard for their qualifications)
 crook	someone who has committed a crime or has been legally convicted of a crime
@@ -561,6 +575,8 @@ crosses	CROSS: travel across or pass over
 crossest	CROSS: travel across or pass over
 crossfire	fire from two or more points so that the lines of fire cross
 crossfires	CROSSFIRE: fire from two or more points so that the lines of fire cross
+crosshair	one of the fine crossed lines in a gunsight
+crosshairs	the fine crossed lines in a gunsight
 crosshatch	shade with multiple crossing lines
 crosshatched	shaded by means of fine parallel or crossed lines
 crosshatches	CROSSHATCH: shade with multiple crossing lines
@@ -777,6 +793,8 @@ crypt	a cellar or vault or underground burial chamber (especially beneath a chur
 cryptanalysis	the science of analyzing and deciphering codes and ciphers and cryptograms
 cryptic	of an obscure nature
 cryptically	in a cryptic manner
+cryptid	an animal whose existence is claimed but unproven, such as the yeti
+cryptids	CRYPTID: an animal whose existence is claimed but unproven, such as the yeti
 crypto	short for cryptocurrency
 cryptocurrencies	CRYPTOCURRENCY: digital money secured by cryptography
 cryptocurrency	digital money secured by cryptography

@@ -306,6 +306,7 @@ schoolboy	a boy attending school
 schoolboys	SCHOOLBOY: a boy attending school
 schoolchild	a young person attending school (up through senior high school)
 schoolchildren	SCHOOLCHILD: a child who attends school
+schoolday	a day on which there is school
 schooldays	the time of life when you are going to school
 schooled	SCHOOL: an educational institution
 schooler	a person who attends school
@@ -528,6 +529,7 @@ scramming	SCRAM: leave immediately; used usually in the imperative form
 scrams	SCRAM: leave immediately; used usually in the imperative form
 scrap	a small fragment of something broken off from the whole
 scrapbook	an album into which clippings or notes or pictures can be pasted
+scrapbooking	the hobby of keeping decorated scrapbooks
 scrapbooks	SCRAPBOOK: an album into which clippings or notes or pictures can be pasted
 scrape	scratch repeatedly
 scraped	SCRAPE: scratch repeatedly
@@ -603,7 +605,9 @@ screening	SCREEN: a white or silvered surface where pictures can be projected fo
 screenings	SCREENING: the display of a motion picture
 screenplay	a script for a film including dialogue and descriptions of characters and sets
 screenplays	SCREENPLAY: a script for a film including dialogue and descriptions of characters and sets
+screenprint	print by forcing ink through a mesh; a picture printed this way
 screenprinting	printing through a stencilled mesh screen
+screenprints	SCREENPRINT: print by forcing ink through a mesh; a picture printed this way
 screens	SCREEN: a white or silvered surface where pictures can be projected for viewing
 screensaver	a computer display that appears when idle
 screensavers	SCREENSAVER: a computer display that appears when idle
@@ -670,6 +674,7 @@ scripture	the sacred writings of the Christian religions
 scriptures	SCRIPTURE: the sacred writings of the Christian religions
 scriptwriter	someone who writes scripts for plays or movies or broadcast dramas
 scriptwriters	SCRIPTWRITER: someone who writes scripts for plays or movies or broadcast dramas
+scriptwriting	writing scripts for film, television or radio
 scrivener	someone employed to make written copies of documents and manuscripts
 scrod	young Atlantic cod or haddock especially one split and boned for cooking
 scrods	SCROD: young Atlantic cod or haddock especially one split and boned for cooking

@@ -9,6 +9,8 @@ goalies	GOALIE: the soccer or hockey player assigned to protect the goal
 goalkeeper	the soccer or hockey player assigned to protect the goal
 goalkeepers	GOALKEEPER: the soccer or hockey player assigned to protect the goal
 goalkeeping	the job of defending the goal
+goalkicker	a player who kicks goals
+goalkickers	GOALKICKER: a player who kicks goals
 goalless	having no points scores
 goalmouth	the area immediately in front of the goal
 goalmouths	GOALMOUTH: the area immediately in front of the goal
@@ -19,6 +21,7 @@ goalscorer	a player who scores goals
 goalscorers	GOALSCORER: a player who scores goals
 goaltender	the soccer or hockey player assigned to protect the goal
 goaltenders	GOALTENDER: the soccer or hockey player assigned to protect the goal
+goaltending	playing in goal, as in ice hockey
 goanna	a large Australian lizard
 goannas	GOANNA: a large Australian lizard
 goat	any of numerous agile ruminants related to sheep but having a beard and straight horns
@@ -50,10 +53,13 @@ goblets	GOBLET: a drinking glass with a base and stem
 goblin	a small grotesque supernatural creature that makes trouble for human beings
 goblins	GOBLIN: a small grotesque supernatural creature that makes trouble for human beings
 gobs	a large number or amount
+gobshite	a stupid person who talks too much
+gobshites	GOBSHITE: a stupid person who talks too much
 gobsmacked	utterly astounded
 gobstopper	a large hard round sweet
 gobstoppers	GOBSTOPPER: a large hard round sweet
 goby	small spiny-finned fish of coastal or brackish waters having a large head and elongated tapering body having the ventral fins modified as a sucker
+gochujang	a thick Korean chilli paste
 god	the supernatural being conceived as the perfect and omnipotent and omniscient originator and ruler of the universe; the object of worship in monotheistic religions
 godawful	extremely bad
 godchild	an infant who is sponsored by an adult (the godparent) at baptism
@@ -70,6 +76,7 @@ goddesses	GODDESS: a female deity
 godfather	any man who serves as a sponsor for a child at baptism
 godfathers	GODFATHER: any man who serves as a sponsor for a child at baptism
 godforsaken	located in a dismal or remote area; desolate
+godhead	the state of being a god; God
 godhood	the state of being a god
 godless	not revering god
 godlessness	impiety by virtue of not being a godly person
@@ -211,6 +218,9 @@ gooiest	GOOEY: sticky and soft
 goon	an aggressive and violent young criminal
 goons	GOON: an aggressive and violent young criminal
 goop	any thick, viscous matter
+goopier	GOOPY: thick and sticky
+goopiest	GOOPY: thick and sticky
+goopy	thick and sticky
 goose	web-footed long-necked typically gregarious migratory aquatic birds usually larger and less aquatic than ducks
 gooseberries	GOOSEBERRY: currant-like berry used primarily in jams and jellies
 gooseberry	currant-like berry used primarily in jams and jellies
@@ -241,6 +251,8 @@ gorging	GORGE: overeat or eat immodestly; make a pig of oneself
 gorgon	any of three winged sister monsters and the mortal Medusa who had live snakes for hair; a glance at Medusa turned the beholder to stone
 gorgonian	corals having a horny or calcareous branching skeleton
 gorgons	GORGON: any of three winged sister monsters and the mortal Medusa who had live snakes for hair; a glance at Medusa turned the beholder to stone
+gorgonzola	Italian blue cheese
+gorgonzolas	GORGONZOLA: Italian blue cheese
 gorier	GORY: covered with blood
 goriest	GORY: covered with blood
 gorilla	largest anthropoid ape; terrestrial and vegetarian; of forests of central west Africa
@@ -282,6 +294,8 @@ gotta	got to
 gotten	GET: come into the possession of something concrete or abstract
 gouache	an opaque watercolor prepared with gum
 gouaches	GOUACHE: an opaque watercolor prepared with gum
+gouda	mild cream-colored Dutch cheese shaped in balls
+goudas	GOUDA: mild cream-colored Dutch cheese shaped in balls
 gouge	force with the thumb
 gouged	GOUGE: force with the thumb
 gouger	a person who swindles you by means of deception or fraud

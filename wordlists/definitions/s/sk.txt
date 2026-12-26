@@ -43,6 +43,8 @@ skepticism	doubt about the truth of something
 skeptics	SKEPTIC: someone who habitually doubts accepted beliefs
 skerrick	the smallest bit
 skerricks	SKERRICK: the smallest bit
+skerries	SKERRY: a small rocky island
+skerry	a small rocky island
 sketch	preliminary drawing for later elaboration
 sketchbook	a book containing sheets of paper on which sketches can be drawn
 sketchbooks	SKETCHBOOK: a book containing sheets of paper on which sketches can be drawn
@@ -172,6 +174,8 @@ skivvied	SKIVVY: worked as a servant
 skivvies	(used in the plural) men's underwear consisting of cotton undershirt and underpants
 skivvy	a female domestic servant who does all kinds of menial work
 skivvying	SKIVVY: working as a servant
+skua	a large brown seabird that steals other birds' food
+skuas	SKUA: a large brown seabird that steals other birds' food
 skulduggeries	SKULDUGGERY: verbal misrepresentation intended to take advantage of you in some way
 skulduggery	verbal misrepresentation intended to take advantage of you in some way
 skulk	lie in wait, lie in ambush, behave in a sneaky and secretive manner

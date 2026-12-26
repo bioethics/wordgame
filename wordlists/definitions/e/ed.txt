@@ -1,3 +1,4 @@
+edam	mild yellow Dutch cheese made in balls encased in a red covering
 edamame	young soybeans boiled or steamed in the pod
 edaphology	the study of soil and its effect on living things
 eddied	EDDY: move in a circling current
@@ -9,6 +10,8 @@ edema	swelling from excessive accumulation of watery fluid in cells, tissues, or
 edemas	EDEMA: swelling from excessive accumulation of watery fluid in cells, tissues, or serous cavities
 edge	the boundary of a surface
 edged	having a specified kind of border or edge
+edgelord	someone who tries to shock people online
+edgelords	EDGELORD: someone who tries to shock people online
 edger	garden tool for cutting grass around the edges of a yard
 edges	EDGE: the boundary of a surface
 edgeways	with the edge forward or on, by, or toward the edge

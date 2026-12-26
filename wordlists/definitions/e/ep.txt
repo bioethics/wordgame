@@ -31,6 +31,7 @@ epidermises	EPIDERMIS: the outer layer of the skin covering the exterior body su
 epidural	regional anesthesia resulting from injection of an anesthetic into the epidural space of the spinal cord; sensation is lost in the abdominal and genital and pelvic areas; used in childbirth and gynecological surgery
 epidurals	EPIDURAL: regional anesthesia resulting from injection of an anesthetic into the epidural space of the spinal cord; sensation is lost in the abdominal and genital and pelvic areas; used in childbirth and gynecological surgery
 epigenetic	relating to changes in gene activity not caused by changes in the DNA
+epigenetics	EPIGENETIC: relating to changes in gene activity not caused by changes in the DNA
 epiglottides	EPIGLOTTIS: the flap that covers the windpipe when swallowing
 epiglottis	a flap of cartilage that covers the windpipe while swallowing
 epiglottises	EPIGLOTTIS: a flap of cartilage that covers the windpipe while swallowing

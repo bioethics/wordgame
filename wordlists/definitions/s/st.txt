@@ -35,6 +35,7 @@ staccati	STACCATO: in short detached notes
 staccato	marked by or composed of disconnected parts or sounds; cut short crisply
 staccatos	STACCATO: in short detached notes
 stack	an orderly pile
+stackable	able to be stacked
 stacked	arranged in a stack
 stacker	a laborer who builds up a stack or pile
 stackers	STACKER: a laborer who builds up a stack or pile
@@ -163,6 +164,7 @@ stamper	someone who walks with a heavy noisy gait or who stamps on the ground
 stampers	STAMPER: someone who walks with a heavy noisy gait or who stamps on the ground
 stamping	STAMP: walk heavily
 stamps	STAMP: walk heavily
+stan	be an obsessive fan of; a fan of this kind
 stance	standing posture
 stances	STANCE: standing posture
 stanch	stop the flow of a liquid
@@ -209,6 +211,9 @@ standstills	STANDSTILL: a situation in which no progress can be made or no advan
 standup	comedy performed by one person on stage
 standups	STANDUP: comedy performed by one person on stage
 stank	STINK: be extremely bad in quality or in one's performance
+stanned	STAN: be an obsessive fan of; a fan of this kind
+stanning	STAN: be an obsessive fan of; a fan of this kind
+stans	STAN: be an obsessive fan of; a fan of this kind
 stanza	a fixed number of lines of verse forming a unit of a poem
 stanzas	STANZA: a fixed number of lines of verse forming a unit of a poem
 staph	spherical Gram-positive parasitic bacteria that tend to form irregular colonies; some cause boils or septicemia or infections
@@ -242,6 +247,8 @@ starer	STAR: a celestial body of hot gases that radiates energy derived from the
 starers	STARER: a viewer who gazes fixedly (often with hostility)
 stares	STAR: a celestial body of hot gases that radiates energy derived from thermonuclear reactions in the interior
 starfall	a shower of meteors
+starfighter	in science fiction, a small armed spacecraft
+starfighters	STARFIGHTER: in science fiction, a small armed spacecraft
 starfish	echinoderms characterized by five arms extending from a central disk
 starfishes	STARFISH: echinoderms characterized by five arms extending from a central disk
 starfruit	a yellow tropical fruit with a star-shaped cross-section
@@ -455,6 +462,7 @@ steeling	STEEL: an alloy of iron with small amounts of carbon; widely used in co
 steelmaker	a worker engaged in making steel
 steelmakers	STEELMAKER: a worker engaged in making steel
 steels	STEEL: an alloy of iron with small amounts of carbon; widely used in construction; mechanical properties can be varied over a wide range
+steelwork	the steel parts of a building
 steelworker	a worker engaged in making steel
 steelworkers	STEELWORKER: a worker engaged in making steel
 steelworks	a factory where steel is made
@@ -603,8 +611,12 @@ sternums	STERNUM: the flat bone that articulates with the clavicles and the firs
 steroid	any of several fat-soluble organic compounds having as a basis 17 carbon atoms in four rings; many have important physiological effects
 steroidal	of or relating to steroid hormones or their effects
 steroids	STEROID: any of several fat-soluble organic compounds having as a basis 17 carbon atoms in four rings; many have important physiological effects
+stet	let it stand: a proofreader's mark cancelling a correction
 stethoscope	a medical instrument for listening to the sounds generated inside the body
 stethoscopes	STETHOSCOPE: a medical instrument for listening to the sounds generated inside the body
+stets	STET: let it stand: a proofreader's mark cancelling a correction
+stetted	STET: let it stand: a proofreader's mark cancelling a correction
+stetting	STET: let it stand: a proofreader's mark cancelling a correction
 stevedore	a laborer who loads and unloads vessels in a port
 stevedores	STEVEDORE: a laborer who loads and unloads vessels in a port
 stew	food prepared by stewing especially meat or fish with vegetables
@@ -631,6 +643,8 @@ stickleback	small (2-4 inches) pugnacious mostly scaleless spiny-backed fishes o
 sticklebacks	STICKLEBACK: small (2-4 inches) pugnacious mostly scaleless spiny-backed fishes of northern fresh and littoral waters having elaborate courtship; subjects of much research
 stickler	someone who insists on something
 sticklers	STICKLER: someone who insists on something
+stickman	a figure drawn with lines for its body and limbs
+stickmen	STICKMAN: a figure drawn with lines for its body and limbs
 stickpin	a decorative pin that is worn in a necktie
 stickpins	STICKPIN: a decorative pin that is worn in a necktie
 sticks	STICK: an implement consisting of a length of wood
@@ -652,10 +666,12 @@ stiffening	the act of becoming stiff
 stiffens	STIFFEN: become stiff or stiffer
 stiffer	STIFF: not moving or operating freely
 stiffest	STIFF: not moving or operating freely
+stiffies	STIFFY: an erection
 stiffing	STIFF: failing to pay or tip
 stiffly	in a stiff manner
 stiffness	the physical property of being inflexible and hard to bend
 stiffs	STIFF: not moving or operating freely
+stiffy	an erection
 stifle	suppress in order to conceal or hide
 stifled	STIFLE: suppress in order to conceal or hide
 stifles	STIFLE: suppress in order to conceal or hide
@@ -693,6 +709,8 @@ stills	STILL: not in physical motion
 stilly	still or calm
 stilt	a column of wood or steel or concrete that is driven into the ground to provide support for a structure
 stilted	artificially formal
+stilton	English blue cheese
+stiltons	STILTON: English blue cheese
 stilts	STILT: a column of wood or steel or concrete that is driven into the ground to provide support for a structure
 stimulant	any stimulating information or event; acts to arouse action
 stimulants	STIMULANT: any stimulating information or event; acts to arouse action
@@ -835,6 +853,7 @@ stolidest	STOLID: having or revealing little emotion or sensibility; not easily 
 stolidity	apathy demonstrated by an absence of emotional reactions
 stolidly	in a stolid manner
 stolidness	an indifference to pleasure or pain
+stollen	a rich German Christmas bread with fruit and marzipan
 stolon	a horizontal branch from the base of plant that produces new plants from buds at its tips
 stolons	STOLON: a horizontal branch from the base of plant that produces new plants from buds at its tips
 stomach	an enlarged and muscular saclike organ of the alimentary canal; the principal organ of digestion
@@ -860,6 +879,8 @@ stomps	STOMP: walk heavily
 stone	a lump or mass of hard consolidated mineral matter
 stonechat	common European chat with black plumage and a reddish-brown breast
 stonechats	STONECHAT: common European chat with black plumage and a reddish-brown breast
+stonecutter	someone who cuts or carves stone
+stonecutters	STONECUTTER: someone who cuts or carves stone
 stoned	STONE: a lump or mass of hard consolidated mineral matter
 stonefish	venomous tropical marine fish resembling a piece of rock
 stoneground	ground between millstones
@@ -966,6 +987,8 @@ storytelling	the telling of tales
 storytime	a time for reading stories aloud
 stoup	basin for holy water
 stoups	STOUP: basin for holy water
+stoush	a fight or argument
+stoushes	STOUSH: a fight or argument
 stout	dependable
 stouter	STOUT: dependable
 stoutest	STOUT: dependable
@@ -1082,8 +1105,16 @@ strategic	relating to or concerned with strategy
 strategical	relating to or concerned with strategy
 strategically	with regard to strategy
 strategies	STRATEGY: an elaborate and systematic plan of action
+strategise	plan how to reach a goal
+strategised	STRATEGISE: plan how to reach a goal
+strategises	STRATEGISE: plan how to reach a goal
+strategising	STRATEGISE: plan how to reach a goal
 strategist	an expert in strategy (especially in warfare)
 strategists	STRATEGIST: an expert in strategy (especially in warfare)
+strategize	plan how to reach a goal
+strategized	STRATEGIZE: plan how to reach a goal
+strategizes	STRATEGIZE: plan how to reach a goal
+strategizing	STRATEGIZE: plan how to reach a goal
 strategy	an elaborate and systematic plan of action
 stratification	the act or process or arranging persons into classes or social strata
 stratifications	STRATIFICATION: the act or process or arranging persons into classes or social strata
@@ -1104,6 +1135,8 @@ strawberries	STRAWBERRY: sweet fleshy red fruit
 strawberry	sweet fleshy red fruit
 strawed	STRAW: plant fiber used e.g. for making baskets and hats or as fodder
 strawing	STRAW: plant fiber used e.g. for making baskets and hats or as fodder
+strawman	a weak version of an argument, set up to be easily knocked down
+strawmen	STRAWMAN: a weak version of an argument, set up to be easily knocked down
 straws	STRAW: plant fiber used e.g. for making baskets and hats or as fodder
 stray	move about aimlessly or without any destination, often in search of food or employment
 strayed	STRAY: move about aimlessly or without any destination, often in search of food or employment
@@ -1143,6 +1176,8 @@ streetlamps	STREETLAMP: a light on a street
 streetlight	a lamp supported on a lamppost; for illuminating a street
 streetlights	STREETLIGHT: a lamp supported on a lamppost; for illuminating a street
 streets	STREET: a thoroughfare (usually including sidewalks) that is lined with buildings
+streetscape	the look of a street
+streetscapes	STREETSCAPE: the look of a street
 streetwalker	a prostitute who attracts customers by walking the streets
 streetwalkers	STREETWALKER: a prostitute who attracts customers by walking the streets
 streetwise	having the shrewd resourcefulness needed to survive in an urban environment
@@ -1271,6 +1306,7 @@ striving	an effortful attempt to attain a goal
 strobe	scientific instrument that provides a flashing light synchronized with the periodic movement of an object; can make moving object appear stationary
 strobes	STROBE: scientific instrument that provides a flashing light synchronized with the periodic movement of an object; can make moving object appear stationary
 strode	STRIDE: a step in walking or running
+stroganoff	a dish of sliced beef in a sour cream sauce
 stroke	the act of swinging or striking at a ball with a club or racket or bat or cue or hand
 stroked	STROKE: the act of swinging or striking at a ball with a club or racket or bat or cue or hand
 strokes	STROKE: the act of swinging or striking at a ball with a club or racket or bat or cue or hand
@@ -1326,6 +1362,8 @@ struggles	STRUGGLE: make a strenuous or labored effort
 struggling	engaged in a struggle to overcome especially poverty or obscurity
 strum	sound the strings of (a stringed instrument)
 strummed	STRUM: sound the strings of (a stringed instrument)
+strummer	someone who strums
+strummers	STRUMMER: someone who strums
 strumming	STRUM: sound the strings of (a stringed instrument)
 strumpet	a woman adulterer
 strumpets	STRUMPET: a woman adulterer
@@ -1492,3 +1530,4 @@ stymying	STYMY: hinder or prevent the progress or accomplishment of
 styptic	tending to check bleeding by contracting the tissues or blood vessels
 styptics	STYPTIC: tending to check bleeding by contracting the tissues or blood vessels
 styrene	a colorless oily liquid; the monomer for polystyrene
+styrofoam	a light resilient foam of polystyrene

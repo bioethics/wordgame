@@ -50,4 +50,8 @@ iconologist	a person who studies symbols in art
 iconologists	ICONOLOGIST: a person who studies symbols in art
 iconology	the branch of art history that studies visual images and their symbolic meaning (especially in social or political terms)
 icons	ICON: a visual representation (of an object or scene or person or abstraction) produced on a surface
+icosahedron	any polyhedron having twenty plane faces
+icosahedrons	ICOSAHEDRON: any polyhedron having twenty plane faces
 icy	devoid of warmth and cordiality; expressive of unfriendliness or disdain
+icypole	a frozen flavoured treat on a stick
+icypoles	ICYPOLE: a frozen flavoured treat on a stick

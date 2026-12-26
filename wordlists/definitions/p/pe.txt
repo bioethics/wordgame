@@ -80,6 +80,8 @@ peckers	PECKER: bird with strong claws and a stiff tail adapted for climbing and
 pecking	PECK: hit lightly with a picking motion
 peckish	somewhat hungry
 pecks	PECK: hit lightly with a picking motion
+pecorino	a hard Italian cheese made from sheep's milk
+pecorinos	PECORINO: a hard Italian cheese made from sheep's milk
 pecs	either of two large muscles of the chest
 pectin	any of various water-soluble colloidal carbohydrates that occur in ripe fruit and vegetables; used in making fruit jellies and jams
 pectoral	either of two large muscles of the chest
@@ -95,6 +97,7 @@ pedagogic	of or relating to pedagogy
 pedagogical	of or relating to pedagogy
 pedagogically	in a didactic manner
 pedagogics	the principles and methods of instruction
+pedagogies	PEDAGOGY: the principles and methods of instruction
 pedagogs	PEDAGOG: someone who educates young people
 pedagogue	someone who educates young people
 pedagogues	PEDAGOGUE: someone who educates young people
@@ -537,6 +540,8 @@ pericardial	located around the heart or relating to or affecting the pericardium
 pericarditis	inflammation of the pericardium
 pericardium	a serous membrane with two layers that surrounds the heart
 pericardiums	PERICARDIUM: a serous membrane with two layers that surrounds the heart
+peridot	a pale green variety of chrysolite; used as a gemstone
+peridots	PERIDOT: a pale green variety of chrysolite; used as a gemstone
 perigee	periapsis in Earth orbit; the point in its orbit where a satellite is nearest to the Earth
 perigees	PERIGEE: periapsis in Earth orbit; the point in its orbit where a satellite is nearest to the Earth
 perihelia	PERIHELION: the point in an orbit nearest the sun
@@ -619,6 +624,7 @@ perks	PERK: an incidental benefit awarded for certain types of employment (espec
 perky	characterized by liveliness and lightheartedness
 perlite	a light volcanic glass used in gardening and insulation
 perm	a series of waves in the hair made by applying heat and chemicals
+permaculture	farming designed to sustain itself, as a natural ecosystem does
 permafrost	ground that is permanently frozen
 permalink	a web address meant never to change
 permalinks	PERMALINK: a web address meant never to change
@@ -744,6 +750,7 @@ personally	as yourself
 personals	PERSONAL: concerning or affecting a particular person or his or her private life and personality
 personalty	movable property (as distinguished from real estate)
 personas	PERSONA: an actor's portrayal of someone in a play
+personhood	being a person
 personification	a person who represents an abstract quality
 personifications	PERSONIFICATION: a person who represents an abstract quality
 personified	PERSONIFY: represent as a person
@@ -754,6 +761,7 @@ personnel	group of people willing to obey orders
 persons	PERSON: a human being
 perspective	a way of regarding situations or topics etc.
 perspectives	PERSPECTIVE: a way of regarding situations or topics etc.
+perspex	a transparent thermoplastic acrylic resin
 perspicacious	mentally acute or penetratingly discerning
 perspicaciously	in a perspicacious way
 perspicacity	the capacity to assess situations or circumstances shrewdly and to draw sound conclusions
@@ -894,6 +902,8 @@ petrochemical	any compound obtained from petroleum or natural gas
 petrochemicals	PETROCHEMICAL: any compound obtained from petroleum or natural gas
 petrodollar	money earned from selling oil
 petrodollars	PETRODOLLAR: money earned from selling oil
+petroglyph	a carving or line drawing on rock (especially one made by prehistoric people)
+petroglyphs	PETROGLYPH: a carving or line drawing on rock (especially one made by prehistoric people)
 petrol	a volatile flammable mixture of hydrocarbons (hexane and heptane and octane etc.) derived from petroleum; used mainly as a fuel in internal-combustion engines
 petrolatum	a semisolid mixture of hydrocarbons obtained from petroleum; used in medicinal ointments and for lubrication
 petroleum	a dark oil consisting mainly of hydrocarbons

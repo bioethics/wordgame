@@ -15,8 +15,12 @@ jabots	JABOT: a ruffle on the front of a woman's blouse or a man's shirt
 jabs	JAB: a sharp hand gesture (resembling a blow)
 jacana	a long-toed wading bird that walks on floating plants
 jacanas	JACANA: a long-toed wading bird that walks on floating plants
+jacaranda	a tree with a mass of mauve-blue flowers
+jacarandas	JACARANDA: a tree with a mass of mauve-blue flowers
 jack	tool for exerting pressure or lifting
 jackal	Old World nocturnal canine mammal closely related to the dog; smaller than a wolf; sometimes hunts in a pack but usually singly or as a member of a pair
+jackalope	an imaginary animal, a hare with antlers
+jackalopes	JACKALOPE: an imaginary animal, a hare with antlers
 jackals	JACKAL: Old World nocturnal canine mammal closely related to the dog; smaller than a wolf; sometimes hunts in a pack but usually singly or as a member of a pair
 jackanapes	someone who is unimportant but cheeky and presumptuous
 jackanapeses	JACKANAPES: someone who is unimportant but cheeky and presumptuous
@@ -49,11 +53,17 @@ jackpots	JACKPOT: the cumulative amount involved in a game (such as poker)
 jackrabbit	large hare of western North America
 jackrabbits	JACKRABBIT: large hare of western North America
 jacks	a game in which jackstones are thrown and picked up in various groups between bounces of a small rubber ball
+jacquard	a fabric with a pattern woven into it
+jacquards	JACQUARD: a fabric with a pattern woven into it
+jacuzzi	a hot tub with underwater jets
+jacuzzis	JACUZZI: a hot tub with underwater jets
 jade	a semiprecious gemstone that takes a high polish; is usually green but sometimes whitish; consists of jadeite or nephrite
 jaded	exhausted
 jadeite	a hard green mineral consisting of sodium aluminum silicate in monoclinic crystalline form; a source of jade; found principally in Burma
 jades	JADE: a semiprecious gemstone that takes a high polish; is usually green but sometimes whitish; consists of jadeite or nephrite
 jading	JADE: a semiprecious gemstone that takes a high polish; is usually green but sometimes whitish; consists of jadeite or nephrite
+jaffle	a toasted sandwich sealed at the edges
+jaffles	JAFFLE: a toasted sandwich sealed at the edges
 jag	a bout of drinking or drug taking
 jagged	having a sharply uneven surface or outline
 jaggeder	JAGGED: having a sharply uneven surface or outline
@@ -102,6 +112,8 @@ jammies	JAMMY: lucky
 jamming	JAM: press tightly together or cram
 jammy	lucky
 jams	JAM: press tightly together or cram
+jandal	in New Zealand, a rubber thong for the foot
+jandals	JANDAL: in New Zealand, a rubber thong for the foot
 jangle	make a sound typical of metallic objects
 jangled	JANGLE: make a sound typical of metallic objects
 jangles	JANGLE: make a sound typical of metallic objects
@@ -125,6 +137,10 @@ jar	be incompatible; be or come into conflict
 jarful	the quantity contained in a jar
 jarfuls	JARFUL: the quantity contained in a jar
 jargon	a characteristic language of a particular group (as among thieves)
+jarhead	a member of the US Marine Corps
+jarheads	JARHEAD: a member of the US Marine Corps
+jarrah	a Western Australian eucalypt with hard, dark red wood
+jarrahs	JARRAH: a Western Australian eucalypt with hard, dark red wood
 jarred	JAR: be incompatible; be or come into conflict
 jarring	making or causing a harsh and irritating sound
 jarringly	in a manner that jars and irritates

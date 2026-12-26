@@ -276,11 +276,13 @@ snowier	SNOWY: covered with snow
 snowiest	SNOWY: covered with snow
 snowing	SNOW: precipitation falling from clouds in the form of ice crystals
 snowman	a figure of a person made of packed snow
+snowmelt	water from melting snow
 snowmen	SNOWMAN: a figure of a person made of packed snow
 snowmobile	tracked vehicle for travel on snow having skis in front
 snowmobiled	SNOWMOBILE: tracked vehicle for travel on snow having skis in front
 snowmobiles	SNOWMOBILE: tracked vehicle for travel on snow having skis in front
 snowmobiling	SNOWMOBILE: tracked vehicle for travel on snow having skis in front
+snowpack	a mass of packed snow lying on the ground
 snowplough	a vehicle used to push snow from roads
 snowploughed	SNOWPLOUGH: cleared with a plough for snow
 snowploughing	SNOWPLOUGH: clearing with a plough for snow

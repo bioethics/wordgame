@@ -180,6 +180,7 @@ shareholder	someone who holds shares of stock in a corporation
 shareholders	SHAREHOLDER: someone who holds shares of stock in a corporation
 shareholding	a holding in the form of shares of corporations
 shareholdings	SHAREHOLDING: a holding in the form of shares of corporations
+sharer	someone who has or gives or receives a part or a share
 sharers	SHARER: someone who has or gives or receives a part or a share
 shares	SHARE: have in common
 shareware	software that is available free of charge; may be distributed for evaluation with a fee requested for additional features or a manual etc.
@@ -226,6 +227,8 @@ shavers	SHAVER: a razor powered by an electric motor
 shaves	SHAVE: remove body hair with a razor
 shaving	the act of removing hair with a razor
 shavings	SHAVING: the act of removing hair with a razor
+shawarma	spiced meat roasted on a spit, sliced and served in flatbread
+shawarmas	SHAWARMA: spiced meat roasted on a spit, sliced and served in flatbread
 shawl	cloak consisting of an oblong piece of cloth used to cover the head and shoulders
 shawls	SHAWL: cloak consisting of an oblong piece of cloth used to cover the head and shoulders
 shaykh	SHEIKH: an Arab leader
@@ -274,6 +277,7 @@ sheerer	SHEER: complete and without restriction or qualification; sometimes used
 sheerest	SHEER: complete and without restriction or qualification; sometimes used informally as intensifiers
 sheering	SHEER: complete and without restriction or qualification; sometimes used informally as intensifiers
 sheers	SHEER: complete and without restriction or qualification; sometimes used informally as intensifiers
+sheesh	used to express annoyance or surprise
 sheet	any broad thin expanse or surface
 sheeted	SHEET: any broad thin expanse or surface
 sheeting	SHEET: any broad thin expanse or surface
@@ -338,6 +342,8 @@ sherry	dry to sweet amber wine from the Jerez region of southern Spain or simila
 shes	SHE: the female person mentioned
 shh	be quiet
 shiatsu	treatment of symptoms by applying pressure with the fingers to specific pressure points on the body
+shiba	a small Japanese dog with a curled tail
+shibas	SHIBA: a small Japanese dog with a curled tail
 shibboleth	a favorite saying of a sect or political group
 shibboleths	SHIBBOLETH: a favorite saying of a sect or political group
 shied	SHY: moved suddenly aside in fear
@@ -447,6 +453,7 @@ shipwright	a carpenter who helps build and launch wooden vessels
 shipwrights	SHIPWRIGHT: a carpenter who helps build and launch wooden vessels
 shipyard	a workplace where ships are built or repaired
 shipyards	SHIPYARD: a workplace where ships are built or repaired
+shiraz	a full-bodied red wine, or the grape it is made from
 shire	a former administrative district of England; equivalent to a county
 shires	SHIRE: a former administrative district of England; equivalent to a county
 shirk	avoid (one's assigned duties)
@@ -478,9 +485,19 @@ shites	SHIT: obscene terms for feces
 shitfaced	very drunk
 shithead	a stupid person; these words are used to express a low opinion of someone's intelligence
 shitheads	SHITHEAD: a stupid person; these words are used to express a low opinion of someone's intelligence
+shithole	a horrible place
+shitholes	SHITHOLE: a horrible place
 shitless	(used as complement) to the utmost degree
 shitload	a very large amount
+shitpost	post something deliberately silly or provocative online; a post of this kind
+shitposted	SHITPOST: post something deliberately silly or provocative online; a post of this kind
+shitposting	posting deliberately silly or provocative things online
+shitposts	SHITPOST: post something deliberately silly or provocative online; a post of this kind
 shits	SHIT: obscene terms for feces
+shitshow	a chaotic mess
+shitshows	SHITSHOW: a chaotic mess
+shitstorm	a violent uproar or run of trouble
+shitstorms	SHITSTORM: a violent uproar or run of trouble
 shitted	SHIT: obscene terms for feces
 shittier	SHITTY: very bad
 shittiest	SHITTY: very bad
@@ -541,6 +558,7 @@ shoelaces	SHOELACE: a lace used for fastening shoes
 shoeless	without shoes
 shoemaker	a person who makes or repairs shoes
 shoemakers	SHOEMAKER: a person who makes or repairs shoes
+shoemaking	the shoemaker's trade
 shoes	a particular situation
 shoeshine	the act of shining shoes
 shoeshines	SHOESHINE: the act of shining shoes
@@ -548,9 +566,12 @@ shoestring	a lace used for fastening shoes
 shoestrings	SHOESTRING: a lace used for fastening shoes
 shoetree	a wooden or metal device that is inserted into a shoe to preserve its shape when it is not being worn
 shoetrees	SHOETREE: a wooden or metal device that is inserted into a shoe to preserve its shape when it is not being worn
+shogi	a form of chess played on a board of 81 squares; each player has 20 pieces
 shogun	a hereditary military dictator of Japan; the shoguns ruled Japan until the revolution of 1867-68
 shogunate	a form of government in which the ruler is an absolute dictator (not restricted by a constitution or laws or opposition etc.)
 shoguns	SHOGUN: a hereditary military dictator of Japan; the shoguns ruled Japan until the revolution of 1867-68
+shoji	a translucent screen made of a wooden frame covered with rice paper
+shojis	SHOJI: a translucent screen made of a wooden frame covered with rice paper
 shone	SHINE: be bright by reflecting or casting light
 shonk	a dishonest person
 shonks	SHONK: a dishonest person
@@ -810,6 +831,8 @@ shrivels	SHRIVEL: wither, as with a loss of moisture
 shriven	SHRIVE: hear the confession of and absolve
 shrives	SHRIVE: grant remission of a sin to
 shriving	SHRIVE: grant remission of a sin to
+shroom	a mushroom, especially a hallucinogenic one
+shrooms	SHROOM: a mushroom, especially a hallucinogenic one
 shroud	cover as if with a shroud
 shrouded	SHROUD: cover as if with a shroud
 shrouding	SHROUD: cover as if with a shroud

@@ -11,6 +11,8 @@ amanuenses	AMANUENSIS: a person who writes down what another dictates
 amanuensis	someone skilled in the transcription of speech (especially dictation)
 amaranth	any of various plants of the genus Amaranthus having dense plumes of green or red flowers; often cultivated for food
 amaranths	AMARANTH: any of various plants of the genus Amaranthus having dense plumes of green or red flowers; often cultivated for food
+amaretto	an Italian almond liqueur
+amarettos	AMARETTO: an Italian almond liqueur
 amaryllis	bulbous plant having showy white to reddish flowers
 amaryllises	AMARYLLIS: bulbous plant having showy white to reddish flowers
 amass	collect or gather
@@ -106,6 +108,8 @@ amendments	AMENDMENT: the act of amending or correcting
 amends	AMEND: make amendments to
 amenities	things that make you comfortable and at ease
 amenity	pleasantness resulting from agreeable conditions
+americano	espresso with hot water added
+americanos	AMERICANO: espresso with hot water added
 americium	a radioactive transuranic metallic element; discovered by bombarding uranium with helium atoms
 amethyst	a transparent purple variety of quartz; used as a gemstone
 amethysts	AMETHYST: a transparent purple variety of quartz; used as a gemstone

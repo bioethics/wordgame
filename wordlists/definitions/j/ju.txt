@@ -28,6 +28,8 @@ judicious	marked by the exercise of good judgment or common sense in practical m
 judiciously	in a judicious manner
 judiciousness	good judgment
 judo	a sport adapted from jujitsu (using principles of not resisting) and similar to wrestling; developed in Japan
+judoka	someone who practises judo
+judokas	JUDOKA: someone who practises judo
 jug	a large bottle with a narrow mouth
 jugful	the quantity contained in a jug
 jugfuls	JUGFUL: the quantity contained in a jug
@@ -85,6 +87,12 @@ jumpiness	the anxious feeling you have when you have the jitters
 jumping	JUMP: move forward by leaps and bounds
 jumprope	a skipping rope
 jumps	JUMP: move forward by leaps and bounds
+jumpscare	a sudden shock in a horror film or game
+jumpscares	JUMPSCARE: a sudden shock in a horror film or game
+jumpstart	start a car with a flat battery from another battery; get something going quickly
+jumpstarted	JUMPSTART: start a car with a flat battery from another battery; get something going quickly
+jumpstarting	JUMPSTART: start a car with a flat battery from another battery; get something going quickly
+jumpstarts	JUMPSTART: start a car with a flat battery from another battery; get something going quickly
 jumpsuit	one-piece garment fashioned after a parachutist's uniform
 jumpsuits	JUMPSUIT: one-piece garment fashioned after a parachutist's uniform
 jumpy	being in a tense state

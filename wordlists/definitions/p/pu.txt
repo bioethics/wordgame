@@ -233,7 +233,10 @@ punks	PUNK: an aggressive and violent young criminal
 punned	PUN: a humorous play on words
 punnet	a small light basket used as a measure for fruits
 punnets	PUNNET: a small light basket used as a measure for fruits
+punnier	PUNNY: making use of puns
+punniest	PUNNY: making use of puns
 punning	PUN: a humorous play on words
+punny	making use of puns
 puns	PUN: a humorous play on words
 punster	someone overly fond of making puns
 punsters	PUNSTER: someone overly fond of making puns
@@ -255,6 +258,8 @@ pupilages	PUPILAGE: the state or period of being a pupil
 pupillary	of or relating to the pupil of the eye
 pupils	PUPIL: a learner who is enrolled in an educational institution
 pupped	PUP: young of any of various canines such as a dog or wolf
+pupper	a dog, affectionately
+puppers	PUPPER: a dog, affectionately
 puppet	a small figure of a person operated from above with strings by a puppeteer
 puppeteer	one who operates puppets or marionettes
 puppeteering	the operating of puppets

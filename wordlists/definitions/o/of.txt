@@ -64,6 +64,7 @@ offprint	a separately printed article that originally appeared in a larger publi
 offprints	OFFPRINT: a separately printed article that originally appeared in a larger publication
 offs	OFF: from a particular thing or place or position (`forth' is obsolete)
 offscreen	out of view of the screen
+offseason	the part of the year when a sport isn't played
 offset	compensate for or counterbalance
 offsets	OFFSET: compensate for or counterbalance
 offsetting	OFFSET: compensate for or counterbalance

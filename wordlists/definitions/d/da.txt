@@ -54,8 +54,11 @@ dahlia	any of several plants of or developed from the species Dahlia pinnata hav
 dahlias	DAHLIA: any of several plants of or developed from the species Dahlia pinnata having tuberous roots and showy rayed variously colored flower heads; native to the mountains of Mexico and Central America and Colombia
 daifuku	a Japanese sweet of soft rice cake with a sweet filling
 daifukus	DAIFUKU: a Japanese sweet of soft rice cake with a sweet filling
+daikon	radish of Japan with a long hard durable root eaten raw or cooked
 dailies	DAILY: every day; without missing a day
 daily	every day; without missing a day
+daimyo	a great lord in feudal Japan
+daimyos	DAIMYO: a great lord in feudal Japan
 daintier	DAINTY: delicately beautiful
 dainties	DAINTY: delicately beautiful
 daintiest	DAINTY: delicately beautiful
@@ -142,6 +145,7 @@ danceable	suitable for dancing
 danced	DANCE: an artistic form of nonverbal communication
 dancefloor	an area for dancing
 dancefloors	DANCEFLOOR: an area for dancing
+dancehall	a hall for dancing; a style of Jamaican music
 dancer	a performer who dances professionally
 dancers	DANCER: a performer who dances professionally
 dances	DANCE: an artistic form of nonverbal communication
@@ -170,6 +174,7 @@ dangle	hang freely
 dangled	DANGLE: hang freely
 dangles	DANGLE: hang freely
 dangling	DANGLE: hang freely
+dangly	hanging loosely
 dangs	DANG: a mild expression of annoyance
 danio	a small striped freshwater fish kept in aquariums
 danios	DANIO: a small striped freshwater fish kept in aquariums
@@ -234,10 +239,13 @@ darts	DART: move along rapidly and lightly; skim or dart
 dash	run or move very quickly or hastily
 dashboard	instrument panel on an automobile or airplane containing dials and controls
 dashboards	DASHBOARD: instrument panel on an automobile or airplane containing dials and controls
+dashcam	a camera on a car's dashboard that films the road
+dashcams	DASHCAM: a camera on a car's dashboard that films the road
 dashed	DASH: run or move very quickly or hastily
 dasher	one that rushes
 dashers	DASHER: one that rushes
 dashes	DASH: run or move very quickly or hastily
+dashi	a Japanese stock made from kelp and dried fish
 dashiki	a loose and brightly colored African shirt
 dashikis	DASHIKI: a loose and brightly colored African shirt
 dashing	lively and spirited
@@ -308,6 +316,7 @@ daybook	a ledger in which transactions have been recorded as they occurred
 daybooks	DAYBOOK: a ledger in which transactions have been recorded as they occurred
 daybreak	the first light of day
 daycare	childcare during the day while parents work
+daycares	DAYCARE: childcare during the day while parents work
 daydream	have a daydream; indulge in a fantasy
 daydreamed	DAYDREAM: have a daydream; indulge in a fantasy
 daydreamer	someone who indulges in idle or absentminded daydreaming

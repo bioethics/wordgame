@@ -29,6 +29,7 @@ gynecologist	a specialist in gynecology
 gynecologists	GYNECOLOGIST: a specialist in gynecology
 gynecology	the branch of medicine that deals with the diseases and hygiene of women
 gynecomastia	excessive development of the breasts in males; usually the result of hormonal imbalance or treatment with certain drugs (including some antihypertensives)
+gyoza	a Japanese fried dumpling
 gyp	(sometimes offensive) an act of swindling or cheating
 gypped	GYP: (sometimes offensive) an act of swindling or cheating
 gypping	GYP: (sometimes offensive) an act of swindling or cheating

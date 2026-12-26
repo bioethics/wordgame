@@ -1,4 +1,7 @@
 bub	a baby
+bubba	a baby; in the American South, a brother
+bubbas	BUBBA: a baby; in the American South, a brother
+bubbies	BUBBY: a baby; a breast
 bubble	a hollow globule of gas (e.g., air or carbon dioxide)
 bubbled	BUBBLE: a hollow globule of gas (e.g., air or carbon dioxide)
 bubblegum	chewing gum that can be blown into bubbles
@@ -10,6 +13,7 @@ bubbliness	the property of giving off bubbles
 bubbling	BUBBLE: a hollow globule of gas (e.g., air or carbon dioxide)
 bubblingly	in a bubbling way
 bubbly	a white sparkling wine either produced in Champagne or resembling that produced there
+bubby	a baby; a breast
 bubonic	of or evidencing buboes
 bubs	BUB: a baby
 buccaneer	someone who robs at sea or plunders the land from the sea without having a commission from any sovereign nation
@@ -150,6 +154,7 @@ bulges	BULGE: something that bulges out or is protuberant or projects from its s
 bulgier	BULGY: curving outward
 bulgiest	BULGY: curving outward
 bulging	curving or bulging outward
+bulgogi	thin slices of marinated beef, grilled in the Korean way
 bulgur	parched crushed wheat
 bulgy	curving outward
 bulimia	a disorder of eating seen among young women who go on eating binges and then feel guilt and depression and self-condemnation
@@ -400,6 +405,8 @@ burka	a loose garment (usually with veiled holes for the eyes) worn by Muslim wo
 burkas	BURKA: a loose garment (usually with veiled holes for the eyes) worn by Muslim women especially in India and Pakistan
 burkha	a long garment covering the whole body and face
 burkhas	BURKHA: a long garment covering the whole body and face
+burkini	a swimsuit covering the whole body except the face, hands and feet
+burkinis	BURKINI: a swimsuit covering the whole body except the face, hands and feet
 burlap	coarse jute fabric
 burlesque	a composition that imitates or misrepresents somebody's style, usually in a humorous way
 burlesqued	BURLESQUE: a composition that imitates or misrepresents somebody's style, usually in a humorous way
@@ -432,11 +439,15 @@ burnt	ruined by overcooking
 burp	expel gas from the stomach
 burpcloth	a cloth put over a shoulder when burping a baby
 burped	BURP: expel gas from the stomach
+burpee	an exercise that goes from a squat to a push-up to a jump
+burpees	BURPEE: an exercise that goes from a squat to a push-up to a jump
 burping	a reflex that expels gas noisily from the stomach through the mouth
 burps	BURP: expel gas from the stomach
 burqa	a loose garment (usually with veiled holes for the eyes) worn by Muslim women especially in India and Pakistan
 burqas	BURQA: a loose garment (usually with veiled holes for the eyes) worn by Muslim women especially in India and Pakistan
 burr	seed vessel having hooks or prickles
+burrata	a mozzarella with a creamy centre
+burratas	BURRATA: a mozzarella with a creamy centre
 burred	BURR: seed vessel having hooks or prickles
 burring	BURR: seed vessel having hooks or prickles
 burrito	a flour tortilla folded around a filling
@@ -490,16 +501,25 @@ bushers	BUSHER: one who bushes
 bushes	BUSH: a low woody perennial plant usually having several major stems
 bushfire	a fire in grass or forest
 bushfires	BUSHFIRE: a fire in grass or forest
-bushier	BUSHY: used of hair; thick and poorly groomed
-bushiest	BUSHY: used of hair; thick and poorly groomed
+bushie	someone who lives in the Australian bush
+bushier	BUSHY: growing thickly
+bushies	BUSHIE: someone who lives in the Australian bush
+bushiest	BUSHY: growing thickly
 bushiness	the quality of being bushy
 bushing	BUSH: a low woody perennial plant usually having several major stems
 bushings	BUSHING: a cylindrical metal lining used to reduce friction
+bushland	land covered in natural bush
 bushman	a dweller in the Australian bush country
 bushmaster	a large venomous snake of Central and South America
 bushmen	BUSHMAN: a dweller in the Australian bush country
 bushranger	an outlaw living in the Australian bush
 bushrangers	BUSHRANGER: an outlaw living in the Australian bush
+bushwalk	a hike through the bush; to go on one
+bushwalked	BUSHWALK: a hike through the bush; to go on one
+bushwalker	someone who hikes through the bush
+bushwalkers	BUSHWALKER: someone who hikes through the bush
+bushwalking	hiking through the bush
+bushwalks	BUSHWALK: a hike through the bush; to go on one
 bushwhack	wait in hiding to attack
 bushwhacked	BUSHWHACK: wait in hiding to attack
 bushwhacker	a disparaging term for an unsophisticated person
@@ -601,6 +621,11 @@ butters	BUTTER: an edible emulsion of fat globules made by churning milk or crea
 butterscotch	a hard brittle candy made with butter and brown sugar
 buttery	resembling or containing or spread with butter
 buttes	BUTT: lie adjacent to another or share a boundary
+butthead	a stupid person
+buttheads	BUTTHEAD: a stupid person
+butthole	the anus; an unpleasant person
+buttholes	BUTTHOLE: the anus; an unpleasant person
+butthurt	resentful over something trivial
 butties	BUTTY: a sandwich
 butting	BUTT: lie adjacent to another or share a boundary
 buttock	either of the two large fleshy masses of muscular tissue that form the human rump
@@ -617,6 +642,8 @@ buttoning	BUTTON: a round fastener sewn to shirts and coats etc to fit through b
 buttons	BUTTON: a round fastener sewn to shirts and coats etc to fit through buttonholes
 buttonwood	very large spreading plane tree of eastern and central North America to Mexico
 buttonwoods	BUTTONWOOD: very large spreading plane tree of eastern and central North America to Mexico
+buttplug	a sex toy worn in the anus
+buttplugs	BUTTPLUG: a sex toy worn in the anus
 buttress	a support usually of stone or brick; supports the wall of a building
 buttressed	held up by braces or buttresses
 buttresses	BUTTRESS: a support usually of stone or brick; supports the wall of a building

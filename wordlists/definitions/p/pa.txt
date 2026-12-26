@@ -52,6 +52,7 @@ paddies	PADDY: an irrigated or flooded field where rice is grown
 padding	PAD: a number of sheets of paper fastened together along one edge
 paddle	propel with a paddle
 paddleboard	a long board used for paddling on water
+paddleboarding	standing on a long board and moving it with a paddle
 paddleboat	a boat driven by paddles
 paddleboats	PADDLEBOAT: a boat driven by paddles
 paddled	PADDLE: propel with a paddle
@@ -340,6 +341,7 @@ pancake	a flat cake of thin batter fried on both sides on a griddle
 pancaked	PANCAKE: flattened, or landed flat
 pancakes	PANCAKE: a flat cake of thin batter fried on both sides on a griddle
 pancaking	PANCAKE: flattening, or landing flat
+pancetta	Italian cured pork belly
 panchromatic	sensitive to all colours of light
 pancreas	a large elongated exocrine gland located behind the stomach; secretes pancreatic juice and insulin
 pancreases	PANCREAS: a large elongated exocrine gland located behind the stomach; secretes pancreatic juice and insulin
@@ -359,6 +361,7 @@ panders	PANDER: someone who procures customers for whores (in England they call 
 pandit	a Hindu scholar
 pandits	PANDIT: a Hindu scholar
 pane	sheet glass cut in shapes for windows or doors
+paneer	a fresh Indian cheese that doesn't melt
 panegyric	a formal expression of praise
 panegyrics	PANEGYRIC: a formal expression of praise
 panel	sheet that forms a distinct (usually flat and rectangular) section or component of something
@@ -374,6 +377,8 @@ panellist	a member of a panel
 panellists	PANELLIST: a member of a panel
 panels	PANEL: sheet that forms a distinct (usually flat and rectangular) section or component of something
 panes	PAN: make a sweeping movement
+panettone	a tall Italian Christmas cake with dried fruit
+panettones	PANETTONE: a tall Italian Christmas cake with dried fruit
 panfish	any of numerous small food fishes; especially those caught with hook and line and not available on the market
 panfried	PANFRY: cook in a shallow pan with a little fat
 panfries	PANFRY: cook in a shallow pan with a little fat
@@ -400,6 +405,7 @@ panier	a basket, especially one of a pair carried on a bicycle or pack animal
 paniers	PANIER: a basket, especially one of a pair carried on a bicycle or pack animal
 panini	Indian grammarian whose grammatical rules for Sanskrit are the first known example of descriptive linguistics (circa 400 BC)
 paninis	PANINI: Indian grammarian whose grammatical rules for Sanskrit are the first known example of descriptive linguistics (circa 400 BC)
+panko	coarse, flaky Japanese breadcrumbs
 panna	a creamy Italian dessert or cream, as in panna cotta
 panned	PAN: make a sweeping movement
 pannier	either of a pair of bags or boxes hung over the rear wheel of a vehicle (as a bicycle)
@@ -407,11 +413,15 @@ panniers	PANNIER: either of a pair of bags or boxes hung over the rear wheel of 
 panning	PAN: make a sweeping movement
 panoplies	PANOPLY: a complete and impressive array
 panoply	a complete and impressive array
+panopticon	a prison designed so that every inmate can be watched from one point
+panopticons	PANOPTICON: a prison designed so that every inmate can be watched from one point
 panorama	the visual percept of a region
 panoramas	PANORAMA: the visual percept of a region
 panoramic	as from an altitude or distance
 panpipes	PANPIPE: a primitive wind instrument consisting of several parallel pipes bound together
 pans	PAN: make a sweeping movement
+pansexual	attracted to people whatever their gender
+pansexuals	PANSEXUAL: attracted to people whatever their gender
 pansies	PANSY: large-flowered garden plant derived chiefly from the wild pansy of Europe and having velvety petals of various colors
 pansy	large-flowered garden plant derived chiefly from the wild pansy of Europe and having velvety petals of various colors
 pant	breathe noisily, as when one is exhausted
@@ -460,6 +470,8 @@ papayas	PAPAYA: large oval melon-like tropical fruit with yellowish flesh
 paper	a material made of cellulose pulp derived mainly from wood or rags or certain grasses
 paperback	a book with paper covers
 paperbacks	PAPERBACK: a book with paper covers
+paperbark	an Australian tree with bark that peels in papery layers
+paperbarks	PAPERBARK: an Australian tree with bark that peels in papery layers
 paperboard	a cardboard suitable for making posters
 paperboy	a boy who sells or delivers newspapers
 paperboys	PAPERBOY: a boy who sells or delivers newspapers
@@ -476,6 +488,7 @@ papering	PAPER: a material made of cellulose pulp derived mainly from wood or ra
 paperknife	dull knife used to cut open the envelopes in which letters are mailed or to slit uncut pages of books
 paperknives	PAPERKNIFE: a blunt knife for slitting open envelopes
 paperless	without paper
+papermaking	the craft of making paper
 papers	writing that provides information (especially information of an official nature)
 paperweight	a weight used to hold down a stack of papers
 paperweights	PAPERWEIGHT: a weight used to hold down a stack of papers
@@ -719,6 +732,7 @@ parker	United States writer noted for her sharp wit (1893-1967)
 parkers	PARKER: United States writer noted for her sharp wit (1893-1967)
 parking	space in which vehicles can be parked
 parkland	a large area of land preserved in its natural state as public property
+parklands	PARKLAND: a large area of land preserved in its natural state as public property
 parkour	the sport of moving quickly over obstacles by running, jumping and climbing
 parks	PARK: a large area of land preserved in its natural state as public property
 parkway	a wide scenic road planted with trees
@@ -747,6 +761,7 @@ parlourmaid	a maid in a private home whose duties are to care for the parlor and
 parlourmaids	PARLOURMAID: a maid in a private home whose duties are to care for the parlor and the table and to answer the door
 parlours	PARLOUR: a room in a private house or establishment where people can sit and talk and relax
 parlous	fraught with danger
+parmesan	hard dry sharp-flavored Italian cheese; often grated
 parmigiana	a dish of meat or vegetables coated in tomato sauce and melted cheese
 parochial	relating to or supported by or located in a parish
 parochialism	a limitation of views or interests like that defined by a local parish

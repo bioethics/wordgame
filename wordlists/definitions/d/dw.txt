@@ -4,6 +4,7 @@ dwarfing	DWARF: a person who is markedly small
 dwarfish	atypically small
 dwarfism	a genetic abnormality resulting in short stature
 dwarfs	DWARF: a person who is markedly small
+dwarven	of dwarves
 dwarves	DWARF: a very small person or creature
 dweeb	an insignificant student who is ridiculed as being affected or boringly studious
 dweebs	DWEEB: an insignificant student who is ridiculed as being affected or boringly studious

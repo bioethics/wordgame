@@ -26,6 +26,10 @@ smarming	SMARM: flattering in an insincere way
 smarms	SMARM: excessive but superficial compliments given with affected charm
 smarmy	unpleasantly and excessively suave or ingratiating in manner or speech
 smart	showing mental alertness and calculation and resourcefulness
+smartarse	an irritatingly clever person
+smartarses	SMARTARSE: an irritatingly clever person
+smartass	an irritatingly clever person
+smartasses	SMARTASS: an irritatingly clever person
 smarted	SMART: showing mental alertness and calculation and resourcefulness
 smarten	make neater
 smartened	SMARTEN: make neater
@@ -150,6 +154,7 @@ smoking	the act of smoking tobacco or other substances
 smoko	a short break from work
 smokos	SMOKO: a short break from work
 smoky	marked by or emitting or filled with smoke
+smol	small and cute
 smolder	burn slowly and without a flame
 smoldered	SMOLDER: burn slowly and without a flame
 smoldering	SMOLDER: burn slowly and without a flame
@@ -160,6 +165,10 @@ smooch	an enthusiastic kiss
 smooched	SMOOCH: an enthusiastic kiss
 smooches	SMOOCH: an enthusiastic kiss
 smooching	affectionate play (or foreplay without contact with the genital organs)
+smoosh	squash
+smooshed	SMOOSH: squash
+smooshes	SMOOSH: squash
+smooshing	SMOOSH: squash
 smooth	having a surface free from roughness or bumps or ridges or irregularities
 smoothed	SMOOTH: having a surface free from roughness or bumps or ridges or irregularities
 smoother	SMOOTH: having a surface free from roughness or bumps or ridges or irregularities
@@ -172,6 +181,8 @@ smoothly	with no problems or difficulties
 smoothness	a texture without roughness; smooth to the touch
 smooths	SMOOTH: having a surface free from roughness or bumps or ridges or irregularities
 smoothy	someone with an assured and ingratiating manner
+smore	a toasted marshmallow and chocolate between two biscuits
+smores	SMORE: a toasted marshmallow and chocolate between two biscuits
 smorgasbord	an assortment of foods starting with herring or smoked eel or salmon etc with bread and butter; then cheeses and eggs and pickled vegetables and aspics; finally hot foods; served as a buffet meal
 smorgasbords	SMORGASBORD: an assortment of foods starting with herring or smoked eel or salmon etc with bread and butter; then cheeses and eggs and pickled vegetables and aspics; finally hot foods; served as a buffet meal
 smote	SMITE: strike hard
@@ -207,6 +218,10 @@ smugly	in a smug manner
 smugness	an excessive feeling of self-satisfaction
 smurf	a blue cartoon character
 smurfs	SMURF: a blue cartoon character
+smush	crush or squash
+smushed	SMUSH: crush or squash
+smushes	SMUSH: crush or squash
+smushing	SMUSH: crush or squash
 smut	creative activity (writing or pictures or films etc.) of no literary or artistic value other than to stimulate sexual desire
 smuts	South African statesman and soldier (1870-1950)
 smuttier	SMUTTY: characterized by obscenity

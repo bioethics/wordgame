@@ -23,6 +23,7 @@ chagrining	CHAGRIN: strong feelings of embarrassment
 chagrinned	CHAGRIN: strong feelings of embarrassment
 chagrinning	CHAGRIN: strong feelings of embarrassment
 chagrins	CHAGRIN: strong feelings of embarrassment
+chai	spiced milky tea
 chain	a series of things depending on each other as if linked together
 chained	CHAIN: a series of things depending on each other as if linked together
 chaining	CHAIN: a series of things depending on each other as if linked together
@@ -154,6 +155,8 @@ chansons	CHANSON: a French song
 chant	recite with musical intonation; recite as a chant or a psalm
 chanted	sung or uttered rhythmically in a monotone
 chanter	reed pipe with finger holes on which the melody is played
+chanterelle	widely distributed edible mushroom rich yellow in color with a smooth cap and a pleasant apricot aroma
+chanterelles	CHANTERELLE: widely distributed edible mushroom rich yellow in color with a smooth cap and a pleasant apricot aroma
 chanters	CHANTER: reed pipe with finger holes on which the melody is played
 chanteuse	a female singer, especially of nightclub songs
 chanteuses	CHANTEUSE: a female singer, especially of nightclub songs
@@ -234,6 +237,8 @@ charcoal	a carbonaceous material obtained by heating wood or other organic matte
 charcoals	CHARCOAL: a carbonaceous material obtained by heating wood or other organic matter in the absence of air
 charcuterie	a delicatessen that specializes in meats
 chard	beet lacking swollen root; grown as a vegetable for its edible leaves and stalks
+chardonnay	a dry white wine, or the grape it is made from
+chardonnays	CHARDONNAY: a dry white wine, or the grape it is made from
 charge	to make a rush at or sudden attack upon, as in battle
 chargeable	liable to be accused, or cause for such liability
 chargecard	a card for buying goods on credit
@@ -339,6 +344,7 @@ chateaux	CHATEAU: a French country house or castle
 chatline	a telephone service for talking with strangers
 chatlines	CHATLINE: a telephone service for talking with strangers
 chatroom	a site on the internet where a number of users can communicate in real time (typically one dedicated to a particular topic)
+chatrooms	CHATROOM: a site on the internet where a number of users can communicate in real time (typically one dedicated to a particular topic)
 chats	CHAT: talk socially without exchanging too much information
 chatted	CHAT: talk socially without exchanging too much information
 chattel	personal as opposed to real property; any tangible movable property (furniture or domestic animals or a car etc)
@@ -401,6 +407,8 @@ checkers	a checkerboard game for two players who each have 12 pieces; the object
 checking	CHECK: examine so as to determine accuracy, quality, or condition
 checklist	a list of items (names or tasks etc.) to be checked or consulted
 checklists	CHECKLIST: a list of items (names or tasks etc.) to be checked or consulted
+checkmark	a tick
+checkmarks	CHECKMARK: a tick
 checkmate	a chess move constituting an inescapable and indefensible attack on the opponent's king
 checkmated	CHECKMATE: a chess move constituting an inescapable and indefensible attack on the opponent's king
 checkmates	CHECKMATE: a chess move constituting an inescapable and indefensible attack on the opponent's king
@@ -536,6 +544,8 @@ chessman	any of 16 white and 16 black pieces used in playing the game of chess
 chessmen	CHESSMAN: any of 16 white and 16 black pieces used in playing the game of chess
 chest	the part of the human torso between the neck and the diaphragm or the corresponding part in other vertebrates
 chested	having a chest of a stated kind
+chesterfield	a deep-buttoned leather sofa; a kind of overcoat
+chesterfields	CHESTERFIELD: a deep-buttoned leather sofa; a kind of overcoat
 chestnut	(of hair or feathers) of a golden brown to reddish brown color
 chestnuts	CHESTNUT: (of hair or feathers) of a golden brown to reddish brown color
 chests	CHEST: the part of the human torso between the neck and the diaphragm or the corresponding part in other vertebrates
@@ -557,6 +567,8 @@ chewing	CHEW: chew (food); to bite and grind with the teeth
 chews	CHEW: chew (food); to bite and grind with the teeth
 chewy	requiring much chewing
 chi	the circulating life energy that in Chinese philosophy is thought to be inherent in all things; in traditional Chinese medicine the balance of negative and positive forms in the body is believed to be essential for good health
+chianti	dry red Italian table wine from the Chianti region of Tuscany
+chiantis	CHIANTI: dry red Italian table wine from the Chianti region of Tuscany
 chiaroscuro	a monochrome picture made by using several different shades of the same color
 chic	elegant and stylish
 chicane	a movable barrier used in motor racing; sometimes placed before a dangerous corner to reduce speed as cars pass in single file
@@ -665,6 +677,9 @@ chimeric	being or relating to or like a chimera
 chimerical	produced by a wildly fanciful imagination
 chimers	CHIMER: one who chimes
 chimes	CHIME: emit a sound
+chimichanga	a deep-fried burrito
+chimichangas	CHIMICHANGA: a deep-fried burrito
+chimichurri	an Argentinian sauce of parsley, garlic, oil and vinegar, served with meat
 chiming	CHIME: emit a sound
 chimney	a vertical flue that provides a path through which smoke from a fire is carried away through the wall or roof of a building
 chimneypiece	shelf that projects from wall above fireplace
@@ -831,6 +846,8 @@ choirmasters	CHOIRMASTER: the musical director of a choir
 choirs	CHOIR: a chorus that sings as part of a religious ceremony
 choke	breathe with great difficulty, as when experiencing a strong emotion
 choked	stopped up; clogged up
+chokehold	a grip around someone's neck that stops them breathing
+chokeholds	CHOKEHOLD: a grip around someone's neck that stops them breathing
 choker	necklace that fits tightly around a woman's neck
 chokers	CHOKER: necklace that fits tightly around a woman's neck
 chokes	CHOKE: breathe with great difficulty, as when experiencing a strong emotion
@@ -1021,6 +1038,8 @@ chunter	mutter or grumble in a low voice
 chuntered	CHUNTER: mutter or grumble in a low voice
 chuntering	CHUNTER: mutter or grumble in a low voice
 chunters	CHUNTER: mutter or grumble in a low voice
+chupacabra	a creature of Latin American legend that sucks the blood of goats
+chupacabras	CHUPACABRA: a creature of Latin American legend that sucks the blood of goats
 church	one of the groups of Christians who have their own beliefs and forms of worship
 churches	CHURCH: one of the groups of Christians who have their own beliefs and forms of worship
 churchgoer	a religious person who goes to church regularly

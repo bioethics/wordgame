@@ -71,6 +71,7 @@ subfamilies	SUBFAMILY: a taxonomic category below a family
 subfamily	a taxonomic category below a family
 subfield	a subdivision of a field of study
 subgenre	a division of a genre
+subgenres	SUBGENRE: a division of a genre
 subgenus	taxonomic group between a genus and a species
 subglacial	beneath a glacier
 subgroup	a distinct and often subordinate group within a group
@@ -197,6 +198,7 @@ subscript	a character or symbol set or printed or written beneath or slightly be
 subscription	a payment for consecutive issues of a newspaper or magazine for a given period of time
 subscriptions	SUBSCRIPTION: a payment for consecutive issues of a newspaper or magazine for a given period of time
 subscripts	SUBSCRIPT: a character or symbol set or printed or written beneath or slightly below and to the side of another character
+subsea	beneath the surface of the sea
 subsection	a section of a section; a part of a part; i.e., a part of something already divided
 subsections	SUBSECTION: a section of a section; a part of a part; i.e., a part of something already divided
 subsequent	following in time or order
@@ -335,6 +337,8 @@ subverting	SUBVERT: cause the downfall of; of rulers
 subverts	SUBVERT: cause the downfall of; of rulers
 subway	an electric railway operating below the surface of the ground (usually in a city)
 subways	SUBWAY: an electric railway operating below the surface of the ground (usually in a city)
+subwoofer	a loudspeaker for very low notes
+subwoofers	SUBWOOFER: a loudspeaker for very low notes
 subzero	below zero degrees
 succeed	attain success or reach a desired goal
 succeeded	SUCCEED: attain success or reach a desired goal
@@ -730,6 +734,7 @@ superbug	a strain of bacteria that is resistant to all antibiotics
 superbugs	SUPERBUG: a strain of bacteria that is resistant to all antibiotics
 supercar	a high-performance sports car
 supercargo	an officer on a merchant ship in charge of the cargo and its sale and purchase
+supercars	SUPERCAR: a high-performance sports car
 supercharge	increase the pressure on a gas or liquid
 supercharged	(of e.g. an engine) having the power increased by fitting with a supercharger
 supercharger	compressor that forces increased oxygen into the cylinders of an internal-combustion engine
@@ -746,10 +751,13 @@ superconductive	able to conduct electricity without resistance
 superconductivity	the disappearance of electrical resistance at very low temperatures
 superconductor	a material that conducts electricity without resistance
 superconductors	SUPERCONDUCTOR: a material that conducts electricity without resistance
+supercontinent	a huge landmass that later split into continents
+supercontinents	SUPERCONTINENT: a huge landmass that later split into continents
 supercritical	(especially of fissionable material) able to sustain a chain reaction in such a manner that the rate of reaction increases
 superego	that part of the unconscious mind that acts as a conscience
 superegos	SUPEREGO: that part of the unconscious mind that acts as a conscience
 superfamily	a taxonomic group ranking below an order but above a family
+superfast	extremely fast
 superficial	concerned with or comprehending only what is apparent or obvious; not deep or penetrating emotionally or intellectually
 superficiality	lack of depth of knowledge or thought or feeling
 superficially	in a superficial manner
@@ -768,6 +776,8 @@ supergroups	SUPERGROUP: a band formed from members of other famous bands
 superheated	SUPERHEAT: heated above boiling point without turning to vapour
 superhero	a hero with extraordinary powers
 superheroes	SUPERHERO: a hero with extraordinary powers
+superheroine	a female superhero
+superheroines	SUPERHEROINE: a female superhero
 superheros	SUPERHERO: a hero with extraordinary powers
 superhighway	a broad highway designed for high-speed traffic
 superhighways	SUPERHIGHWAY: a broad highway designed for high-speed traffic
@@ -791,6 +801,8 @@ superiors	SUPERIOR: of high or superior quality or performance
 superlative	an exaggerated expression (usually of praise)
 superlatively	to a superlative degree
 superlatives	SUPERLATIVE: an exaggerated expression (usually of praise)
+supermajorities	SUPERMAJORITY: a majority far above half, such as two-thirds
+supermajority	a majority far above half, such as two-thirds
 superman	a person with great powers and abilities
 supermarket	a large self-service grocery store selling groceries and dairy products and household goods
 supermarkets	SUPERMARKET: a large self-service grocery store selling groceries and dairy products and household goods
@@ -798,6 +810,8 @@ supermassive	extremely large in mass
 supermen	SUPERMAN: a person with great powers and abilities
 supermodel	a fashion model who has attained the status of a celebrity
 supermodels	SUPERMODEL: a fashion model who has attained the status of a celebrity
+supermoon	a full moon that looks larger because it is close to the earth
+supermoons	SUPERMOON: a full moon that looks larger because it is close to the earth
 supernatant	of a liquid; floating on the surface above a sediment or precipitate
 supernatural	supernatural forces and events and beings collectively
 supernaturally	in a supernatural manner
@@ -811,6 +825,7 @@ supernumerary	a person serving no apparent function
 superposed	SUPERPOSE: place on top of
 superposition	the placement of one thing on top of another
 superpower	a state powerful enough to influence events throughout the world
+superpowered	having superhuman powers
 superpowers	SUPERPOWER: a state powerful enough to influence events throughout the world
 supers	SUPER: of the highest quality
 supersaturated	being more concentrated than normally possible and therefore not in equilibrium
@@ -861,8 +876,12 @@ supervisions	SUPERVISION: management by overseeing the performance or operation 
 supervisor	one who supervises or has charge and direction of
 supervisors	SUPERVISOR: one who supervises or has charge and direction of
 supervisory	of or limited to or involving supervision
+superweapon	an extremely powerful weapon
+superweapons	SUPERWEAPON: an extremely powerful weapon
 superwoman	a woman with extraordinary abilities
 superwomen	SUPERWOMAN: a woman with extraordinary abilities
+superyacht	a very large luxury yacht
+superyachts	SUPERYACHT: a very large luxury yacht
 supine	lying face upward
 supinely	with the face upward
 supped	SUP: take solid or liquid food into the mouth a little at a time either by drinking or by eating with a spoon
@@ -1077,6 +1096,7 @@ survives	SURVIVE: continue to live and avoid dying
 surviving	still in existence
 survivor	one who lives through affliction
 survivors	SURVIVOR: one who lives through affliction
+sus	suspicious
 susceptibilities	SUSCEPTIBILITY: the state of being susceptible; easily affected
 susceptibility	the state of being susceptible; easily affected
 susceptible	(often followed by `of' or `to') yielding readily to or capable of
@@ -1099,10 +1119,10 @@ suspicion	an impression that something might be the case
 suspicions	SUSPICION: an impression that something might be the case
 suspicious	openly distrustful and unwilling to confide
 suspiciously	with suspicion
-suss	SUS: type genus of the Suidae
-sussed	SUS: type genus of the Suidae
+suss	work out or realise
+sussed	SUSS: work out or realise
 susses	SUSS: work out or investigate
-sussing	SUS: type genus of the Suidae
+sussing	SUSS: work out or realise
 sustain	lengthen or extend in duration or space
 sustainability	the property of being sustainable
 sustainable	capable of being sustained

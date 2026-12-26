@@ -156,6 +156,8 @@ gummier	GUMMY: having the sticky properties of an adhesive
 gummiest	GUMMY: having the sticky properties of an adhesive
 gumming	GUM: a preparation (usually made of sweetened chicle) for chewing
 gummy	having the sticky properties of an adhesive
+gumnut	the hard woody fruit of a gum tree
+gumnuts	GUMNUT: the hard woody fruit of a gum tree
 gumption	sound practical judgment
 gums	GUM: a preparation (usually made of sweetened chicle) for chewing
 gumshoe	someone who is a detective

@@ -1,5 +1,6 @@
 oocytes	OOCYTE: a female gametocyte that develops into an ovum after two meiotic divisions
 oodles	a large number or amount
+oof	used to express pain or sympathy
 ooh	express admiration and pleasure by uttering `ooh' or `aah'
 oohed	OOH: express admiration and pleasure by uttering `ooh' or `aah'
 oohing	OOH: express admiration and pleasure by uttering `ooh' or `aah'
@@ -8,6 +9,7 @@ oological	relating to the study of eggs
 oologist	a student of birds' eggs
 oologists	OOLOGIST: a student of birds' eggs
 oology	the branch of zoology that studies eggs (especially birds' eggs and their size, shape, coloration, and number)
+oolong	Chinese tea leaves that have been partially fermented before being dried
 oomph	the activeness of an energetic personality
 oops	exclamation of a small mistake
 ooze	pass gradually or leak through or as if through small openings

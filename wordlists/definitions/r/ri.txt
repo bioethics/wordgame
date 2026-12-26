@@ -12,6 +12,8 @@ ribbonfish	marine fish having a long compressed ribbonlike body
 ribbons	RIBBON: any long object resembling a thin line
 ribcage	the bony frame of ribs around the chest
 ribcages	RIBCAGE: the bony frame of ribs around the chest
+ribeye	a tender steak from the ribs
+ribeyes	RIBEYE: a tender steak from the ribs
 riboflavin	a B vitamin that prevents skin lesions and weight loss
 ribosomal	relating to ribosomes, the cell parts that make proteins
 ribosome	an organelle in the cytoplasm of a living cell; they attach to mRNA and move down it one codon at a time and then stop until tRNA brings the required amino acid; when it reaches a stop codon it falls apart and releases the completed protein molecule for use by the cell
@@ -63,6 +65,7 @@ riddler	a person who poses riddles
 riddles	RIDDLE: pierce with many holes
 riddling	RIDDLE: pierce with many holes
 ride	sit and travel on the back of animal, usually while controlling its motions
+rideable	able to be ridden
 rider	a traveler who actively rides an animal (as a horse or camel)
 riders	RIDER: a traveler who actively rides an animal (as a horse or camel)
 ridership	the number of people who use a public transport service
@@ -87,6 +90,8 @@ ridiculously	so as to arouse or deserve laughter
 ridiculousness	a message whose content is at variance with reason
 riding	RIDE: sit and travel on the back of animal, usually while controlling its motions
 rids	RID: relieve from
+riesling	a fragrant white wine, or the grape it is made from
+rieslings	RIESLING: a fragrant white wine, or the grape it is made from
 rife	excessively abundant
 rifer	RIFE: excessively abundant
 rifest	RIFE: excessively abundant
@@ -198,6 +203,7 @@ rinse	wash off soap or remaining dirt
 rinsed	RINSE: wash off soap or remaining dirt
 rinses	RINSE: wash off soap or remaining dirt
 rinsing	RINSE: wash off soap or remaining dirt
+rioja	dry red table wine from the Rioja region of northern Spain
 riot	a public act of violence by an unruly mob
 rioted	RIOT: a public act of violence by an unruly mob
 rioter	troublemaker who participates in a violent disturbance of the peace; someone who rises up against the constituted authority

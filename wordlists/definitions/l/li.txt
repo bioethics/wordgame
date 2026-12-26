@@ -84,6 +84,7 @@ licensee	someone to whom a license is granted
 licensees	LICENSE: a legal document giving official permission to do something
 licenses	LICENSE: a legal document giving official permission to do something
 licensing	LICENSE: a legal document giving official permission to do something
+licensure	the granting of a licence to work in a profession
 licentiate	holds a license (degree) from a (European) university
 licentiates	LICENTIATE: holds a license (degree) from a (European) university
 licentious	lacking moral discipline; especially sexually unrestrained
@@ -143,6 +144,8 @@ lifeboat	a strong sea boat designed to rescue people from a sinking ship
 lifeboats	LIFEBOAT: a strong sea boat designed to rescue people from a sinking ship
 lifebuoy	a ring that keeps a person afloat
 lifebuoys	LIFEBUOY: a ring that keeps a person afloat
+lifecycle	the stages something passes through from beginning to end
+lifecycles	LIFECYCLE: the stages something passes through from beginning to end
 lifeforms	LIFEFORM: a living organism
 lifeguard	an attendant employed at a beach or pool to protect swimmers from accidents
 lifeguards	LIFEGUARD: an attendant employed at a beach or pool to protect swimmers from accidents
@@ -190,6 +193,8 @@ ligatured	LIGATURE: tied up or bound
 ligatures	LIGATURE: something used to tie or bind
 ligaturing	LIGATURE: tying up or binding
 light	electromagnetic radiation that can produce a visual sensation
+lightbulb	a glass bulb that gives electric light
+lightbulbs	LIGHTBULB: a glass bulb that gives electric light
 lighted	set afire or burning
 lighten	make more cheerful
 lightened	LIGHTEN: make more cheerful
@@ -235,6 +240,7 @@ likelihood	the probability of a specified outcome
 likelihoods	LIKELIHOOD: the probability of a specified outcome
 likeliness	the probability of a specified outcome
 likely	has a good chance of being the case or of coming about
+likeminded	having the same opinions or interests
 liken	consider or describe as similar, equal, or analogous
 likened	LIKEN: consider or describe as similar, equal, or analogous
 likeness	similarity in appearance or character or nature between persons or things
@@ -279,6 +285,7 @@ limeys	LIMEY: a man of English descent
 limier	LIMY: containing lime
 limiest	LIMY: containing lime
 liminal	on the threshold between two states
+liminality	the state of being in between two stages
 liming	LIME: the green acidic fruit of any of various lime trees
 limit	the greatest possible degree of something
 limitation	a principle that limits the extent of something
@@ -301,6 +308,8 @@ limnologists	LIMNOLOGIST: a specialist in the study of freshwater ponds and lake
 limnology	the scientific study of bodies of fresh water for their biological and physical and geological properties
 limns	LIMN: make a portrait of
 limo	large luxurious car; usually driven by a chauffeur
+limoncello	an Italian lemon liqueur
+limoncellos	LIMONCELLO: an Italian lemon liqueur
 limos	LIMO: large luxurious car; usually driven by a chauffeur
 limousine	large luxurious car; usually driven by a chauffeur
 limousines	LIMOUSINE: large luxurious car; usually driven by a chauffeur
@@ -394,7 +403,11 @@ linkups	LINKUP: a fastener that serves to join or connect
 linnet	small Old World finch whose male has a red breast and forehead
 linnets	LINNET: small Old World finch whose male has a red breast and forehead
 lino	a floor covering
+linocut	a print made from a design carved into linoleum
+linocuts	LINOCUT: a print made from a design carved into linoleum
 linoleum	a floor covering
+linotype	a machine that casts a whole line of type as one slug of metal
+linotypes	LINOTYPE: a machine that casts a whole line of type as one slug of metal
 linseed	the seed of flax used as a source of oil
 lint	fine ravellings of cotton or linen fibers
 linted	LINT: checked code for errors
@@ -506,6 +519,8 @@ listening	LISTEN: hear with intention
 listens	LISTEN: hear with intention
 listeria	any species of the genus Listeria
 listers	LISTER: assessor who makes out the tax lists
+listicle	an article in the form of a list
+listicles	LISTICLE: an article in the form of a list
 listing	LIST: a database containing an ordered array of items (names or topics)
 listings	LISTING: a database containing an ordered array of items (names or topics)
 listless	lacking zest or vivacity
@@ -574,6 +589,8 @@ littered	filled or scattered with a disorderly accumulation of objects or rubbis
 litterer	a person who litters public places with refuse
 litterers	LITTERER: a person who litters public places with refuse
 littering	LITTER: the offspring at one birth of a multiparous mammal
+littermate	an animal born in the same litter as another
+littermates	LITTERMATE: an animal born in the same litter as another
 litters	LITTER: the offspring at one birth of a multiparous mammal
 little	limited or below average in number or quantity or magnitude or extent
 littleneck	a quahog when young and small; usually eaten raw; an important food popular in New York

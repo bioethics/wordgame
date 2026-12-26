@@ -41,12 +41,14 @@ eclipser	something that eclipses another
 eclipses	ECLIPSE: be greater in significance than
 eclipsing	ECLIPSE: be greater in significance than
 ecliptic	the great circle representing the apparent annual path of the sun; the plane of the Earth's orbit around the sun; makes an angle of about 23 degrees with the equator
+ecocide	the destruction of the natural environment
 ecologic	of or relating to the science of ecology
 ecological	characterized by the interdependence of living organisms in an environment
 ecologically	with respect to ecology
 ecologist	a biologist who studies the relation between organisms and their environment
 ecologists	ECOLOGIST: a biologist who studies the relation between organisms and their environment
 ecology	the branch of biology concerned with the relations between organisms and their environment
+ecommerce	buying and selling over the internet
 econometric	of or relating to econometrics
 econometrics	the application of mathematics and statistics to the study of economic and financial data
 economic	of or relating to an economy, the system of production and management of material wealth

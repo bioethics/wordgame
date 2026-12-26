@@ -10,6 +10,7 @@ eyebrows	EYEBROW: the arch of hair above each eye
 eyed	having an eye or eyes or eyelike feature especially as specified; often used in combination
 eyedropper	EYEDROP: a drop from an eye dropper
 eyedroppers	EYEDROPPER: a small tube for dispensing liquid in drops
+eyedrops	EYEDROP: a drop from an eye dropper
 eyeful	a full view; a good look
 eyefuls	EYEFUL: a full view; a good look
 eyeglass	lens for correcting defective vision in one eye; held in place by facial muscles

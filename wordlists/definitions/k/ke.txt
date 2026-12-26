@@ -1,3 +1,5 @@
+kea	large brownish-green New Zealand parrot
+keas	KEA: large brownish-green New Zealand parrot
 kebab	cubes of meat marinated and cooked on a skewer usually with vegetables
 kebabs	KEBAB: cubes of meat marinated and cooked on a skewer usually with vegetables
 kebob	KEBAB: pieces of meat grilled on a skewer
@@ -28,6 +30,7 @@ keeping	conformity or harmony
 keeps	KEEP: cause to continue in a certain state, position, or activity; e.g., `keep clean'
 keepsake	something of sentimental value
 keepsakes	KEEPSAKE: something of sentimental value
+kefir	a sour, slightly fizzy fermented milk drink
 keg	small cask or barrel
 kegger	KEG: small cask or barrel
 keggers	KEGGER: a party where beer is served from kegs
@@ -63,12 +66,17 @@ kerchiefs	KERCHIEF: a square scarf that is folded into a triangle and worn over 
 kerchieves	KERCHIEF: a cloth worn over the head or neck
 kerfuffle	a disorderly outburst or tumult
 kerfuffles	KERFUFFLE: a disorderly outburst or tumult
+kern	adjust the space between two letters in type; the part of a letter that overhangs its body
+kerned	KERN: adjust the space between two letters in type; the part of a letter that overhangs its body
 kernel	the inner and usually edible part of a seed or grain or nut or fruit stone
 kernels	KERNEL: the inner and usually edible part of a seed or grain or nut or fruit stone
+kerning	the adjusting of the space between letters in type
+kerns	KERN: adjust the space between two letters in type; the part of a letter that overhangs its body
 kerosene	a flammable hydrocarbon oil used as fuel in lamps and heaters
 kerosine	a flammable hydrocarbon oil used as fuel in lamps and heaters
 kestrel	small Old World falcon that hovers in the air against a wind
 kestrels	KESTREL: small Old World falcon that hovers in the air against a wind
+ketamine	a general anesthetic and tranquilizer (not a barbiturate) that is administered intravenously or intramuscularly; used mainly by veterinarians or for minor surgery with geriatric or pediatric patients; taken in large doses it causes hallucinations similar to those associated with the use of PCP
 ketch	a sailing vessel with two masts; the mizzen is forward of the rudderpost
 ketches	KETCH: a sailing vessel with two masts; the mizzen is forward of the rudderpost
 ketchup	thick spicy sauce made from tomatoes
@@ -78,6 +86,8 @@ ketone	any of a class of organic compounds having a carbonyl group linked to a c
 ketones	KETONE: any of a class of organic compounds having a carbonyl group linked to a carbon atom in each of two hydrocarbon radicals
 ketosis	an abnormal increase of ketone bodies in the blood as in diabetes mellitus
 kettle	a metal pot for stewing or boiling; usually has a lid
+kettlebell	a cast-iron weight with a handle on top
+kettlebells	KETTLEBELL: a cast-iron weight with a handle on top
 kettledrum	a large hemispherical brass or copper percussion instrument with a drumhead that can be tuned by adjusting the tension on it
 kettledrums	KETTLEDRUM: a large hemispherical brass or copper percussion instrument with a drumhead that can be tuned by adjusting the tension on it
 kettles	KETTLE: a metal pot for stewing or boiling; usually has a lid
@@ -98,6 +108,7 @@ keyed	KEY: metal device shaped in such a way that when it is inserted into the a
 keyhole	the hole where a key is inserted
 keyholes	KEYHOLE: the hole where a key is inserted
 keying	KEY: metal device shaped in such a way that when it is inserted into the appropriate lock the lock's mechanism can be rotated
+keyless	lacking or not requiring a key
 keylogger	software that records what is typed
 keyloggers	KEYLOGGER: software that records what is typed
 keynote	the principal theme in a speech or literary work

@@ -47,6 +47,7 @@ blackjacking	BLACKJACK: a gambling game using cards; the object is to hold cards
 blackjacks	BLACKJACK: a gambling game using cards; the object is to hold cards having a higher count than those dealt to the banker up to but not exceeding 21
 blackleg	someone who works (or provides workers) during a strike
 blacklegs	BLACKLEG: someone who works (or provides workers) during a strike
+blackletter	a heavy, angular style of type and script, used in early printing
 blacklight	a lamp giving ultraviolet light
 blacklist	a list of people who are out of favor
 blacklisted	BLACKLIST: a list of people who are out of favor
@@ -504,12 +505,16 @@ blubbering	BLUBBER: cry or whine with snuffling
 blubbers	BLUBBER: cry or whine with snuffling
 blubbing	BLUB: cry or whine with snuffling
 blubs	BLUB: cry or whine with snuffling
+bludge	avoid work and live off the efforts of others
+bludged	BLUDGE: avoid work and live off the efforts of others
 bludgeon	a club used as a weapon
 bludgeoned	BLUDGEON: a club used as a weapon
 bludgeoning	BLUDGEON: a club used as a weapon
 bludgeons	BLUDGEON: a club used as a weapon
 bludger	a person who avoids work and relies on others
 bludgers	BLUDGER: a person who avoids work and relies on others
+bludges	BLUDGE: avoid work and live off the efforts of others
+bludging	BLUDGE: avoid work and live off the efforts of others
 blue	blue color or pigment; resembling the color of the clear sky in the daytime
 bluebell	perennial of northern hemisphere with slender stems and bell-shaped blue flowers
 bluebells	BLUEBELL: perennial of northern hemisphere with slender stems and bell-shaped blue flowers
@@ -544,6 +549,8 @@ blueprinting	BLUEPRINT: something intended as a guide for making something else
 blueprints	BLUEPRINT: something intended as a guide for making something else
 bluer	BLUE: blue color or pigment; resembling the color of the clear sky in the daytime
 blues	a type of folksong that originated among Black Americans at the beginning of the 20th century; has a melancholy sound from repeated use of blue notes
+bluesman	a man who plays or sings the blues
+bluesmen	BLUESMAN: a man who plays or sings the blues
 bluest	BLUE: blue color or pigment; resembling the color of the clear sky in the daytime
 bluestocking	a woman having literary or intellectual interests
 bluestockings	BLUESTOCKING: a woman having literary or intellectual interests

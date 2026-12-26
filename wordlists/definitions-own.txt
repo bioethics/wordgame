@@ -24,6 +24,8 @@
 # their tenses and plurals borrowing them.
 # 26 December: computing and logic (BOOLEAN, BACKEND, ENTAILMENT…), and BACKDOOR
 # and HONEYPOT given the senses WordNet lacks.
+# 26 December, later: 1,511 everyday words (ROADMAP, LABRADOR, PANCETTA, KERN);
+# theirs, and overrides where WordNet had SHIRAZ the city and SEXT the monastic hour.
 #
 a	one; any (the indefinite article)
 abaci	ABACUS: a frame with beads used for counting
@@ -32,6 +34,7 @@ abatement	a lessening or easing of something
 abductee	a person who has been abducted
 abduction	the act of carrying someone off by force; kidnapping
 abiotic	not involving or produced by living things
+abled	not disabled
 ableist	discriminating against people with disabilities
 abolisher	one who abolishes something
 above	higher than; over
@@ -52,6 +55,7 @@ accessorise	add extra items to an outfit or object
 accessorize	add extra items to an outfit or object
 acclaimer	one who praises or applauds
 accomplisher	one who achieves or completes something
+accoutrement	an accessory or piece of equipment that goes with a person or activity
 acerbically	in a sharp, bitter way
 achoo	the sound of a sneeze
 acidified	ACIDIFY: make or become acid
@@ -79,6 +83,7 @@ aerodynamically	in a way that relates to the flow of air around objects
 aerologist	a scientist who studies the atmosphere
 aestheticism	devotion to beauty and art
 affixer	one who attaches something
+affogato	ice cream with hot espresso poured over it
 affordability	the quality of being cheap enough to buy
 affordably	at a price people can pay
 afore	before
@@ -114,7 +119,9 @@ airpower	military strength in aircraft
 airshow	a public display of flying aircraft
 airstrike	an attack by military aircraft
 airtime	time during which something is broadcast
+airwave	a radio frequency used for broadcasting
 aitch	the letter h
+akita	a large, powerful Japanese dog with a curled tail
 alamode	in the current fashion
 albacore	a kind of tuna with long fins, the main source of canned tuna
 albeit	even though
@@ -137,7 +144,9 @@ almanack	a yearly calendar with astronomical and other information
 almshouse	a house built with charity money for poor people
 aloo	potato
 alpines	ALPINE: a plant that grows in mountain regions
+alsatian	a German shepherd dog
 altared	furnished with an altar
+altcoin	any cryptocurrency other than bitcoin
 alterer	one who changes something
 altho	though
 although	despite the fact that
@@ -150,6 +159,7 @@ amasser	one who gathers or piles up
 amebae	AMEBA: a single-celled organism that moves by changing shape
 amen	said at the end of a prayer: so be it
 amender	one who amends or corrects
+americano	espresso with hot water added
 amid	in the middle of
 amidst	in the middle of
 amnestied	AMNESTY: grant an official pardon to
@@ -179,11 +189,16 @@ angelfish	a flat-bodied tropical fish with long fins, often kept in aquariums
 angelica	a tall aromatic herb whose stalks are candied for decoration
 angelologist	a student of beliefs about angels
 anglophone	an English-speaking person
+animalistic	like an animal, especially in being savage or driven by instinct
+animatronic	worked by electronics so as to move like a living thing; a puppet of this kind
+animatronics	the making of robots that move like living things
 ankh	an ancient Egyptian cross with a loop on top, symbolising life
 anmitsu	a Japanese dessert of agar jelly cubes with sweet bean paste and fruit
 annualised	ANNUALISE: calculate as a yearly rate
 annualized	ANNUALIZE: calculate as a yearly rate
 anons	ANON: anonymous people
+anonymise	remove the names or details that identify people
+anonymize	remove the names or details that identify people
 answerphone	a machine that records telephone messages
 antechinus	a small marsupial that eats insects
 antennae	ANTENNA: a feeler on the head of an insect
@@ -219,6 +234,7 @@ anyone	any person
 anything	any thing whatever
 anytime	at any time
 aortae	AORTA: the main artery carrying blood from the heart
+apeshit	wildly angry or excited
 aphelia	APHELION: the point in an orbit farthest from the sun
 apically	at the tip or top
 apices	APEX: the highest point
@@ -253,11 +269,13 @@ arcked	ARC: form an electric arc
 arcking	ARC: form an electric arc
 ardency	intense passion or enthusiasm
 are	the form of "be" used with "you", "we" and "they"
+arepa	a flat round corn cake from Colombia and Venezuela, often filled
 armsful	ARMFUL: as much as the arms can hold
 aromatherapist	a person who treats people with scented oils
 aromatics	AROMATIC: a fragrant plant or substance
 arrondissement	an administrative district of a French city
 arsed	ARSE: bothered or troubled to do something
+arsewipe	a contemptible person
 arsing	ARSE: wasting time or messing about
 arthouse	relating to films made for a niche artistic audience
 arthroscopic	relating to examining a joint with a small camera
@@ -275,11 +293,15 @@ assister	one who helps
 assize	a court session held in a county in England and Wales in former times
 assoc	association
 assureds	ASSURED: a person whose life or property is insured
+asswipe	a contemptible person
 astrobiological	relating to the study of life beyond the earth
 astrobiologist	a scientist who studies life beyond Earth
 astrophotography	the photographing of stars and other space objects
+astroturf	artificial grass; to fake a grassroots campaign
+astroturfing	faking a grassroots campaign to hide who is behind it
 at	a word showing place or time, as in "at home" or "at noon"
 athame	a ritual knife used in witchcraft
+athleisure	sports clothes designed for everyday wear
 athletically	in a way that shows physical strength or skill
 atishoo	the sound of a sneeze
 atmospherically	in a way relating to the air or mood
@@ -306,7 +328,9 @@ augurer	one who foretells the future from signs
 aurae	AURA: a distinctive atmosphere around a person or thing
 aureola	a halo or glowing ring
 aureus	a gold coin of ancient Rome
+aurochs	a large wild ox, now extinct, from which cattle descend
 aurorae	AURORA: a display of coloured lights in the night sky
+austral	of the south
 autecological	relating to the ecology of a single species
 autecology	the study of one species and its environment
 autocomplete	finish a word or phrase for someone as they type it; the feature that does this
@@ -328,6 +352,7 @@ aw	an exclamation of sympathy or disappointment
 awakener	one who wakes or rouses
 awardee	a person given an award
 awarder	one who gives an award
+aww	used to express tenderness or sympathy
 axiologist	a philosopher who studies values
 ay	yes
 aye	yes
@@ -337,6 +362,7 @@ babygrow	a one-piece stretchy suit for a baby
 babysat	BABYSIT: look after a child while the parents are out
 babysbreath	a plant with tiny white flowers used in bouquets
 bacchanalians	BACCHANALIAN: a person who takes part in drunken revelry
+bachata	a romantic dance and music from the Dominican Republic
 bacilli	BACILLUS: a rod-shaped bacterium
 backbit	BACKBITE: speak spitefully about someone absent
 backbitten	BACKBITE: speak spitefully about someone absent
@@ -350,6 +376,7 @@ backfill	refill an excavation with earth
 backflip	a backward somersault
 backhouse	an outdoor toilet
 backlight	light placed behind a subject
+backline	the players at the back of a team; the amplifiers behind a band
 backlist	a publisher's older books still in print
 backlit	BACKLIGHT: lit from behind
 backslash	the symbol \ used in computing
@@ -390,10 +417,12 @@ bandager	one who applies bandages
 bander	one who fits bands, especially to birds
 bandied	BANDY: pass from person to person
 banditti	BANDIT: a group of robbers
+bandmate	another member of the same band
 bani	BAN: a coin of Romania and Moldova, a hundredth of a leu
 banjoes	BANJO: a stringed instrument with a round body
 banjoist	a person who plays the banjo
 bankcard	a card issued by a bank for buying things
+banksia	an Australian tree or shrub with flowers in dense spikes
 banqueter	one who attends a feast
 banterer	one who exchanges playful teasing
 barbacoa	slow-cooked meat from Mexico
@@ -402,6 +431,7 @@ barbie	a barbecue
 barcode	a pattern of lines that identifies a product
 barflies	BARFLY: a person who spends much time in bars
 barhop	go from bar to bar
+bariatric	to do with the treatment of obesity
 barista	a person who makes and serves coffee
 barkentine	a sailing ship with three or more masts
 barnacled	covered with barnacles
@@ -425,12 +455,14 @@ bathmat	a mat to stand on after a bath
 bathtime	the time for bathing
 bathwater	water in a bath
 bathypelagic	living in the deep ocean
+batshit	completely crazy
 batterer	one who beats violently
 battleax	a heavy axe used in war
 battleaxe	a heavy axe used in war
 battlecruiser	a large fast warship
 battledress	military uniform worn in combat
 beachcombing	searching a shore for things washed up
+beachgoer	someone who visits the beach
 beachside	next to the beach
 beamer	a ball bowled at the batter's head
 beanpole	a tall thin person
@@ -464,6 +496,8 @@ behaviourally	in a way relating to behaviour
 beheld	BEHOLD: see
 belcher	one who burps
 belittler	one who makes others seem unimportant
+bellend	the tip of the penis; a stupid person
+bellini	a cocktail of sparkling wine and peach
 bellringer	a person who rings church bells or a handbell
 belltower	a tower containing bells
 bellyflop	a clumsy dive landing flat on the stomach
@@ -472,6 +506,7 @@ bencher	a senior member of a legal body
 benchmarked	BENCHMARK: measure against a standard
 benchmarking	BENCHMARK: measure against a standard
 bendy	able to bend easily
+bento	a Japanese packed meal in a divided box
 benzoyl	a chemical group derived from benzoic acid
 beribboned	decorated with ribbons
 beseecher	one who begs earnestly
@@ -480,6 +515,7 @@ besmircher	one who stains another's reputation
 besmirchment	the act of damaging someone's reputation
 besought	BESEECH: beg earnestly
 best	better than all others
+bestie	a best friend
 bestrid	BESTRIDE: stand or sit astride
 bestridden	BESTRIDE: stand or sit astride
 bestrode	BESTRIDE: stand or sit astride
@@ -502,24 +538,29 @@ bhangra	lively Punjabi dance music
 bharal	a wild Himalayan sheep
 bhindi	okra
 biathlon	a sport combining skiing and rifle shooting
+bibimbap	a Korean dish of rice topped with vegetables, meat and egg
 bibliological	relating to the study of books
 bibliologist	a person who studies books
 bibliology	the study of books
 bicarb	bicarbonate of soda
 bicep	the large muscle at the front of the upper arm
 bichir	an African freshwater fish with an elongated body
+bichon	a small, curly-coated white dog
 bickerer	one who argues over petty things
 bickie	a biscuit
 bicoastal	relating to two coasts
 bidden	BID: ordered or invited
 biennium	a period of two years
 biffo	fighting or violence
+bigfoot	a large hairy ape-like creature said to live in the forests of North America
 biggie	something large or important
 bigmouth	a person who talks too much
 bigs	BIG: large things
 bikeway	a path for cyclists
 bikie	a member of a motorcycle gang
 bikkie	a biscuit
+bildungsroman	a novel about someone's growing up
+bildungsromane	BILDUNGSROMAN: a novel about someone's growing up
 bilker	one who cheats someone of what they are owed
 billable	able to be charged to a client
 biller	one who sends out bills
@@ -540,9 +581,11 @@ biodata	biographical information
 biodegradation	the breakdown of material by living organisms
 biodiesel	fuel made from plant oils or animal fats
 bioecology	the study of living things and their environment
+bioethicist	someone who studies the ethics of medicine and biology
 biofilm	a thin layer of microbes clinging to a surface
 biofuel	fuel made from plants or other living matter
 biogas	gas produced by rotting organic matter
+bioinformatics	the use of computing to study biological data
 biomarker	a measurable sign of a biological state
 biomechanical	relating to the mechanics of living bodies
 biomechanics	the study of the mechanics of living bodies
@@ -560,11 +603,14 @@ biosensor	a device that detects biological substances
 biotechnological	relating to biotechnology
 biotechnologist	a person who uses living organisms in technology
 bipartisanship	cooperation between two political parties
+birb	a bird, affectionately
 birdbrained	silly or foolish
+birdlife	the birds of a place
 birdlike	resembling a bird
 birdman	a man who keeps or studies birds; also an aviator
 birdwatcher	a person who observes wild birds as a hobby
 birdying	BIRDIE: score one under par on a golf hole
+birthdate	the date on which someone was born
 birthstone	a gem linked to the month of one's birth
 biscotti	BISCOTTO: crisp twice-baked Italian biscuits
 bisector	a line that divides something into two equal parts
@@ -575,6 +621,7 @@ bitsy	very small
 bivouacked	BIVOUAC: camp temporarily without proper shelter
 blackcurrant	a small dark purple berry
 blackener	one who makes black
+blackletter	a heavy, angular style of type and script, used in early printing
 blacklight	a lamp giving ultraviolet light
 blacksmithing	the craft of shaping iron by heating and hammering
 blackspot	a dangerous place, especially on a road
@@ -611,8 +658,10 @@ blotchily	in an uneven patchy way
 bloused	BLOUSE: puff out loosely over a waistband
 blousing	BLOUSE: puff out loosely over a waistband
 blowie	a blowfly
+bludge	avoid work and live off the efforts of others
 bludger	a person who avoids work and relies on others
 bluejay	a North American bird with blue feathers
+bluesman	a man who plays or sings the blues
 bluesy	having the feel of blues music
 bluetooth	a short-range wireless standard for connecting devices, such as a phone to headphones
 bluey	a blue heeler dog; also a nickname for a red-haired person
@@ -621,12 +670,14 @@ boardgames	BOARDGAME: a game played on a marked board
 boatbuilding	the craft of making boats
 boathook	a pole with a hook for moving boats
 boatsman	a boatman
+boba	bubble tea, or the chewy tapioca pearls in it
 bodement	an omen or portent
 bodger	a person who does shoddy work
 bodyboard	a short board for riding waves lying down
 bodysuit	a close-fitting one-piece garment
 bodysurf	ride a wave without a board
 bodywarmer	a sleeveless padded jacket
+bodyweight	the weight of a person's body
 boerewors	a South African spiced sausage
 boga	a small silvery fish of the Mediterranean, the bogue
 bogan	an unsophisticated person of lower social class
@@ -640,6 +691,7 @@ bogosity	the quality of being fake or absurd
 boilermaker	a beer served with a shot of spirits
 boink	a short bouncing sound
 bollocking	a severe telling-off
+bolognese	a sauce of minced meat and tomato, served with pasta
 bolsheviki	BOLSHEVIK: a member of the Russian revolutionary party
 bolsterer	one who supports or strengthens
 bolter	a horse that runs away
@@ -650,7 +702,11 @@ bongoes	BONGO: a small drum played with the hands
 bonitoes	BONITO: a fish of the tuna family
 bonkbuster	a racy popular novel
 bonza	excellent
+boobie	a breast
+boobies	BOOBY: a foolish person, or a tropical seabird; also breasts
+booboo	a mistake; a minor injury
 boobook	a small brown Australian owl
+boogieman	an imaginary monster used to frighten children
 boohoo	the sound of loud crying
 bookmaking	the taking of bets
 bookmarked	BOOKMARK: save a place to find again
@@ -660,17 +716,25 @@ boolean	having only two possible values, true or false, as in the logic named af
 boombox	a large portable stereo
 boomtown	a town that grows suddenly with prosperity
 boonies	remote country
+boop	a gentle tap on the nose; to give one
+bootcamp	a military training camp; any short, intensive course
 bootcut	of trousers, slightly flared at the ankle
 boppers	BOPPER: a person who dances to pop music
+boreal	of the north, especially its cold forests
 borehole	a deep narrow hole drilled in the ground
+boronia	an Australian shrub with small scented flowers
 bossily	in a domineering way
 bossyboots	a person who orders others about
 botanically	in a way relating to plants
 botnet	a network of hijacked computers
+bottlebrush	an Australian shrub with spiky, brush-shaped flowers; a brush for cleaning bottles
+bougie	pretentiously middle-class; also a thin tube passed into the body
+bouldering	climbing low rocks without ropes
 bowwow	a dog's bark
 boxen	BOX: computers (a jokey plural)
 boxroom	a small room for storage
 braai	a South African barbecue
+brachiosaurus	a huge plant-eating dinosaur with a very long neck
 braggadocious	boastful
 brainchildren	BRAINCHILD: an idea or invention of one person
 braindead	extremely stupid
@@ -687,6 +751,7 @@ brazenface	a shameless, impudent person
 brazenfaced	shameless and impudent
 breacher	one who breaks through
 breakage	damage or loss caused by things being broken
+breakdance	dance with spins and acrobatic moves on the floor
 breakdancing	an acrobatic street dance
 breakeven	the point where income equals costs
 breakfaster	one who eats breakfast
@@ -699,6 +764,7 @@ breezeway	a covered passage between two buildings
 brekkie	breakfast
 brekky	breakfast
 brewhouse	a building where beer is brewed
+brewmaster	the person in charge of brewing at a brewery
 bricked	BRICK: built or blocked with bricks
 brickie	a bricklayer
 bricking	BRICK: building or blocking with bricks
@@ -719,6 +785,7 @@ broderie	white cotton fabric embroidered with eyelet holes
 broking	the business of acting as a broker
 brolga	a large grey Australian crane
 bromance	a close friendship between two men
+bromeliad	a tropical American plant, such as the pineapple, with leaves in a rosette
 bronchi	BRONCHUS: a main air passage to the lungs
 brontosauri	BRONTOSAURUS: a huge long-necked plant-eating dinosaur
 browbeaten	BROWBEAT: bully into doing something
@@ -732,11 +799,15 @@ brumby	a wild horse in Australia
 bruschetta	toasted bread topped with tomato and herbs
 brusher	one who brushes
 brushstroke	a mark made by a brush
+brutalism	a style of architecture with massive, plain forms, often in bare concrete
+brutalist	in the style of architecture that uses massive, plain forms, often in bare concrete
 bryological	relating to the study of mosses
 bryologist	a scientist who studies mosses
 bryology	the study of mosses
 bub	a baby
+bubba	a baby; in the American South, a brother
 bubblegum	chewing gum that can be blown into bubbles
+bubby	a baby; a breast
 bucker	a horse that bucks
 bucketsful	BUCKETFUL: as much as a bucket holds
 buckteeth	BUCKTOOTH: front teeth that stick out
@@ -747,6 +818,7 @@ buddying	BUDDY: becoming friends
 budgeter	one who plans spending
 buffeter	one who strikes repeatedly
 builtin	forming part of the whole
+bulgogi	thin slices of marinated beef, grilled in the Korean way
 bullant	a large aggressive Australian ant
 bullcrap	nonsense
 bulleted	BULLET: marked with bullet points
@@ -765,21 +837,36 @@ burbs	suburbs
 bureaucratically	in a way typical of bureaucracy, with rigid rules and red tape
 bureaux	BUREAU: an office or a writing desk
 burkha	a long garment covering the whole body and face
+burkini	a swimsuit covering the whole body except the face, hands and feet
 burnisher	one who polishes by rubbing
 burnout	exhaustion from prolonged stress
 burpcloth	a cloth put over a shoulder when burping a baby
+burpee	an exercise that goes from a squat to a push-up to a jump
+burrata	a mozzarella with a creamy centre
 burrower	an animal that digs tunnels
 bushcraft	skills for surviving in the bush
 bushellings	BUSHELLING: mending or altering clothes
 bushfire	a fire in grass or forest
+bushie	someone who lives in the Australian bush
+bushier	BUSHY: growing thickly
+bushiest	BUSHY: growing thickly
+bushland	land covered in natural bush
 bushmaster	a large venomous snake of Central and South America
 bushranger	an outlaw living in the Australian bush
+bushwalk	a hike through the bush; to go on one
+bushwalker	someone who hikes through the bush
+bushwalking	hiking through the bush
 busied	BUSY: kept occupied
 buts	BUT: objections
 buttercream	a sweet icing of butter and sugar
 butterer	one who spreads butter
 butterflied	BUTTERFLY: cut and spread open flat
+butthead	a stupid person
+buttheads	BUTTHEAD: a stupid person
+butthole	the anus; an unpleasant person
+butthurt	resentful over something trivial
 buttoner	one who fastens buttons
+buttplug	a sex toy worn in the anus
 butyrate	a salt or ester of butyric acid
 buzzkill	something that spoils a mood
 buzzsaw	a circular power saw
@@ -789,6 +876,7 @@ byronic	brooding, romantic and moody
 bytecode	code produced for a virtual machine
 caballero	a Spanish gentleman
 cabbie	a taxi driver
+cabernet	a dry red wine, or the grape it is made from
 cablecast	broadcast by cable
 cablevision	television delivered by cable
 cacti	CACTUS: a prickly desert plant
@@ -796,7 +884,9 @@ caducei	CADUCEUS: a staff with two snakes wound round it
 caesurae	CAESURA: a pause in a line of verse
 cafetiere	a coffee pot with a plunger
 caffeinated	containing caffeine
+caipirinha	a Brazilian cocktail of cachaça, lime and sugar
 caique	a small eastern Mediterranean fishing boat
+cajon	a box-shaped drum the player sits on
 cal	calorie
 calcified	CALCIFY: turn hard with calcium deposits
 calculi	CALCULUS: a hard mass such as a kidney stone
@@ -820,12 +910,14 @@ campanili	CAMPANILE: a bell tower
 campanological	relating to bell-ringing
 campanologist	a person who rings bells as an art
 campanology	the art or study of bell-ringing
+campervan	a van fitted out for sleeping and cooking in
 can	be able to; also a metal container
 cancelation	the act of calling off
 canceler	one who calls something off
 cancellers	CANCELLER: one who calls something off
 candlelit	lit by candles
 candlewashed	bathed in candlelight
+cannabinoid	any of the active compounds found in cannabis
 canners	CANNER: people who preserve food in cans
 cannoli	Italian pastry tubes filled with sweet cream
 cannot	is unable to
@@ -836,7 +928,10 @@ canzoni	CANZONE: an Italian song or lyric poem
 caperer	one who leaps about playfully
 capita	CAPUT: a head; as in per capita, for each person
 caplet	a coated tablet shaped like a capsule
+capo	a clamp on a guitar's neck that raises its pitch; a Mafia boss
+capoeira	a Brazilian martial art that looks like dance
 capsicum	a sweet pepper or chilli, the hollow fruit of a pepper plant
+capuchin	a small American monkey with a cap of dark hair; a Franciscan friar
 caravel	a small fast sailing ship of the fifteenth century
 caraway	a plant of the carrot family whose aromatic seeds flavour bread and cheese
 carb	carbohydrate
@@ -858,9 +953,11 @@ cardstock	thick stiff paper
 caregiving	the work of looking after others
 carer	a person who looks after someone sick or old
 caresser	one who touches lovingly
+caretaking	looking after a place or person
 cargoes	CARGO: goods carried on a ship or plane
 caritas	Christian charity or love
 carjacker	one who seizes a vehicle by force
+carnitas	Mexican slow-cooked shredded pork
 carny	a worker at a travelling fair
 carotids	CAROTID: arteries in the neck supplying the head
 carpark	an area for parking vehicles
@@ -884,6 +981,7 @@ cashpoint	a cash machine
 cassation	the annulment of a legal decision
 casseroled	CASSEROLE: cooked slowly in a covered dish
 casseroling	CASSEROLE: cooking slowly in a covered dish
+cassoulet	a French stew of beans and meat
 castanet	a small pair of shells clicked together to make rhythm
 castellan	the governor of a castle
 castigator	one who criticises severely
@@ -908,6 +1006,8 @@ cavatina	a short simple song or melody
 caver	a person who explores caves
 cavillings	CAVILLING: petty objections
 cavitation	the forming of bubbles in a liquid
+cavoodle	a cross between a cavalier King Charles spaniel and a poodle
+cay	a small low island of sand or coral
 ceasefire	a halt in fighting
 ceca	CECUM: a pouch at the start of the large intestine
 celeb	a celebrity
@@ -930,6 +1030,7 @@ cetological	relating to the study of whales
 cetologist	a scientist who studies whales
 cetology	the study of whales
 ceviche	raw fish marinated in citrus juice
+chai	spiced milky tea
 chainsawed	CHAINSAW: cut with a power saw with a toothed chain
 chainsawing	CHAINSAW: cutting with a power saw with a toothed chain
 chakra	a centre of energy in the body in yoga
@@ -944,6 +1045,7 @@ chanticleer	a rooster
 chapbook	a small booklet of poems or tales
 characterful	having strong or interesting character
 charbroil	grill over charcoal
+chardonnay	a dry white wine, or the grape it is made from
 chargecard	a card for buying goods on credit
 chargesheet	a record of the charges against a person
 chargrill	grill over charcoal
@@ -960,6 +1062,7 @@ chav	a young person of a certain working-class style
 chavvy	in the style of a chav
 cheapo	cheap or inferior
 checkbox	a small box ticked on a computer form
+checkmark	a tick
 cheeper	a young bird that chirps
 cheesesteak	a sandwich of sliced steak and melted cheese
 chem	chemistry, as a school subject
@@ -970,6 +1073,7 @@ cherisher	one who holds something dear and cares for it
 cherrypick	select only the best or most desirable items
 cherubim	CHERUB: an angelic being, often shown as a winged child
 chested	having a chest of a stated kind
+chesterfield	a deep-buttoned leather sofa; a kind of overcoat
 chickened	CHICKEN: lose your nerve and back out
 chickening	CHICKEN: lose your nerve and back out
 chid	CHIDE: scold or rebuke
@@ -980,6 +1084,8 @@ chilies	CHILI: a hot-tasting pepper used in cooking
 chillax	calm down and relax
 chillest	CHILL: calm and relaxed
 chillout	a period of relaxing, or a place for it
+chimichanga	a deep-fried burrito
+chimichurri	an Argentinian sauce of parsley, garlic, oil and vinegar, served with meat
 chinstrap	a strap passing under the chin to hold a hat or helmet on
 chinwag	a friendly chat
 chippie	a carpenter
@@ -997,6 +1103,7 @@ chocoholic	a person addicted to chocolate
 chocolatey	tasting or looking like chocolate
 chocolatiers	CHOCOLATIER: a maker or seller of chocolates
 chocolaty	tasting or looking like chocolate
+chokehold	a grip around someone's neck that stops them breathing
 chomper	one that chews noisily
 chook	a chicken
 choppered	CHOPPER: travel by helicopter
@@ -1013,6 +1120,7 @@ chrysalides	CHRYSALIS: the pupa of a butterfly or moth
 chugalug	drink something in big gulps without stopping
 chunder	vomit
 chunter	mutter or grumble in a low voice
+chupacabra	a creature of Latin American legend that sucks the blood of goats
 churchwoman	a woman who is a church member or officer
 churchwomen	CHURCHWOMAN: a woman who is a church member or officer
 churchy	strongly devoted to or typical of the church
@@ -1021,6 +1129,7 @@ churro	a fried strip of dough, rolled in sugar
 chyron	a caption running across the bottom of a television screen
 ciabatta	an Italian bread with a chewy crumb and crisp crust
 cicadae	CICADA: a large insect that makes a loud shrill sound
+cig	a cigarette
 ciggie	a cigarette
 ciggy	a cigarette
 cilia	CILIUM: a tiny hairlike structure on a cell
@@ -1029,6 +1138,7 @@ cindered	CINDER: burn to ash
 cindering	CINDER: burn to ash
 cindery	full of or like cinders
 cinematographic	relating to filming and the art of motion pictures
+cinephile	a lover of cinema
 cinnamony	tasting or smelling of cinnamon
 circa	approximately, used with dates
 circler	one that moves in or forms a circle
@@ -1040,6 +1150,7 @@ ciscoes	CISCO: a North American freshwater whitefish
 cisgender	having a gender identity that matches the sex recorded at birth
 cissies	CISSY: a timid or weak person
 citronella	a fragrant oil used in candles to repel insects
+citrusy	tasting or smelling of citrus
 clacker	something that makes a sharp clicking sound
 clafoutis	a French baked dessert of fruit in a thick batter
 claimer	one who makes a claim
@@ -1089,6 +1200,7 @@ clubland	the area of a city full of nightclubs
 clubman	a man who belongs to clubs
 clumpy	forming lumps or heavy in tread
 clunker	an old, worn-out car or machine
+clusterfuck	a hopelessly bungled situation
 coachload	the number of people a coach can carry
 coaler	a ship or worker that carries coal
 coalmine	an underground site where coal is dug out
@@ -1100,9 +1212,13 @@ coauthoring	COAUTHOR: write something jointly with another
 cob	the core of a corn plant on which the kernels grow
 coccyges	COCCYX: the small bone at the base of the spine
 cochleae	COCHLEA: the spiral part of the inner ear
+cockapoo	a cross between a cocker spaniel and a poodle
+cockblock	get in the way of someone's sexual advances
 cockies	COCKY: an Australian farmer, or a cockatoo
 cockily	in an arrogant, overconfident way
+cockwomble	a foolish or obnoxious person
 codebase	all the source code of a program or project
+codec	a program that compresses and decompresses audio or video
 codename	a secret name used in place of a real one
 codependency	an unhealthy reliance on another person's needs
 codependent	relying unhealthily on another person's needs
@@ -1151,6 +1267,7 @@ commendatory	expressing praise
 commenter	one who makes remarks or comments
 commode	a chair with a chamber pot hidden in its seat; also an ornate chest of drawers
 commodification	turning something into a thing to be bought and sold
+commodify	turn into something to be bought and sold
 communitarian	favouring community needs over individual ones
 comorbidity	the presence of two or more illnesses at once
 compactor	a machine that presses material into a smaller space
@@ -1169,6 +1286,7 @@ complimenter	one who praises another
 compo	workers' compensation payments
 composited	COMPOSITE: made up of several parts
 compositing	COMPOSITE: combine several images or parts into one
+compostable	able to be made into compost
 compounders	COMPOUNDER: one who mixes or combines
 comprehensibly	in a way that can be understood
 compressive	tending to squeeze or press together
@@ -1202,6 +1320,7 @@ confounder	something that causes confusion
 confraternity	a brotherhood for a religious or charitable purpose
 confronter	one who faces up to another boldly
 confuser	something that makes things unclear
+congee	a rice porridge eaten in China and elsewhere in Asia
 congenitally	from birth
 congrats	congratulations
 congressionally	by or relating to a congress
@@ -1212,7 +1331,11 @@ conmen	CONMAN: a man who tricks people out of money
 conniver	one who schemes secretly
 conquistadores	CONQUISTADOR: a Spanish conqueror of the Americas
 consed	CONS: swindle
+consensually	with everyone's agreement
 consenter	one who agrees
+consequentialism	the view that acts are right or wrong according to their results
+consequentialist	someone who judges acts by their results
+conservatorium	a school of music
 conservatorship	legal control of the affairs of a person unable to manage them
 consolidator	one who combines things into one
 consortia	CONSORTIUM: a group of companies or bodies working together
@@ -1243,6 +1366,7 @@ cooers	COOER: one that makes soft murmuring sounds
 cooktop	a flat surface with burners for cooking
 coolabah	a eucalyptus tree growing near inland waterways
 coolbox	a portable insulated box for keeping food cold
+cooldown	gentle exercise after a hard session; a wait before something can be used again
 coolibah	a eucalyptus tree growing near inland waterways
 cooped	COOP: confine in a small space
 cooperage	the craft of making barrels
@@ -1263,6 +1387,7 @@ cordoned	CORDON: seal off with a barrier
 cordoning	CORDON: seal off with a barrier
 corella	a small white Australian cockatoo
 cornball	corny or sentimental
+cornflake	a toasted flake of maize, eaten for breakfast
 cornflakes	a breakfast cereal of toasted maize flakes
 corniche	a road along a cliff or coast
 cornrow	a braid of hair close against the scalp
@@ -1291,6 +1416,7 @@ could	COULD: past tense of can, or expressing possibility
 coulis	a thin sauce of puréed fruit or vegetables
 councilor	a member of a council
 countably	in a way that can be counted
+countercultural	opposed to the values of mainstream society
 counterfactuals	statements about what would have happened if things had been different
 countersank	COUNTERSINK: cut a recess so a screw sits flush
 countersunk	COUNTERSINK: cut a recess so a screw sits flush
@@ -1301,17 +1427,21 @@ courseware	software used for teaching
 courter	one who woos
 coverup	an effort to hide a wrongdoing
 coveter	one who greatly desires what belongs to another
+covid	the disease caused by a coronavirus first found in 2019
 cowerer	one who shrinks back in fear
 coworker	a person you work with
+coworking	sharing an office with people who work for others
 cowpat	a flat lump of cow dung
 cozener	a cheat
 cozied	COZY: make comfortable and warm
 cozying	COZY: make comfortable and warm
 cozzie	a swimming costume
+crabapple	a small sour apple used for jelly
 crabbily	in a bad-tempered way
 crackhead	a person addicted to crack cocaine
 crackhouse	a place where crack cocaine is sold or used
 crackup	a mental or physical breakdown
+crafter	someone who makes things by hand
 craftspeople	CRAFTSPERSON: a skilled maker of handmade goods
 craftsperson	a skilled maker of handmade goods
 craftswoman	a woman skilled at a craft
@@ -1338,16 +1468,20 @@ creatives	CREATIVE: a person who works in a creative field
 credentialed	CREDENTIAL: officially qualified
 credentialing	CREDENTIAL: give official qualifications
 creepily	in a way that gives you the shivers
+creepypasta	a horror story passed around the internet
 crematoria	CREMATORIUM: a place where bodies are burned
 creme	cream
 crescendi	CRESCENDO: a gradual increase in loudness
 crewcut	a very short haircut
 crewel	a loosely twisted wool used for embroidery
+crewmate	another member of the same crew
 crewneck	a close-fitting round neckline
 cried	CRY: weep, or shout
 crikey	an exclamation of surprise
 crimplene	a crease-resistant synthetic fabric
 cringeworthy	so awkward or embarrassing that it makes you wince
+cringey	causing embarrassment
+cringy	causing embarrassment
 cripes	an exclamation of surprise
 crippleware	software with features disabled until it is paid for
 crises	CRISIS: a time of great danger or difficulty
@@ -1358,9 +1492,12 @@ croc	a crocodile
 crocheter	one who makes fabric by looping thread with a hook
 croci	CROCUS: a small spring-flowering plant
 crofting	farming a small rented plot in Scotland
+cronut	a pastry that crosses a croissant with a doughnut
 cropland	land used for growing crops
 crosschecked	CROSSCHECK: verify by a different method
 crosschecking	CROSSCHECK: verify by a different method
+crosshair	one of the fine crossed lines in a gunsight
+crosshairs	the fine crossed lines in a gunsight
 crowdfund	raise money from many people online
 crowdsource	get work, ideas or money from a large number of people, usually online
 crowsnest	a lookout platform high on a ship's mast
@@ -1380,6 +1517,7 @@ cryobiological	relating to life at very low temperatures
 cryobiologist	a scientist who studies life at very low temperatures
 cryogenically	by means of very low temperatures
 cryology	the study of ice and snow
+cryptid	an animal whose existence is claimed but unproven, such as the yeti
 crypto	short for cryptocurrency
 cryptocurrency	digital money secured by cryptography
 cryptozoological	relating to the study of unproven animals
@@ -1397,6 +1535,7 @@ culpa	fault or blame
 cultish	like a cult
 cultishly	in a way that resembles a cult
 cultishness	the quality of being like a cult
+cumbia	a Latin American dance and music, first from Colombia
 cumuli	CUMULUS: a puffy, heaped cloud
 cumulonimbi	CUMULONIMBUS: a towering storm cloud
 cupolaed	having a small dome on a roof
@@ -1417,12 +1556,15 @@ curvacious	CURVACEOUS: having a shapely, curved figure
 curveball	an unexpected difficulty
 cusser	one who swears
 cussword	a swear word
+customisable	able to be altered to suit the user
 customisation	the act of changing something to suit a need
+customizable	able to be altered to suit the user
 customization	the act of changing something to suit a need
 cutesy	annoyingly sweet or twee
 cutie	an attractive or endearing person
 cutup	a person who clowns around
 cutwater	the front edge of a ship's bow
+cuz	because
 cyanobacterium	a blue-green organism that makes food by photosynthesis
 cyber	to do with computers and the internet
 cyberattack	an attempt to damage or break into a computer system
@@ -1432,6 +1574,7 @@ cybersecurity	the protection of computers and networks from attack
 cybersquatter	a person who registers web names to sell later at profit
 cybersquatting	registering web addresses to sell them later at profit
 cyberstalking	persistent online harassment of a person
+cycleway	a path for bicycles
 cyclically	in repeating cycles
 cyclosporine	a drug that suppresses the immune system
 cytopathology	the study of disease through changes in cells
@@ -1446,6 +1589,7 @@ dagoes	DAGO: an offensive term for a person of Italian, Spanish or Portuguese de
 daguerreotyped	DAGUERREOTYPE: photograph with an early metal-plate process
 daguerreotyping	DAGUERREOTYPE: photograph with an early metal-plate process
 daifuku	a Japanese sweet of soft rice cake with a sweet filling
+daimyo	a great lord in feudal Japan
 dallied	DALLY: waste time or linger
 damasked	DAMASK: woven or decorated with a rich pattern
 damasking	DAMASK: weave or decorate with a rich pattern
@@ -1453,15 +1597,19 @@ dammit	an exclamation of anger
 damndest	DAMNEDEST: utmost
 damners	DAMNER: one who condemns
 dancefloor	an area for dancing
+dancehall	a hall for dancing; a style of Jamaican music
 dandruffy	having flakes of dead skin on the scalp
 dang	a mild expression of annoyance
+dangly	hanging loosely
 danio	a small striped freshwater fish kept in aquariums
 daresay	think it likely
 darkener	something that makes darker
 darkie	an offensive term for a dark-skinned person
 darkle	grow dark or gloomy
 darklings	DARKLING: in the dark
+dashcam	a camera on a car's dashboard that films the road
 dasher	one that rushes
+dashi	a Japanese stock made from kelp and dried fish
 databank	a large store of data
 dataset	a collection of related data
 datatype	a kind of data a computer language treats in a particular way
@@ -1474,6 +1622,7 @@ dazzler	one who or that which dazzles
 deadener	something that reduces sound or feeling
 deadheaded	DEADHEAD: remove withered flowers from a plant
 deadheading	DEADHEAD: remove withered flowers from a plant
+deadlift	lift a weight from the floor to hip height; the lift itself
 deadlily	in a deadly way
 deadlocking	DEADLOCK: bring to a standstill
 deadnettle	a plant like a nettle but without a sting
@@ -1483,6 +1632,10 @@ deadweight	a heavy load that does not help
 dealbreaker	a factor that makes an agreement impossible
 deaves	DEAVE: deafen
 debunker	one who exposes false claims
+decarbonisation	the reduction of carbon emissions
+decarbonise	reduce the carbon emissions of
+decarbonization	the reduction of carbon emissions
+decarbonize	reduce the carbon emissions of
 decathlete	an athlete who competes in ten events
 decennial	happening every ten years
 decidability	the property of being settled as true or false by a fixed procedure
@@ -1526,6 +1679,7 @@ deformer	one that spoils the shape of something
 defrag	rearrange computer files to speed up a disk
 defragment	rearrange computer files to speed up a disk
 defrayer	one who pays costs
+defund	stop paying for
 degradable	able to break down chemically
 degu	a small burrowing rodent from Chile
 dehumidified	DEHUMIDIFY: remove moisture from the air
@@ -1540,6 +1694,7 @@ deliminator	a character that marks the boundary of data
 delimiter	a character that marks the boundary of data
 delint	remove lint
 deliria	DELIRIUM: a confused state of mind
+delist	remove from a list, especially of shares or products
 delphinia	DELPHINIUM: a tall garden flower with spikes of blue flowers
 deltaic	relating to the land at a river's mouth
 deltiologist	a collector of postcards
@@ -1629,6 +1784,8 @@ dibbler	a pointed tool for making holes in soil
 dichroic	showing two colours depending on the angle
 dicier	DICEY: risky
 diciest	DICEY: risky
+dickwad	a contemptible person
+dickweed	a contemptible person
 dicta	DICTUM: a formal statement
 diddums	a mocking expression of sympathy
 didgeridoo	a long wooden Aboriginal wind instrument
@@ -1653,13 +1810,16 @@ dimensionally	in terms of size or measurement
 diminuendoes	DIMINUENDO: a gradual decrease in loudness
 dinar	the currency unit of several countries, such as Kuwait, Iraq, Jordan and Serbia
 dingoes	DINGO: a wild Australian dog
+dingus	a foolish person; a thing whose name is forgotten
 dink	a ride on the handlebars or crossbar of someone's bicycle (Australian); also a soft, dropping shot
 dinker	a double-seat ride on a bicycle
 dinkum	genuine
 dinnered	DINNER: have dinner
 dinnering	DINNER: having dinner
+diplodocus	a huge plant-eating dinosaur with a long neck and tail
 diplomata	DIPLOMA: a certificate of a course completed
 dippy	silly or scatterbrained
+dipshit	a stupid or contemptible person
 dipso	a heavy drinker
 directorial	relating to directing
 dirgeful	sorrowful and mournful
@@ -1735,10 +1895,13 @@ domaine	a wine-producing estate, especially in France
 dominator	one who rules over others
 dominatrices	DOMINATRIX: a woman who takes the controlling role in sex play
 doming	DOME: covering with a rounded roof
+doner	spiced meat cooked on a turning spit and served in bread
 dongas	DONGA: a dry gully
+doobie	a cannabis cigarette
 doodah	a thing whose name is forgotten
 doodler	one who scribbles absentmindedly
 doolally	crazy
+doomer	someone convinced that disaster is coming
 doomsayer	one who predicts disaster
 doomscroll	keep scrolling through bad news online
 doona	a quilt used as a bed cover
@@ -1752,10 +1915,13 @@ dotcom	a company that does business on the internet
 doth	DO: an old form meaning 'does'
 doubletalk	deliberately confusing speech
 doublewide	a large mobile home
+douchebag	an obnoxious person
+douchey	obnoxious
 doughty	brave and determined
 dovecot	a shelter for pigeons
 doweled	DOWEL: fastened with pegs
 downlighter	a light fitting recessed in a ceiling
+downlink	a signal sent down from a satellite
 downloadable	able to be copied from the internet
 downpayment	a first payment made when buying something
 downpipe	a pipe carrying rainwater from a roof
@@ -1781,6 +1947,7 @@ draftswomen	DRAFTSWOMAN: a woman who draws plans
 dragster	a car built for short, fast straight-line races
 drainer	a rack for draining dishes
 dram	a small drink of spirits, especially whisky
+dramedy	a show that mixes drama and comedy
 drat	a mild exclamation of annoyance
 draughtboard	a chequered board for playing draughts
 draughtily	in a way that lets in cold air
@@ -1788,7 +1955,10 @@ draughtsmanship	skill in drawing
 draughtswoman	a woman who draws plans
 draughtswomen	DRAUGHTSWOMAN: a woman who draws plans
 draugr	a restless undead corpse in Norse legend
+dreadlock	one of many long, rope-like locks of hair
+dreads	dreadlocks; also DREAD: fear greatly
 dreamboat	an extremely attractive person
+dreamtime	in Aboriginal belief, the time when the ancestors made the world
 dreidel	a four-sided spinning top used at Hanukkah
 drencher	a heavy downpour
 dribbly	tending to drip or dribble
@@ -1816,7 +1986,9 @@ druggie	a drug user
 druggy	a drug user
 druidic	relating to ancient Celtic priests
 drumroll	a rapid series of drum beats
+dubstep	electronic dance music with heavy bass and broken rhythms
 ducker	one who ducks
+duckie	a duck, especially a toy one; dear
 duckier	DUCKY: very nice
 duckiest	DUCKY: very nice
 ducting	a system of pipes for air
@@ -1830,7 +2002,12 @@ duffing	DUFF: hit badly
 dugite	a venomous Australian snake
 duh	an exclamation used when something is obvious
 duiker	a small African antelope
+dukkah	an Egyptian mix of crushed nuts, seeds and spices
 dulness	dullness
+dumbass	a stupid person
+dumbed	DUMB: make simpler or less intelligent, with "down"
+dumbing	DUMB: make simpler or less intelligent, with "down"
+dumbs	DUMB: make simpler or less intelligent, with "down"
 dumfound	astonish
 dunderheaded	stupid
 dungeoned	DUNGEON: shut in a dark underground cell
@@ -1847,6 +2024,7 @@ dustily	in a dusty manner
 dustings	DUSTING: a light covering of powder
 dustsheet	a cloth that protects furniture from dust
 dux	the top student in a class or school
+dwarven	of dwarves
 dwarves	DWARF: a very small person or creature
 dwelt	DWELL: live in a place
 dystonia	a disorder of involuntary muscle contractions
@@ -1859,6 +2037,7 @@ earthward	toward the earth
 earworm	a catchy tune that repeats in the mind
 easting	distance travelled east
 eave	the overhanging lower edge of a roof
+ebike	a bicycle with an electric motor
 ebook	a book published in digital form, to be read on a screen
 ecclesia	an assembly of citizens in ancient Athens, or a church
 ecclesial	relating to a church
@@ -1868,12 +2047,15 @@ echoer	one who echoes
 eclectically	in a way that draws on many different sources or styles
 eclectus	a large parrot from the Pacific region, the sexes differing in colour
 eclipser	something that eclipses another
+ecocide	the destruction of the natural environment
+ecommerce	buying and selling over the internet
 ecotourist	a tourist who visits natural places in an environmentally friendly way
 ectoplasmic	relating to ectoplasm, the substance said to come from a spirit medium
 ecumenically	in a way that promotes unity among Christian churches
 edamame	young soybeans boiled or steamed in the pod
 edaphology	the study of soil and its effect on living things
 eddied	EDDY: move in a circling current
+edgelord	someone who tries to shock people online
 edgily	in a nervous or tense way
 editable	able to be edited
 educable	able to be taught
@@ -1910,6 +2092,7 @@ elegiacs	ELEGIAC: verse written in elegiac metre
 elevenses	a light snack in mid-morning
 elliptically	in an oval way, or in a deliberately vague way
 else	otherwise, or in addition
+elven	of elves
 email	a message sent electronically from one computer user to another
 embarcadero	a waterfront landing place or quay
 embolisation	the blocking of a blood vessel, sometimes done deliberately to treat disease
@@ -1952,6 +2135,7 @@ enroute	on the way
 enshrinement	the act of preserving something as sacred or protected
 ensnarement	the act of trapping, or the state of being trapped
 ensnarer	one who traps
+ensuite	a bathroom joined to a bedroom
 entailment	something that follows logically from something else
 entrainment	the carrying along of one thing by another, or the synchronising of rhythms
 entrepreneurship	the activity of starting and running businesses
@@ -1984,6 +2168,7 @@ esky	a portable insulated box for keeping food and drink cold
 esophagi	ESOPHAGUS: the tube from the throat to the stomach
 esoterically	in a way understood only by a few
 espied	ESPY: catch sight of
+esport	a video game played as a competitive sport
 esquivalience	the deliberate dodging of your official duties; a fake word, planted in a dictionary to catch anyone copying it
 essentialism	the view that things have fixed, essential natures
 essentialist	someone who holds that things have fixed, essential natures
@@ -2069,6 +2254,7 @@ extorter	one who obtains something by threats
 extractive	involving the removal of resources from the ground
 extranet	a private network shared with outside partners
 extravehicular	outside a spacecraft
+extraversion	the tendency to be outgoing
 extravert	an outgoing, sociable person
 extrinsically	from outside, not as an inherent part
 extrovert	an outgoing, sociable person
@@ -2081,11 +2267,14 @@ eyeteeth	EYETOOTH: an upper canine tooth
 eyewear	glasses and similar items worn over the eyes
 facecloth	a small cloth for washing the face
 facedown	with the face downward
+facemask	a covering for the face, worn for protection
+faceoff	a confrontation; the start of play in ice hockey
 facepalm	the gesture of putting a hand to the face in dismay
 faceting	the cutting of small flat faces on a gem
 facies	the overall look of a rock, or of a patient's face, that marks its kind
 factional	relating to a faction
 factionalism	division into rival groups
+factsheet	a page of information on a subject
 fader	a control that gradually raises or lowers volume
 faff	waste time on trivial matters
 fah	the fourth note of the scale
@@ -2099,29 +2288,35 @@ fallowing	FALLOW: leave land unplanted for a season
 falsifiability	the property of being open to disproof by evidence
 falsified	FALSIFY: alter in order to deceive
 falterer	one who hesitates or stumbles
+fanart	pictures by fans of the characters they love
+fanbase	all the fans of a performer, team or show
 fanboy	an obsessive male fan
 fanciable	attractive
 fancily	in an elaborate way
 fandangoes	FANDANGO: a lively Spanish dance
 fanfic	stories written by fans about existing characters
 fanfiction	stories written by fans using the characters or world of someone else's work
+fangirl	a female fan, especially an obsessive one; to behave like one
 fanglike	resembling a fang
 fanny	the vagina, in British and Australian use; the buttocks, in American
 fanzine	an amateur magazine written by fans
 faradise	stimulate muscles with electric current
 faradize	stimulate muscles with electric current
+farmworker	someone who works on a farm
 farragoes	FARRAGO: a confused mixture
 fascinator	a decorative headpiece
 fashioner	one who makes or shapes something
 fashionista	a devoted follower of fashion
 fastback	a car with a roof sloping smoothly to the rear
 fatalistically	in a way that accepts events as fixed
+fatass	a fat person
 fatsoes	FATSO: a fat person
 fattener	one who or that which fattens
 faultline	a line along which rock layers have broken
 faunae	FAUNA: the animals of a region
 faunal	relating to the animals of a region
 fave	favourite
+favela	a Brazilian shanty town
 favorer	one who favours
 favourer	one who favours
 feaster	one who feasts
@@ -2141,10 +2336,13 @@ ferruginous	containing iron, or rust-coloured
 fest	a gathering or festival
 feta	a white, crumbly, salty Greek cheese
 fetcher	one who fetches
+fetishise	make a fetish of
 fetishistic	relating to a fetish
 fetishistically	in a way relating to a fetish
 fezzes	FEZ: a red felt hat shaped like a flat-topped cone
 fiascoes	FIASCO: a complete failure
+fibro	building board made from cement and fibre, common in old Australian houses
+fibromyalgia	a condition causing pain and tiredness throughout the body
 fibrotic	relating to an excess of fibrous tissue
 fibulae	FIBULA: the outer bone of the lower leg
 fiche	a sheet of microfilm
@@ -2171,11 +2369,13 @@ finessing	FINESSE: handle with subtle skill
 finfish	a fish, as distinct from shellfish
 finito	finished
 finny	having fins
+fintech	technology used in banking and finance
 firebird	a fiery bird of Slavic folklore with glowing plumage
 firefight	an exchange of gunfire
 firelit	lit by a fire
 firescreen	a screen placed in front of a fireplace
 firetruck	a fire engine
+firie	a firefighter
 fiscals	FISCAL: a public prosecutor, as in Scotland
 fishcake	a fried cake of fish and potato
 fishfinger	a breaded finger-shaped piece of fish
@@ -2196,6 +2396,7 @@ flanged	having a projecting rim
 flanneled	FLANNEL: talk evasively; also wash with a flannel
 flannelet	a soft cotton fabric with a brushed surface
 flanneling	FLANNEL: talk evasively; also wash with a flannel
+flappy	loose and tending to flap
 flareup	a sudden outbreak
 flashmob	a crowd that gathers suddenly for a brief performance
 flatfeet	FLATFOOT: a condition of fallen arches in the foot
@@ -2209,6 +2410,7 @@ flaunter	one who shows off
 flayer	one who strips off skin
 fleabitten	bitten by fleas, or shabby
 fleshpot	a place of sensual indulgence
+fleuron	a flower-shaped ornament used in printing
 flexitime	a system of flexible working hours
 flextime	a system of flexible working hours
 flickery	unsteady and flickering
@@ -2221,6 +2423,8 @@ flirter	one who flirts
 flirty	playfully suggestive
 flooder	one who or that which floods
 floodwater	water from a flood
+floof	a very fluffy animal; fluffiness
+floofy	very fluffy
 floorwax	a polish for floors
 florae	FLORA: the plants of a region
 florescent	in bloom; flowering
@@ -2286,8 +2490,10 @@ forgone	FORGO: do without
 forkful	as much as a fork holds
 formalist	one who values form over content
 formate	a salt of formic acid
-forme	type locked in a frame ready for printing
+forme	type locked up in its frame, ready for printing
+formed	FORM: give shape to, or take shape
 formfitting	fitting closely to the body
+forming	FORM: give shape to, or take shape
 formulae	FORMULA: a set of symbols or a fixed method for doing something
 formwork	a temporary mould into which concrete is poured
 forsaken	FORSAKE: abandon
@@ -2308,6 +2514,7 @@ found	FIND: come upon or discover
 foundational	basic
 fourposter	a bed with four tall posts
 foxfire	the glow of rotting wood
+frabjous	wonderful, in Lewis Carroll's word
 frack	extract gas by fracturing rock with pressurised fluid
 fractionally	by a very small amount
 frag	kill a player in a video game
@@ -2315,11 +2522,15 @@ franchisee	the holder of a franchise
 franchiser	a company that grants franchises
 franchisor	a company that grants franchises
 francophone	French-speaking
+frangipani	a tropical tree with sweet-scented flowers
+frappuccino	a blended iced coffee drink
 fratricidal	relating to the killing of a brother or fellow countryman
 fraudster	a person who commits fraud
+freakout	an attack of panic or anger
 freckly	marked with freckles
 freebase	purify cocaine so that it can be smoked
 freeboard	the height of a ship's side above the water
+freediving	diving deep on a single breath
 freefone	a phone number that is free to call
 freeform	not following a set pattern
 freephone	a phone number that is free to call
@@ -2330,8 +2541,10 @@ freshie	a freshwater crocodile
 friarbird	an Australian honeyeater with a bare head
 friended	FRIEND: add as a connection on social media
 friending	FRIEND: add as a connection on social media
+friendzone	the position of being seen only as a friend by someone you want; to put someone there
 frigatebird	a large tropical seabird with a forked tail
 frigging	a mild swear word used for emphasis
+frisket	the frame that holds the paper in place on a hand press
 fritterer	one who wastes time or money
 fritz	on the fritz: broken or not working properly
 fro	away
@@ -2355,8 +2568,15 @@ frowner	one who frowns
 frowsily	in an untidy, stale-smelling way
 frowst	a stuffy, stale atmosphere indoors
 frowzily	in an untidy, stale-smelling way
+froyo	frozen yoghurt
 fructified	FRUCTIFY: bear fruit
 fruitbat	a bat that eats fruit
+fuckboy	a man who treats the people he sleeps with badly
+fuckery	foolish or unfair behaviour
+fuckface	a contemptible person
+fuckup	a bad mistake; someone who keeps making them
+fuckwad	a contemptible person
+fuckwit	a stupid person
 fuhrer	a leader
 fulcra	FULCRUM: the pivot point of a lever
 fulness	FULLNESS: the state of being full
@@ -2370,7 +2590,9 @@ funereally	in a gloomy manner
 funhouse	an amusement building with trick attractions
 funnyman	a comedian
 funnymen	FUNNYMAN: a comedian
+furball	a ball of fur coughed up by a cat; a furry pet
 furphy	a rumour or false story
+fusilli	pasta in short spirals
 fussbudget	a person who fusses over trivia
 fustily	in a stale, musty way
 futurological	relating to the study of the future
@@ -2383,9 +2605,11 @@ fuzzily	in a blurry way
 fuzzing	FUZZ: make or become fuzzy; also test software with random input
 gabbers	GABBER: a chatterer
 gabbler	one who talks fast and unclearly
+gacha	a video game system in which players pay for random prizes
 gadwall	a grey dabbling duck
 gaffed	GAFF: hook a fish with a pole
 gaffing	GAFF: hook a fish with a pole
+gaijin	in Japan, a foreigner
 gainsaid	GAINSAY: deny or contradict
 gainsayer	one who denies or contradicts
 galah	a pink and grey Australian cockatoo, or a fool
@@ -2397,6 +2621,7 @@ gamepad	a handheld controller for video games
 gameplay	the way a game is played
 gamers	GAMER: a person who plays video games
 gamester	a gambler
+gamification	the use of points and prizes to make a task feel like a game
 ganache	a rich mixture of chocolate and cream
 gangbusters	with great energy or success, as in going like gangbusters
 ganglia	GANGLION: a cluster of nerve cells
@@ -2416,6 +2641,7 @@ gastroenterological	relating to the stomach and intestines
 gastropub	a pub serving high-quality food
 gateaux	GATEAU: a rich cake
 gatecrash	attend a party uninvited
+gatekeeping	controlling who gets access to something
 gauzed	covered or veiled with gauze
 gauzily	in a gauzy, filmy way
 gawd	an exclamation, God
@@ -2440,6 +2666,8 @@ gemological	relating to the study of gems
 gemologist	a person who studies gems
 gemology	the study of gemstones
 gendered	marked by or relating to gender
+genderfluid	having a gender that changes over time
+genderqueer	having a gender outside male and female
 genera	GENUS: a group of related species
 geneses	GENESIS: the origin of something
 genii	GENIUS: an attendant spirit of a person or place
@@ -2456,6 +2684,7 @@ geoengineering	large-scale deliberate alteration of the Earth's climate
 geomagnetic	relating to the Earth's magnetism
 geomorphologist	a scientist who studies landforms
 geotag	attach the location where it was made to a photo or post; such a tag
+gerbera	a large, brightly coloured daisy
 gesundheit	said after someone sneezes
 getout	a way of escaping a commitment or difficulty
 gharial	a long-snouted crocodile-like reptile of India
@@ -2520,25 +2749,32 @@ gloppy	thick and sticky
 gloried	GLORY: rejoice proudly
 glossator	a medieval scholar who wrote commentaries on texts
 glottides	GLOTTIS: the opening between the vocal cords
+glovebox	a small compartment in a car's dashboard
 gloving	GLOVE: put a glove on
 gluconeogenesis	the making of glucose in the body from non-carbohydrates
 gluier	GLUEY: sticky
 gluiest	GLUEY: sticky
 glutathione	an antioxidant molecule found in cells
 glutei	GLUTEUS: a buttock muscle
+glutes	the muscles of the buttocks
 glyphic	relating to carved symbols
 gnasher	a tooth
 gnawn	GNAW: bite at repeatedly
 goalkeeping	the job of defending the goal
+goalkicker	a player who kicks goals
 goalscorer	a player who scores goals
+goaltending	playing in goal, as in ice hockey
 goanna	a large Australian lizard
 gobbledegook	confusing jargon or nonsense
 gobby	loud-mouthed
+gobshite	a stupid person who talks too much
 gobstopper	a large hard round sweet
+gochujang	a thick Korean chilli paste
 godawful	extremely bad
 godchildren	GODCHILD: a child one sponsors at baptism
 goddamed	GODDAMN: damned
 goddammit	an exclamation of anger
+godhead	the state of being a god; God
 godhood	the state of being a god
 goggas	GOGGA: an insect or creepy-crawly
 goldbricker	a person who avoids work
@@ -2552,6 +2788,7 @@ goodo	all right
 goofily	in a silly way
 gooier	GOOEY: sticky and soft
 gooiest	GOOEY: sticky and soft
+goopy	thick and sticky
 goosepimples	GOOSEPIMPLE: a small bump on the skin from cold or fear
 gorily	in a bloody way
 gorp	trail mix
@@ -2565,32 +2802,42 @@ gradebook	a teacher's record of students' marks
 gradualism	the belief in slow change
 graduand	a person about to receive a degree
 grafter	a hard worker
+grampus	a killer whale, or a large blunt-nosed dolphin
 grandaddy	grandfather
+grandbaby	a young grandchild
 grandchildren	GRANDCHILD: a child of your son or daughter
 grandfathered	GRANDFATHER: exempt from new rules
 grandfathering	GRANDFATHER: exempt from new rules
 grandkid	a child of your son or daughter
+granita	a coarse Italian water ice
+graphene	a sheet of carbon one atom thick
 graphological	relating to the analysis of handwriting
 grasper	one who grasps
 gratin	a dish topped with a browned crust of crumbs or cheese
 gravedigging	the digging of graves
 graveside	the area next to a grave
+gravesite	the place of a grave
 grayling	a silvery freshwater fish with a large dorsal fin
 grazer	an animal that feeds on grass
+grazier	a farmer who keeps cattle or sheep
 greenfield	undeveloped land
 greenfinch	an olive-green finch
 greenie	an environmentalist
 greenlight	approve
+greenlit	gave the go-ahead to
 greenstone	a green rock such as jade
 greenwash	mislead people about environmental credentials
 grep	search text for a pattern
+grevillea	an Australian shrub or tree with spidery flowers
 gribble	a small marine creature that bores into wood
 gridlocked	blocked by traffic
+grift	swindle people in small ways; the swindle itself
 griller	a device for grilling
 grimily	in a dirty way
 grinch	a killjoy
 griper	one who complains
 grippers	GRIPPER: something that grips
+grippy	giving a good grip
 gritters	GRITTER: a vehicle that spreads grit on roads
 grizzler	a whining person
 groggily	in a dazed, unsteady way
@@ -2623,6 +2870,7 @@ gulley	GULLY: a narrow channel cut by water
 gullibly	in an easily fooled way
 gumball	a ball of chewing gum
 gumboot	a waterproof rubber boot
+gumnut	the hard woody fruit of a gum tree
 gumshoed	GUMSHOE: move stealthily; work as a detective
 gumshoeing	GUMSHOE: move stealthily; work as a detective
 gumtree	a eucalyptus tree
@@ -2644,7 +2892,9 @@ guv	an informal address for a man in authority
 gymnasia	GYMNASIUM: a room equipped for exercise
 gynaecologic	relating to women's reproductive health
 gynaecomastia	enlargement of breast tissue in men
+gyoza	a Japanese fried dumpling
 gypsy	a Romani person (a word many consider offensive); also anyone who lives a wandering life
+habanero	a very hot small chilli
 habilitation	training to gain the skills for everyday life or work
 hackathon	an event where people write software together against the clock
 hackish	in the manner of a hack or a hacker
@@ -2657,6 +2907,7 @@ haemorrhaged	HAEMORRHAGE: bleed heavily
 haemorrhaging	HAEMORRHAGE: bleed heavily
 hagiological	relating to the lives of saints
 hah	an exclamation of surprise or triumph
+haha	used to represent laughter
 hairband	a band that holds hair back
 hairbreadth	a very small distance
 hairdrier	a device for drying hair with hot air
@@ -2665,17 +2916,22 @@ hairslide	a clip for holding hair in place
 hairspray	a spray for holding hair in place
 hairstyling	the shaping of hair
 hajjes	HAJJ: the Muslim pilgrimage to Mecca
+haka	a Maori ceremonial dance with chanting and stamping
+halfling	a small human-like creature in fantasy stories
 halfpence	HALFPENNY: a coin worth half a penny
+halfpipe	a U-shaped ramp for skateboarding or snowboarding
 halfwit	a stupid person
 halleluiah	an expression of praise to God
 hallmarked	HALLMARK: stamp a mark on gold or silver to certify its purity
 hallmarking	HALLMARK: stamp a mark on gold or silver to certify its purity
 hallo	a greeting
+halloumi	a firm, salty Cypriot cheese that can be grilled
 hallucinogenics	HALLUCINOGENIC: a drug that causes hallucinations
 halocline	a layer of water where salt content changes sharply
 haloed	HALO: surround with a ring of light
 haloes	HALO: a ring of light around a head or object
 haloing	HALO: surround with a ring of light
+haloumi	a firm, salty Cypriot cheese that can be grilled
 halva	a sweet made from ground sesame seeds
 hamantaschen	triangular filled pastries eaten at Purim
 hamartiology	the branch of theology that studies sin
@@ -2698,6 +2954,7 @@ harbormaster	an official in charge of a harbour
 harborside	the area next to a harbour
 harbourer	one who gives shelter
 harbourmaster	an official in charge of a harbour
+hardass	a tough, uncompromising person
 hardener	something that hardens
 hardhat	a protective helmet worn on building sites
 hardily	in a tough way
@@ -2705,6 +2962,7 @@ hardnose	a tough, shrewd and practical person
 hardnosed	tough, shrewd and practical
 hardpressed	under heavy pressure
 hardwired	built in permanently
+harissa	a hot North African chilli paste
 harmer	one who harms
 harnesser	one who harnesses
 harrower	one who distresses
@@ -2726,15 +2984,20 @@ hazings	HAZING: a harassing initiation ritual
 he	the male person or animal already mentioned
 headbanger	a fan of heavy metal who shakes the head to the music
 headbanging	shaking the head violently to music
+headcanon	a fan's own belief about a story that the story never confirms
 headcase	a mad or reckless person
 headhunt	recruit people for senior jobs
 headscarves	HEADSCARF: a scarf worn over the head
+headshot	a photograph of someone's face; a shot that hits the head
+headspace	a person's state of mind; the empty space at the top of a container
 headteacher	the principal of a school
+headwear	hats and other coverings for the head
 healthfully	in a healthy way
 hearted	having a given kind of heart
 hearthside	the area next to a fireplace
 hearties	HEARTY: a boisterous cheerful person
 heartsore	sad and grieving
+heartstring	a deep feeling, as if a cord of the heart
 heartworm	a parasitic worm that infects the hearts of dogs
 heatproof	able to withstand heat
 heatwave	a spell of unusually hot weather
@@ -2754,6 +3017,8 @@ helipad	a landing pad for helicopters
 hellacious	extremely bad or intense
 hellbent	determined at all costs
 hellborn	born in hell
+hellbox	a printer's box for broken type
+hellhound	a demonic dog
 hellraiser	a person who behaves wildly
 helluva	a great deal of
 helminthological	relating to the study of parasitic worms
@@ -2779,6 +3044,8 @@ heroes	HERO: a person admired for courage or achievements
 herpetological	relating to the study of reptiles and amphibians
 herself	that female person, as the object or for emphasis
 hetero	heterosexual
+heteronormative	treating heterosexuality as the only normal way to be
+heteronormativity	the treating of heterosexuality as the only normal way to be
 heuristically	by rules of thumb, or by trial and error
 hexadecimals	HEXADECIMAL: a number system with base sixteen
 hexagrammic	relating to a hexagram
@@ -2788,6 +3055,7 @@ hickish	unsophisticated, like a country bumpkin
 hider	a person who hides something
 hierophant	a priest who explains sacred mysteries
 highers	HIGHER: a more advanced qualification
+highlife	a West African dance music
 highline	a rope or cable strung high up for crossing or carrying loads
 highpoint	the best or most memorable part
 highrise	a tall building with many floors
@@ -2801,6 +3069,7 @@ hiphuggers	HIPHUGGER: trousers that sit low on the hips
 hippopotami	HIPPOPOTAMUS: a large African river mammal with a huge mouth
 hiragana	a Japanese syllabic script
 his	belonging to him
+hissy	making a hissing sound; a tantrum
 histopathological	relating to the study of diseased tissue
 histopathologist	a doctor who examines diseased tissue
 histopathology	the study of diseased tissue under a microscope
@@ -2820,6 +3089,7 @@ hocus	trick or deceive
 hoedown	a lively country dance party
 hogtied	tied with hands and feet bound together
 hoick	pull or lift sharply
+hoisin	a thick, sweet Chinese sauce made from soya beans
 hokier	HOKY: more corny or contrived
 hokiest	HOKY: most corny or contrived
 holistically	in a way that treats something as a whole
@@ -2827,9 +3097,13 @@ holomorphic	of a complex function that is differentiable everywhere in its domai
 hols	holidays
 holstered	HOLSTER: put a gun into its case
 holstering	HOLSTER: put a gun into its case
+homebrewing	making beer at home
 homebuyer	a person buying a house
+homeownership	owning the home you live in
 homeport	the port where a ship is based
 homeschool	teach children at home instead of at school
+homeschooler	a child taught at home, or a parent who teaches one
+homestay	a stay in the home of a local family
 hometime	the end of the school day
 homewrecker	a person who breaks up a marriage or family
 homeys	HOMEY: cosy and comfortable
@@ -2889,6 +3163,7 @@ houmous	a Middle Eastern dip of mashed chickpeas
 houmus	a Middle Eastern dip of mashed chickpeas
 houseboy	a male domestic servant
 housebroke	HOUSEBREAK: trained a pet to live indoors
+housecat	a domestic cat
 housemistress	a woman in charge of a boarding house at a school
 houseproud	very careful about keeping a home tidy
 housesat	HOUSESIT: looked after someone's home while they were away
@@ -2905,6 +3180,7 @@ howzat	a cricket appeal to the umpire for a dismissal
 howzit	informal greeting asking how someone is
 huemul	a deer of the southern Andes
 huffer	a person who huffs
+huggable	inviting a hug
 huh	sound expressing surprise or asking for repetition
 huller	a machine or person that removes hulls from grain
 humaniser	something that makes things more humane
@@ -2944,15 +3220,18 @@ hydrophone	an underwater microphone
 hydropower	power obtained from moving water
 hydroquinone	a chemical used in photography and skin lightening
 hydrothermal	relating to hot water within the earth
+hygge	cosy contentment, in the Danish style
 hying	HIE: hurrying
 hyper	overexcited
 hyperbaric	at pressure higher than normal
 hyperbolae	HYPERBOLA: a curve formed by cutting a cone at a steep angle
 hypercritically	in an excessively critical way
 hypercube	a cube-like shape in four or more dimensions
+hyperdrive	in science fiction, an engine that goes faster than light
 hyperinflation	extremely rapid rise in prices
 hyperlinked	HYPERLINK: connected by a clickable link
 hyperlinking	HYPERLINK: connecting by a clickable link
+hyperlocal	to do with a very small area
 hyperplane	a flat surface one dimension lower than its surrounding space
 hypersonic	faster than five times the speed of sound
 hyperspace	space of more than three dimensions
@@ -2977,12 +3256,15 @@ ickle	little
 iconographic	relating to images and symbols in art
 iconological	relating to the interpretation of symbols in art
 iconologist	a person who studies symbols in art
+icypole	a frozen flavoured treat on a stick
 idealistically	in a way based on high ideals
 if	on the condition that
 ignorer	a person who ignores
+ikebana	the Japanese art of arranging flowers
 ilea	ILEUM: the last part of the small intestine
 illegals	ILLEGAL: people who are in a country unlawfully
 illiquid	not easily turned into cash
+illuminati	a secret group said to control the world
 illuminator	a person who decorates manuscripts with colour and gold
 illus	illustrations
 illusorily	in a way that is deceptive or unreal
@@ -3001,6 +3283,7 @@ immunopathological	relating to the immune system's part in disease
 immunopathologist	a specialist in the immune system's part in disease
 immunopathology	the study of the immune system's part in disease
 impacter	something that strikes with force
+impactful	having a strong effect
 impaler	a person who pierces with a sharp stake
 imparter	a person who passes on information
 impassible	unable to feel pain or emotion
@@ -3033,6 +3316,7 @@ incalculably	in a way too great to measure
 incant	recite as a magic spell
 incantatory	like a magic chant
 incapacitation	the state of being made unable to function
+incel	a man who blames women for his lack of a sexual partner
 incentivise	motivate with a reward
 incentivize	motivate with a reward
 incognitos	INCOGNITO: people travelling in disguise
@@ -3049,7 +3333,9 @@ incrementally	by small steps
 incremented	INCREMENT: increased by a small amount
 incrementing	INCREMENT: increasing by a small amount
 incubi	INCUBUS: a male demon thought to prey on sleeping women
+incunable	a book printed before 1501
 incunabula	books printed before 1501
+incunabulum	a book printed before 1501
 indefensibly	in a way that cannot be justified
 indefinably	in a way that cannot be described
 indemnified	INDEMNIFY: protected against loss or damage
@@ -3084,10 +3370,13 @@ inflatables	INFLATABLE: objects filled with air
 inflight	happening during a flight
 influencer	someone paid to promote things to their followers on social media
 infobahn	the information superhighway
+infographic	a chart or picture that explains information
 infrastructural	relating to basic facilities and systems
 infringer	a person who breaks a law or right
 infuser	a device for steeping herbs or tea in hot water
 inimically	in an unfriendly or harmful way
+injectable	able to be injected; a drug or cosmetic given this way
+injectables	INJECTABLE: a drug or cosmetic given by injection
 injunctive	relating to a court order
 inker	a person who applies ink
 inlayer	a person who sets decorative pieces into a surface
@@ -3129,6 +3418,7 @@ intendant	an official who manages a district or institution
 intendeds	INTENDED: a person one is engaged to marry
 intentioned	having a stated kind of purpose
 interactivity	the quality of responding to a user's input
+interagency	between agencies
 interbank	between banks
 intercessory	involving pleading on behalf of another
 intercity	between cities
@@ -3149,6 +3439,7 @@ internals	INTERNAL: inner parts
 interneship	the period of training as an intern
 interoffice	between offices
 interoperate	work together with other systems
+interrobang	a question mark and an exclamation mark combined
 intersectional	relating to overlapping social identities
 intersectionality	the overlap of social categories that shapes experience
 interurban	between cities
@@ -3171,6 +3462,7 @@ ionizer	a device that adds electric charge to air or particles
 ionospheric	relating to the upper atmosphere layer of charged particles
 irascibly	in an easily angered way
 irides	IRIS: the coloured part of the eye
+ironbark	a eucalypt with hard, dark, furrowed bark
 ironers	IRONER: a person or machine that presses clothes
 ironstone	rock rich in iron, or hard pottery
 irradiance	the power of radiation falling on a surface
@@ -3192,19 +3484,27 @@ its	belonging to it
 itself	that thing, as the object or for emphasis
 itsy	tiny
 jacana	a long-toed wading bird that walks on floating plants
+jacaranda	a tree with a mass of mauve-blue flowers
+jackalope	an imaginary animal, a hare with antlers
 jackaroo	a young man learning to work on an Australian farm
 jackbooted	wearing heavy boots, or harsh and oppressive
 jackknives	JACKKNIFE: a large folding pocket knife
+jacquard	a fabric with a pattern woven into it
+jacuzzi	a hot tub with underwater jets
+jaffle	a toasted sandwich sealed at the edges
 jaggies	jagged edges on a pixelated image
 jailbreaking	removing software restrictions on a device
 jailbroke	JAILBREAK: removed software restrictions on a device
 jailbroken	JAILBREAK: freed from software restrictions
 jammy	lucky
+jandal	in New Zealand, a rubber thong for the foot
 janitorial	relating to cleaning and caretaking
 japed	JAPE: joked or played tricks
 japer	a person who plays tricks or jokes
 japing	JAPE: joking or playing tricks
 japonaise	cooked or served in the Japanese style
+jarhead	a member of the US Marine Corps
+jarrah	a Western Australian eucalypt with hard, dark red wood
 jawline	the shape of the lower edge of the face
 jeepers	exclamation of surprise
 jeez	exclamation of surprise or annoyance
@@ -3214,6 +3514,9 @@ jemmying	JEMMY: forcing open with a crowbar
 jerrycan	a sturdy container for fuel or water
 jetfoil	a fast passenger boat that rides on underwater wings
 jetlag	tiredness after flying across time zones
+jetpack	an engine worn on the back for flying
+jetski	a small jet-powered craft ridden on water
+jetstream	a band of fast wind high in the atmosphere
 jiber	one who gibes or jeers
 jiff	a very short time
 jiggering	JIGGER: fiddling with or damaging
@@ -3229,9 +3532,11 @@ jimmied	JIMMY: forced open with a crowbar
 jink	move quickly with sudden turns
 jinn	spirits in Islamic tradition
 jinricksha	a light two-wheeled carriage pulled by a person
+jizz	semen
 jobbie	a lump of excrement (slang)
 jobseeker	a person looking for work
 jobsworth	a petty official who rigidly sticks to rules
+jodhpur	an ankle-high riding boot
 joey	a young kangaroo or other marsupial
 jogtrot	a slow steady trot
 jojoba	a desert shrub with seeds that yield oil
@@ -3252,6 +3557,7 @@ joyrider	a person who takes a reckless drive in a stolen car
 joyrode	JOYRIDE: took a reckless drive in a stolen car
 judgemental	too quick to criticise others
 judgmentally	in a way that criticises others harshly
+judoka	someone who practises judo
 jughead	a stupid person
 juiced	JUICE: extracted the liquid from fruit
 juicily	in a moist and succulent way
@@ -3259,6 +3565,8 @@ juicing	JUICE: extracting the liquid from fruit
 jumbos	JUMBO: very large things
 jumbuck	a sheep
 jumprope	a skipping rope
+jumpscare	a sudden shock in a horror film or game
+jumpstart	start a car with a flat battery from another battery; get something going quickly
 juncoes	JUNCO: a small North American finch
 junketer	someone who goes on junkets
 junkier	JUNKY: more worthless or poor in quality
@@ -3269,24 +3577,36 @@ kaboom	sound of a sudden explosion
 kabuki	traditional Japanese theatre with stylised acting
 kaffeeklatsch	an informal social gathering over coffee
 kahuna	an important or powerful person
+kaiju	a giant monster in Japanese films
 kaizen	a philosophy of continuous gradual improvement
+kakapo	a large, flightless New Zealand parrot
 kamala	an orange powder from the fruit of an Asian tree, used as a dye
 kanji	Chinese characters used in Japanese writing
+karateka	someone who practises karate
 karmic	relating to the effects of one's actions on one's fate
+karri	a very tall Western Australian eucalypt
+karst	limestone country with caves and underground streams
 kart	a small low racing vehicle
 katakana	a Japanese syllabic script used mainly for foreign words
+katana	a long curved Japanese sword
+katsu	a Japanese breaded and fried cutlet
+kauri	a tall New Zealand tree valued for its timber and resin
 kayaker	a person who paddles a kayak
 kebob	KEBAB: pieces of meat grilled on a skewer
 keelhaul	punish by dragging under a ship's keel
 keeners	KEENER: a person who is very eager
+kefir	a sour, slightly fizzy fermented milk drink
 keggers	KEGGER: a party where beer is served from kegs
 kendo	Japanese fencing with bamboo swords
 kerbed	having a raised edge along a road
 kerbing	the raised stone edge of a road
 kerbside	the edge of the road beside the kerb
 kerchieves	KERCHIEF: a cloth worn over the head or neck
+kern	adjust the space between two letters in type; the part of a letter that overhangs its body
+kerning	the adjusting of the space between letters in type
 keto	relating to a very low-carbohydrate diet
 ketogenic	relating to a diet that makes the body burn fat
+kettlebell	a cast-iron weight with a handle on top
 keybinding	an assigned keyboard shortcut
 keyboarded	KEYBOARD: typed on a keyboard
 keyboarder	a person who types or plays a keyboard
@@ -3300,6 +3620,7 @@ keyword	a word used as a search term or a key to meaning
 kibbutzim	KIBBUTZ: an Israeli communal farm
 kickass	very impressive or forceful
 kickball	a playground game like baseball played with a large ball
+kickboxer	someone who fights with punches and kicks
 kickboxing	a combat sport using punches and kicks
 kickstart	start something with a sudden push
 kicky	exciting and stylish
@@ -3325,9 +3646,12 @@ kippered	KIPPER: preserved by smoking
 kippering	KIPPER: preserving by smoking
 kissable	inviting to be kissed
 kissogram	a novelty greeting delivered with a kiss
+kitesurf	ride a board on water, pulled by a kite
+kitesurfer	someone who rides a board on water, pulled by a kite
 kitling	a kitten
 kiwifruit	a green fruit with brown fuzzy skin
 kleptocracy	a government run by thieves
+klezmer	traditional Jewish music of Eastern Europe
 klipspringer	a small African antelope that lives on rocky hills
 kludged	KLUDGE: put together clumsily from mismatched parts
 kludging	KLUDGE: putting together clumsily from mismatched parts
@@ -3339,6 +3663,7 @@ knackering	exhausting
 kneader	a person or machine that works dough
 kneed	KNEE: struck with the knee
 kneeing	KNEE: striking with the knee
+kneepad	a pad worn to protect the knee
 knicker	a woman's undergarment
 knifepoint	the sharp tip of a knife
 knives	KNIFE: a blade with a handle used for cutting
@@ -3350,6 +3675,7 @@ knowhow	practical skill and knowledge
 knowledgeably	in a well-informed way
 knuckleduster	a metal weapon worn over the knuckles
 knurled	having a ridged pattern for grip
+kobold	a goblin or household spirit in German folklore
 kohlrabies	KOHLRABI: a vegetable with a swollen edible stem
 kokanee	a freshwater form of sockeye salmon
 kombi	a Volkswagen van
@@ -3363,10 +3689,14 @@ kraken	a legendary giant sea monster
 kroner	KRONE: the currency of Denmark and Norway
 kronor	KRONA: the currency of Sweden
 kultarr	a small hopping marsupial of the Australian outback
+kumara	in New Zealand, a sweet potato
 kvetcher	a person who complains habitually
 labeler	a person or device that attaches labels
 labellers	LABELLER: a person or device that attaches labels
 labia	the folds of skin around the opening of the vagina
+labneh	a soft Middle Eastern cheese made from strained yoghurt
+labradoodle	a cross between a labrador and a poodle
+labrador	a large, friendly dog with a short black, yellow or brown coat
 labradorite	a feldspar mineral with a shimmering play of colours
 lacquerer	a person who applies lacquer
 lacunae	LACUNA: a gap or missing part
@@ -3375,6 +3705,7 @@ laddishness	boisterous, macho behaviour
 ladette	a young woman who behaves in a rowdy way
 ladykiller	a man who is very successful with women
 lairy	loud, showy and aggressive
+laksa	a spicy noodle soup from Malaysia and Singapore
 lambada	a fast Brazilian dance
 lambswool	soft wool from a young sheep
 lamebrain	a stupid person
@@ -3408,6 +3739,7 @@ laserdisc	a large optical disc for storing video
 laserdisk	a large optical disc for storing video
 lassi	a yoghurt drink from India
 lassoer	a person who catches animals with a rope loop
+lateen	a triangular sail on a long sloping spar
 lateraled	LATERAL: passed sideways in football
 lateraling	LATERAL: passing sideways in football
 lathed	LATHE: shaped on a turning machine
@@ -3427,6 +3759,7 @@ lazied	LAZY: idled
 lazies	LAZY: idles
 lazying	LAZY: idling
 leacher	a person who is lecherous
+leaderboard	a list showing who is winning
 leadoff	the first in a series
 leafleted	LEAFLET: handed out printed notices
 leafleting	LEAFLET: handing out printed notices
@@ -3472,6 +3805,7 @@ letching	LETCH: behaving lustfully
 lethally	in a deadly way
 letterbomb	an explosive device sent in the post
 letterbox	a slot or box for receiving mail
+letterform	the shape of a letter
 leukemic	relating to cancer of the blood
 leveeing	LEVEE: building a bank to hold back water
 levied	LEVY: imposed a tax or charge
@@ -3482,6 +3816,7 @@ lib	liberation
 libellers	LIBELLER: a person who writes damaging falsehoods
 libretti	LIBRETTO: the words of an opera
 licencee	a person holding a licence
+licensure	the granting of a licence to work in a profession
 lich	an undead sorcerer in fantasy stories; also an old word for a corpse
 lichenological	relating to the study of lichens
 lichenologist	a person who studies lichens
@@ -3494,21 +3829,28 @@ liefer	LIEF: more gladly
 liefest	LIEF: most gladly
 lifebelt	a ring that keeps a person afloat
 lifebuoy	a ring that keeps a person afloat
+lifecycle	the stages something passes through from beginning to end
 lifeforms	LIFEFORM: a living organism
 lifejacket	a jacket that keeps a person afloat
 ligatured	LIGATURE: tied up or bound
 ligaturing	LIGATURE: tying up or binding
+lightbulb	a glass bulb that gives electric light
 lightener	something that makes things lighter
 lightninged	LIGHTNING: struck by or flashed like lightning
 lightyear	the distance light travels in a year
 likability	the quality of being easy to like
+likeminded	having the same opinions or interests
 limescale	a hard chalky deposit left by water
 liminal	on the threshold between two states
+liminality	the state of being in between two stages
+limoncello	an Italian lemon liqueur
 limy	containing lime
 linefeed	a command to move to the next line
 lineout	a restart in rugby where the ball is thrown between two lines of players
 lingoes	LINGO: language, especially specialised jargon
 linker	a program that joins pieces of code together
+linocut	a print made from a design carved into linoleum
+linotype	a machine that casts a whole line of type as one slug of metal
 linted	LINT: checked code for errors
 linting	LINT: checking code for errors
 linzer	a type of tart with a lattice top
@@ -3521,14 +3863,17 @@ liquored	LIQUOR: supplied with strong drink
 liquoring	LIQUOR: supplying with strong drink
 lire	LIRA: the former currency of Italy
 listenable	pleasant to listen to
+listicle	an article in the form of a list
 lithological	relating to the physical character of rocks
 lithologist	a person who studies rocks
+littermate	an animal born in the same litter as another
 livability	the quality of being fit to live in
 livestream	broadcast live over the internet; such a broadcast
 livestreamer	someone who broadcasts live over the internet
 liveware	the people who use or operate a computer system
 lo	look
 loadable	able to be loaded
+loadout	the equipment a character carries in a game
 loaves	LOAF: bread baked in one piece
 lobbers	LOBBER: a person who throws high in an arc
 lobbied	LOBBY: tried to influence politicians
@@ -3558,6 +3903,7 @@ longhouse	a long communal dwelling
 longline	a fishing line with many baited hooks
 longship	a long narrow Viking warship
 longshore	along the coast
+longshot	a bet or attempt unlikely to succeed
 longwinded	speaking or writing at tiresome length
 lookalike	a person who closely resembles another
 looneyier	LOONEY: more crazy
@@ -3566,6 +3912,7 @@ loopy	slightly mad or silly
 loosener	something that makes things less tight
 loris	a small slow-moving nocturnal primate
 lorn	forsaken and lonely
+lotta	lot of
 loudhailer	a handheld device that amplifies the voice
 loudmouthed	offensively noisy and boastful
 loused	LOUSE: spoiled or ruined
@@ -3574,6 +3921,7 @@ lousing	LOUSE: spoiling or ruining
 louvred	fitted with slanted slats
 lovebite	a mark left on the skin by kissing hard
 lovechild	a child born to unmarried parents
+lovestruck	so in love as to be able to think of little else
 lovey	a term of endearment
 lowdown	the inside facts about something
 lowish	somewhat low
@@ -3594,6 +3942,7 @@ lurgy	an imaginary or minor illness
 luv	love, as a term of address
 luvvie	a theatrical person given to showy behaviour
 lycanthropic	relating to turning into a wolf
+lycra	a stretchy fabric used for sports clothes
 lymphatics	LYMPHATIC: vessels that carry lymph
 lymphomata	LYMPHOMA: a cancer of the lymph tissue
 lyncher	a person who kills by mob action
@@ -3601,10 +3950,13 @@ lysosomal	relating to cell parts that digest waste
 macarena	a pop dance with set arm movements
 macaron	a small sandwich biscuit of almond meringue
 macaronies	MACARONI: tube-shaped pasta
+macchiato	an espresso with a little foamed milk
 maced	MACE: sprayed with irritant spray
 machinable	able to be shaped by machine tools
 macing	MACE: spraying with irritant spray
 macrology	long-winded and superfluous speech
+macromolecule	a very large molecule, such as a protein
+madeira	a fortified wine from the island of Madeira; a plain sponge cake
 madeleine	a small shell-shaped sponge cake
 madrassa	a school for Islamic study
 maduro	a dark, strong, fully ripened cigar
@@ -3625,6 +3977,7 @@ mainstreaming	including people in ordinary schools or society
 maintainability	how easily something can be kept in working order
 majordomo	the chief steward of a large household
 majoritarian	relating to rule by the majority
+majuscule	a capital letter
 makework	work created just to keep people busy
 malacological	relating to the study of molluscs
 malacostracan	a crustacean such as a crab or shrimp
@@ -3632,20 +3985,26 @@ maladministration	poor or dishonest management
 malapert	impudent and cheeky
 malapertly	in an impudent and cheeky way
 malapertness	impudence
+malbec	a dark red wine, or the grape it is made from
 malcontented	dissatisfied and rebellious
 malcontentedly	in a dissatisfied and rebellious way
+mallee	a low-growing eucalypt with many stems from one root
 malleefowl	a ground-dwelling Australian bird that incubates eggs in a mound
 mallrat	a young person who spends time at shopping centres
 malodourousness	the quality of smelling bad
+malty	tasting of malt
 mam	mother, in informal speech
+manchego	a firm Spanish cheese made from sheep's milk
 maneater	an animal that attacks humans for food
 maneuverings	MANEUVERING: cunning moves to gain an advantage
 manged	MANGE: infected with a skin disease of animals
 mangetout	a pea eaten whole with its pod
 mangoes	MANGO: a sweet tropical fruit
+mangosteen	a tropical fruit with a thick purple rind and sweet white flesh
 manhandler	a person who treats others roughly
 manically	in a wildly excited way
 manics	MANIC: people in a state of wild excitement
+manicule	a small printed hand with a pointing finger
 manifestoes	MANIFESTO: a public statement of aims
 manjuu	a Japanese steamed bun filled with sweet bean paste
 manmade	made by people, not natural
@@ -3654,8 +4013,11 @@ manoeuvrings	MANOEUVRING: cunning moves to gain an advantage
 mansplain	(of a man) explain something to a woman condescendingly, assuming she knows less
 mansplainer	a man who explains things condescendingly to women
 mantes	MANTIS: an insect that holds its front legs as if praying
+manuka	a New Zealand tea tree, whose nectar makes a prized honey
 mapmaker	a person who draws maps
+marae	a Maori meeting place
 marchesa	an Italian noblewoman
+mardy	sulky or bad-tempered
 marginals	MARGINAL: seats won by a narrow margin
 mariology	the study of the Virgin Mary
 markdown	a reduction in price
@@ -3666,9 +4028,11 @@ martello	a small round coastal fort
 martyrological	relating to the study of martyrs
 martyrologist	a person who writes about martyrs
 martyrology	a list or account of martyrs
+masala	a mixture of ground spices used in Indian cooking
 mascaraed	wearing eye make-up that darkens the lashes
 mascaraing	applying eye make-up that darkens the lashes
 mashup	a mix of different works combined into one
+maskless	not wearing a mask
 masterclass	a lesson given by an expert to advanced students
 masterwork	a person's finest piece of work
 masturbatory	relating to stimulating one's own genitals; self-indulgent
@@ -3699,24 +4063,29 @@ meanderer	someone who wanders or winds along aimlessly
 meanderings	MEANDERING: a winding or aimless course
 meathead	a stupid person
 meatloaves	MEATLOAF: minced meat baked in a loaf shape
+mech	a giant fighting robot steered by a pilot
 mechatronics	engineering that combines mechanics, electronics and computing
 medaled	MEDAL: win or be awarded a medal
 medaling	MEDAL: win or be awarded a medal
 media	means of mass communication such as newspapers and television
 medievalist	a scholar of the Middle Ages
 mediumship	the practice of a spiritualist medium
+meds	medicines
 medullae	MEDULLA: the inner part of an organ or the marrow of a bone
 medusae	MEDUSA: a jellyfish
 meetup	an informal gathering or meeting
 mega	very large or great
 megachurch	a very large church with a huge congregation
+megacity	a city of more than ten million people
 megafauna	large animals of a region or period
+megalodon	a gigantic extinct shark
 megaphoned	MEGAPHONE: speak through a cone-shaped loudhailer
 megaphoning	MEGAPHONE: speak through a cone-shaped loudhailer
 megapixel	a million pixels, used to measure image resolution
 megastar	an extremely famous performer
 megastore	a very large shop
 meh	expressing indifference or boredom
+melaleuca	an Australian shrub or tree with papery bark
 melanomata	MELANOMA: a dark skin tumour
 melder	someone who blends or merges things
 melodramatics	exaggerated emotional behaviour
@@ -3727,12 +4096,15 @@ menschen	MENSCH: a person of integrity and honour
 menservants	MANSERVANT: a male domestic servant
 menswear	clothing for men
 mentalist	a performer who seems to read minds
+mentee	someone advised by a mentor
 mentorship	guidance given by an experienced adviser
 merchandize	MERCHANDISE: goods for sale
 merengue	a lively Caribbean dance and music
 mereological	relating to the logic of parts and wholes
 mereologist	a student of the logic of parts and wholes
 mereology	the study of parts and their wholes
+merkin	a wig for the pubic area
+merlot	a soft red wine, or the grape it is made from
 mescalin	a hallucinogenic drug from the peyote cactus
 mesdames	MADAME: a title for a French-speaking married woman
 mesdemoiselles	MADEMOISELLE: a title for an unmarried French-speaking woman
@@ -3743,6 +4115,7 @@ meta	self-referential; referring to its own category
 metacarpi	METACARPUS: the bones of the hand between wrist and fingers
 metalloids	METALLOID: an element with properties between metals and non-metals
 metastases	METASTASIS: the spread of cancer to other parts of the body
+metaverse	a shared virtual world on the internet
 meted	METE: dole out or allot
 methacrylate	a salt or ester used to make plastics
 methinks	it seems to me
@@ -3754,6 +4127,7 @@ metred	METRE: measured or arranged in metre
 metring	METRE: measure or arrange in metre
 metrologist	an expert in measurement
 metrosexual	a fashion-conscious, groomed urban man
+mezcal	a Mexican spirit distilled from agave
 mhm	sound expressing agreement
 miasmata	MIASMA: an unpleasant or unhealthy vapour
 miasmatic	relating to a foul, unhealthy vapour
@@ -3762,6 +4136,7 @@ miasmically	in a way that suggests a foul, unhealthy vapour
 micra	MICRON: one millionth of a metre
 microaggression	a subtle remark or act that offends a minority
 microbiological	relating to the study of microscopic organisms
+microbiome	all the microbes living in a body or place
 microblog	a very short blog post
 microbrew	beer made in a small brewery
 microclimate	the climate of a small, specific area
@@ -3791,6 +4166,7 @@ midfielder	a player positioned between defenders and forwards
 midlife	the middle years of a person's life
 midmorning	the middle of the morning
 midrange	in the middle of a range
+midseason	the middle of a season
 midship	the middle part of a ship
 midsize	of medium size
 midtown	the central part of a city between uptown and downtown
@@ -3805,6 +4181,7 @@ miking	MIKE: fit or record with a microphone
 mildewy	covered with or smelling of mildew
 milf	crude slang for an attractive middle-aged mother
 milieux	MILIEU: a person's social surroundings
+milkbar	a corner shop selling milk, papers and sweets
 millage	a tax rate expressed in thousandths of a currency unit
 millennia	MILLENNIUM: periods of a thousand years
 millennials	MILLENNIAL: a person born roughly between 1981 and 1996
@@ -3836,7 +4213,9 @@ minxish	like a cheeky, playful girl
 minxishly	in a cheeky, playful way
 minxishness	the quality of being cheeky and playful
 mirador	a tower or window with a wide view
+mirin	a sweet Japanese rice wine used in cooking
 mirrorball	a rotating ball covered in small mirrors
+misandry	hatred of men
 misapplied	MISAPPLY: use wrongly
 miscarried	MISCARRY: lose a pregnancy, or go wrong
 misclassified	MISCLASSIFY: put into the wrong category
@@ -3872,14 +4251,19 @@ misspoke	MISSPEAK: say something wrongly
 misspoken	MISSPEAK: say something wrongly
 mistook	MISTAKE: get something wrong
 mistype	type wrongly
+mistyped	MISTYPE: make a mistake in typing
 mitochondria	MITOCHONDRION: a part of a cell that produces energy
 mitochondrial	relating to the energy-producing parts of cells
 mitred	MITRE: join with a diagonal cut
 mitring	MITRE: join with a diagonal cut
+mixtape	a homemade recording of favourite songs
+mixup	a confusion of one thing with another
+mizen	the mast behind the main mast, or its sail
 mkay	okay
 moating	MOAT: surround with a defensive ditch
 moatlike	resembling a defensive ditch of water
 mochi	a Japanese sticky rice cake
+mockumentary	a comedy made to look like a documentary
 mockup	a full-size model used for testing or display
 moderatos	MODERATO: a piece played at moderate speed
 moderniser	someone who brings things up to date
@@ -3892,6 +4276,7 @@ moggy	a cat
 moi	me, used jokingly
 moisturiser	a cream that softens the skin
 moisturizer	a cream that softens the skin
+mojito	a cocktail of rum, lime, mint and soda
 mojoes	MOJO: a magic charm or personal power
 mollified	MOLLIFY: calm the anger of
 molluscan	relating to molluscs
@@ -3912,10 +4297,14 @@ monolog	MONOLOGUE: a long speech by one person
 monomeric	consisting of single molecular units
 monopole	a magnetic pole existing alone
 monotonically	in a way that never reverses direction
+monotype	a machine that casts and sets type one letter at a time; a single print from a painted plate
 monsignori	MONSIGNOR: a Catholic priest of high rank
 monsoonal	relating to the seasonal rain winds
+monstera	a climbing tropical plant with large, holed leaves
 montero	a hunter's cap
 monumentally	to a huge degree
+moodboard	a collage of pictures used to plan a design
+moolah	money
 moonraker	a fool from a Wiltshire legend
 moonrise	the time when the moon appears above the horizon
 moonroof	a sunroof in a car
@@ -3940,10 +4329,12 @@ mosquitoes	MOSQUITO: a biting insect
 mossie	mosquito
 motherboard	the main circuit board of a computer
 motherfucking	vulgar intensifier expressing anger
+mothership	a large ship or spacecraft that smaller ones set out from
 motlier	MOTLEY: made up of mixed parts
 motliest	MOTLEY: made up of mixed parts
 motocross	motorcycle racing over rough ground
 motorhome	a vehicle with living quarters
+motorsport	racing in motor vehicles
 mottler	someone who marks with blotches
 mottoes	MOTTO: a short phrase expressing a guiding principle
 mountable	able to be climbed or fixed in place
@@ -3991,6 +4382,7 @@ multidisciplinary	involving several fields of study
 multifamily	housing several families
 multifunction	able to do several jobs
 multifunctional	able to do several jobs
+multigenerational	involving several generations
 multigrain	made with several kinds of grain
 multigym	a piece of exercise equipment with many stations
 multilateralism	involvement of several nations in a policy
@@ -4007,6 +4399,7 @@ multiplexed	MULTIPLEX: combine several signals into one
 multiplexing	MULTIPLEX: combine several signals into one
 multiplexor	a device combining several signals into one
 multistoreys	MULTISTOREY: a building with many floors
+multitalented	having many talents
 multitask	do several things at once
 multitasker	someone who does several things at once
 multiuser	usable by several people at once
@@ -4027,6 +4420,7 @@ municipals	MUNICIPAL: relating to a town government
 muppet	a foolish person
 murrelet	a small seabird of the auk family
 musclebound	having overdeveloped, stiff muscles
+muscly	having large muscles
 museological	relating to the study of museums
 museologist	an expert in museum management
 museology	the study of museums
@@ -4058,9 +4452,12 @@ naiades	NAIAD: a water nymph
 namaskar	a respectful Indian greeting with pressed palms
 namecheck	mention by name
 namedroppers	NAMEDROPPER: someone who mentions famous people to impress
+nametag	a badge or label showing a name
 nana	a grandmother
+nanna	a grandmother
 nannying	NANNY: look after children, or overprotect
 nanobot	a microscopic robot
+nanoparticle	a particle measured in billionths of a metre
 nanotechnologist	an expert in technology at the molecular scale
 napalmed	NAPALM: attack with jellied petrol bombs
 napalming	NAPALM: attack with jellied petrol bombs
@@ -4084,6 +4481,7 @@ naysay	deny or oppose
 nearshore	close to the shore
 neath	beneath
 nebulae	NEBULA: a cloud of gas and dust in space
+neckbeard	a beard on the neck but not the chin; an unkempt man who lives online
 neckerchieves	NECKERCHIEF: a cloth worn around the neck
 necklaced	wearing a necklace
 necklacing	NECKLACE: adorn with a necklace
@@ -4098,6 +4496,7 @@ needlebook	a small folder for holding needles
 needler	someone who teases or provokes
 neglig	NEGLIGEE: a woman's light dressing gown
 negligibly	in a way too small to matter
+negroni	a cocktail of gin, vermouth and Campari
 nematic	of a liquid crystal with parallel molecules
 nemeses	NEMESIS: an unbeatable rival or cause of downfall
 neonatologist	a doctor specialising in newborn babies
@@ -4107,12 +4506,16 @@ nephrologist	a kidney specialist
 nerdy	socially awkward and obsessively studious
 neroli	a fragrant oil from orange blossom
 nestful	as many as a nest holds
+netballer	someone who plays netball
 netbook	a small, cheap laptop computer
 nethead	an enthusiastic internet user
 nethers	the genitals or lower body
 netiquette	accepted manners for online behaviour
 netizen	a regular internet user
 netters	NETTER: someone who plays netball or uses nets
+neurodivergent	having a brain that works differently from most, as in autism
+neurodiverse	including people whose brains work in different ways
+neurodiversity	the range of ways in which people's brains work
 neuroendocrinological	relating to the nervous and hormone systems
 neuroendocrinologist	a specialist in the nervous and hormone systems
 neuroendocrinology	the study of the nervous and hormone systems
@@ -4132,6 +4535,7 @@ neuroradiologist	a specialist in imaging the nervous system
 neuroradiology	imaging of the brain and nervous system
 neuroses	NEUROSIS: a mild mental disorder involving anxiety
 neurosurgical	relating to surgery on the brain or nerves
+neurotypical	not autistic or otherwise neurodivergent
 neutraliser	something that cancels out an effect
 neutralizer	something that cancels out an effect
 neutrally	in an unbiased way
@@ -4152,10 +4556,12 @@ nightstand	a small table beside a bed
 nightwatchman	a person guarding premises at night
 nightwatchmen	NIGHTWATCHMAN: a person guarding premises at night
 nighty	a nightdress
+nigiri	sushi made by laying a topping on a finger of rice
 nimbi	NIMBUS: a rain cloud, or a halo
 ningaui	a small mouselike Australian marsupial
 nite	night
 nitpicky	overly concerned with trivial faults
+nitro	nitroglycerine; nitrous oxide used to boost an engine
 nitty	full of nits
 no	not any; also a word of refusal or denial
 nobody	no person
@@ -4167,10 +4573,12 @@ noir	a dark, cynical style of crime fiction or film
 nonabrasive	not scratching or wearing away
 nonabsorbents	NONABSORBENT: not soaking up liquid
 nonacademic	not concerned with scholarly study
+nonbinary	having a gender that is neither simply male nor simply female
 nonbinding	not legally obligatory
 nonbreakable	not able to be broken easily
 noncommercials	NONCOMMERCIAL: not for profit
 noncommittally	in a way that avoids taking a position
+nonconsensual	done without consent
 noncontributory	not involving payments by the member
 noncooperation	refusal to work together
 noncustodial	not involving custody
@@ -4223,6 +4631,9 @@ noplace	nowhere
 nor	and not
 nori	dried seaweed used in Japanese cooking
 norland	a land in the north
+normativity	the quality of setting how things ought to be
+normcore	a style of deliberately plain, ordinary clothes
+normie	an ordinary, conventional person
 north	the direction to the left of someone facing the sunrise
 northing	distance travelled or measured northwards
 nosedove	NOSEDIVE: plunge steeply downward
@@ -4248,9 +4659,11 @@ nuanced	showing subtle shades of meaning
 nucleation	the starting of crystal or bubble formation
 nuclei	NUCLEUS: the central part of an atom or cell
 nucleic	relating to the nucleus of a cell
+nudie	a film or picture showing naked people; naked
 nuggety	short, stocky and tough
 numbskull	a stupid person
 numismatic	relating to coins
+numpty	a foolish person
 nurserymaid	a woman employed to look after young children
 nurturer	someone who cares for and encourages growth
 nutmeat	the edible kernel of a nut
@@ -4258,10 +4671,12 @@ nutraceutical	a food with a claimed health benefit
 nuzzler	someone who gently rubs with the nose
 o	an exclamation of surprise, longing or address
 oakmoss	lichen used in perfumery
+oaky	tasting of the oak barrel, as some wine does
 oared	OAR: rowed
 oaring	OAR: rowing
 obeisant	showing deep respect or submission
 obeyer	someone who follows orders
+obi	the broad sash worn with a kimono
 obituarist	a writer of obituaries
 objectified	OBJECTIFY: treat as a mere object
 objectivism	a philosophy based on objective reality
@@ -4291,6 +4706,7 @@ of	belonging to or coming from
 offcut	a piece left after cutting a larger one
 offline	not connected to the internet
 offscreen	out of view of the screen
+offseason	the part of the year when a sport isn't played
 offshoring	moving business operations overseas
 offsite	away from the main location
 oftenest	OFTEN: most frequently
@@ -4304,6 +4720,8 @@ okeydokey	okay
 olde	old, in a fake archaic spelling
 ole	old, in a folksy way
 olfactories	OLFACTORY: the sense of smell
+olympiad	a staging of the Olympic Games; an international contest in a school subject
+ombre	shading gradually from one colour to another
 omnibusses	OMNIBUS: a bus
 onboard	carried on a vehicle or device
 oncogenic	causing tumours
@@ -4314,6 +4732,7 @@ onscreen	appearing on a screen
 onsite	at the location
 onto	to a position on
 ontologist	a student of the nature of existence
+oof	used to express pain or sympathy
 oological	relating to the study of eggs
 oologist	a student of birds' eggs
 oops	exclamation of a small mistake
@@ -4336,6 +4755,7 @@ optioning	OPTION: buying the right to later purchase
 optoelectronic	combining light and electronics
 optometric	relating to eye testing
 or	a word joining alternatives, as in "tea or coffee"
+orangey	somewhat orange
 orbitals	ORBITAL: the region around an atom where an electron is found
 orc	a monstrous humanoid in fantasy fiction
 organigram	a chart showing an organisation's structure
@@ -4359,6 +4779,7 @@ orthotics	supports worn in shoes to correct foot problems
 osteogenesis	the formation of bone
 osteological	relating to bones
 osteopathic	relating to treatment by manipulating bones and muscles
+otaku	someone obsessed with anime, manga or computers
 others	OTHER: the remaining ones
 otolaryngological	relating to ear and throat medicine
 otological	relating to the ear
@@ -4366,6 +4787,7 @@ otorhinolaryngological	relating to ear, nose and throat medicine
 ouch	exclamation of sudden pain
 ought	expressing duty or what is advisable
 our	belonging to us
+ouroboros	a snake drawn swallowing its own tail
 ourself	myself, used by a monarch
 ourselves	us, used when we are the object or for emphasis
 out	away from the inside; not in
@@ -4418,6 +4840,7 @@ overcapacity	more production ability than needed
 overclock	run a computer faster than its rated speed
 overdeveloped	developed too much
 overdid	OVERDO: do to excess
+overdramatic	making too much drama of things
 overdrawn	having withdrawn more than the bank balance
 overdrew	OVERDRAW: take out more than the account holds
 overdub	add recorded sound over an existing recording
@@ -4431,6 +4854,7 @@ overground	above the surface of the ground
 overhands	OVERHAND: a throw or stroke made above the shoulder
 overheard	OVERHEAR: hear without the speaker knowing
 overhung	OVERHANG: hang over
+overhyped	promoted beyond its merits
 overinflated	inflated too much
 overlaid	OVERLAY: cover with a layer
 overlain	OVERLIE: lie on top of
@@ -4451,6 +4875,7 @@ overrepresented	present in greater numbers than expected
 overridden	OVERRIDE: set aside
 overrode	OVERRIDE: set aside
 oversampling	sampling at a higher rate than necessary
+oversaturated	having too much of something
 oversaw	OVERSEE: supervise
 overseen	OVERSEE: supervise
 oversell	promote beyond what is justified
@@ -4476,12 +4901,14 @@ overwrote	OVERWRITE: write over existing data
 ow	exclamation of sudden pain
 oxblood	a deep dark red colour
 oxymora	OXYMORON: a phrase combining contradictory terms
+oxymoronic	contradicting itself, as a deafening silence does
 oysterman	a person who gathers or sells oysters
 pacey	PACY: fast-moving
 pacified	PACIFY: calm down
 packager	a person or firm that packs goods
 pacy	fast-moving
 paddleboard	a long board used for paddling on water
+paddleboarding	standing on a long board and moving it with a paddle
 paddleboat	a boat driven by paddles
 paddocked	PADDOCK: put in a small field
 paddocking	PADDOCK: putting in a small field
@@ -4524,14 +4951,21 @@ palynology	the study of pollen and spores
 panatella	a long thin cigar
 pancaked	PANCAKE: flattened, or landed flat
 pancaking	PANCAKE: flattening, or landing flat
+pancetta	Italian cured pork belly
 panchromatic	sensitive to all colours of light
 pandit	a Hindu scholar
+paneer	a fresh Indian cheese that doesn't melt
+panettone	a tall Italian Christmas cake with dried fruit
 panfry	cook in a shallow pan with a little fat
 panicking	PANIC: be overcome by sudden, wild fear
 panier	a basket, especially one of a pair carried on a bicycle or pack animal
+panko	coarse, flaky Japanese breadcrumbs
 panna	a creamy Italian dessert or cream, as in panna cotta
+panopticon	a prison designed so that every inmate can be watched from one point
+pansexual	attracted to people whatever their gender
 pantyliner	a thin absorbent pad worn in underwear
 paparazzi	photographers who pursue celebrities for pictures
+paperbark	an Australian tree with bark that peels in papery layers
 papergirl	a girl who delivers newspapers
 paperknives	PAPERKNIFE: a blunt knife for slitting open envelopes
 papillae	PAPILLA: a small nipple-like projection on the body
@@ -4622,6 +5056,7 @@ peashooter	a small tube for blowing dried peas
 pebbled	covered with small stones, or having a rough texture
 pebbling	a rough, pebble-like surface texture
 peccadilloes	PECCADILLO: a small, minor fault
+pecorino	a hard Italian cheese made from sheep's milk
 pedalo	a small pedal-powered boat
 pedanticism	excessive concern with minor details and rules
 pedestrianise	make an area a zone for walkers only
@@ -4658,6 +5093,7 @@ periphrases	PERIPHRASIS: the use of many words where few would do
 peristaltic	relating to the wave-like muscle contractions that move food along the gut
 peritonea	PERITONEUM: the membrane lining the abdomen
 perlite	a light volcanic glass used in gardening and insulation
+permaculture	farming designed to sustain itself, as a natural ecosystem does
 permalink	a web address meant never to change
 permittivity	a measure of how a material resists an electric field
 perp	a person who commits a crime
@@ -4733,6 +5169,7 @@ photoing	PHOTO: take a picture of
 photonic	relating to light particles or light-based technology
 photorealistic	looking exactly like a photograph
 photoreceptor	a cell or organ that senses light
+photoshoot	a session in which a photographer takes pictures
 photoshop	alter a picture using image-editing software
 photosynthesise	make food from light, as plants do
 photosynthesize	make food from light, as plants do
@@ -4752,12 +5189,14 @@ physiographic	relating to the description of natural landforms
 pianissimi	PIANISSIMO: a passage played very softly
 piazze	PIAZZA: an open public square in an Italian town
 picante	spicy hot
+picas	PICA: a printer's measure of about a sixth of an inch
 pickabacked	PICKABACK: carry on the back or shoulders
 pickabacking	PICKABACK: carry on the back or shoulders
 pickabacks	PICKABACK: a ride on someone's back or shoulders
 pickaxed	PICKAXE: break up with a tool with a pointed head
 pickaxing	PICKAXE: break up with a tool with a pointed head
 picketer	a person who stands outside a workplace in protest
+pickleball	a game like tennis, played on a small court with bats and a plastic ball
 picnicked	PICNIC: eat a meal outdoors
 picnicking	PICNIC: eat a meal outdoors
 pictogram	a picture used as a symbol
@@ -4766,12 +5205,18 @@ piecewise	made up of separate pieces
 piecrust	the pastry shell or covering of a pie
 pieing	PIE: throw a pie at
 piercings	PIERCING: a hole made in the body for jewellery
+pierogi	Polish filled dumplings
+piggie	a little pig
+piggier	PIGGY: like a pig, especially in being greedy
+piggiest	PIGGY: like a pig, especially in being greedy
 piggybank	a child's money box, often shaped like a pig
 piing	PI: mix up printed type
 piked	PIKE: pierce with a long spear
 pikelet	a small thick pancake
 piker	a person who gives up easily or avoids a bet or duty
 piking	PIKE: pierce with a long spear
+pilates	exercises to strengthen the body's core and posture
+pilcrow	the paragraph mark
 piledriver	a machine for driving heavy posts into the ground
 pilled	PILL: form small balls of fibre on fabric
 pilling	PILL: form small balls of fibre on fabric
@@ -4783,6 +5228,7 @@ pincher	a person or thing that nips
 piney	smelling or looking like pine trees
 pinfeather	an undeveloped feather
 pinkoes	PINKO: a person with mildly left-wing views
+pinot	any of several grapes used for red and white wines
 pintoes	PINTO: a horse with patches of white and another colour
 pintuck	a narrow stitched fold in fabric
 pinup	a picture of an attractive person displayed on a wall
@@ -4791,6 +5237,7 @@ pinwheeling	PINWHEEL: spin like a toy windmill
 pionus	a medium-sized parrot of Central and South America
 pipsqueak	a small or unimportant person
 piscina	a stone basin near an altar for washing sacred vessels
+pisco	a South American brandy
 pitapat	a light, rapid tapping sound
 pitied	PITY: feel sorrow for
 pitterpatter	a light, rapid tapping sound
@@ -4813,6 +5260,7 @@ plateaued	PLATEAU: reach a level and stop rising
 plateauing	PLATEAU: reach a level and stop rising
 plateaux	PLATEAU: a broad area of high flat land
 platformed	PLATFORM: provide with a raised stage
+platformer	a video game of running and jumping between platforms
 platforming	PLATFORM: provide with a raised stage
 platooned	PLATOON: divide into small groups
 platooning	PLATOON: divide into small groups
@@ -4824,7 +5272,9 @@ playdough	a soft modelling dough for children
 playgirl	a woman who pursues pleasure
 playgroup	a regular gathering of young children to play
 playlunch	a mid-morning snack at school; recess (Australian)
+playmaking	creating chances to score for teammates
 playmat	a soft mat for a baby or child to play on
+playthrough	a single playing of a game from start to finish
 playwriting	the writing of plays
 pleasured	PLEASURE: give enjoyment to
 pleasuring	PLEASURE: give enjoyment to
@@ -4833,9 +5283,13 @@ plectra	PLECTRUM: a small piece used to pluck strings
 plenaries	PLENARY: a full meeting attended by all members
 plied	PLY: work at steadily
 plonker	a foolish person
+plotline	a story, or one strand of it
 plougher	a person who ploughs
 plucker	a person or thing that plucks
 plugin	a software add-on that extends a program
+plushie	a soft toy
+plushier	PLUSHY: soft and luxurious
+plushiest	PLUSHY: soft and luxurious
 plusses	PLUS: an advantage or a sign for addition
 pocketer	a person who pockets something
 pocketknives	POCKETKNIFE: a small folding knife
@@ -4848,6 +5302,7 @@ pointy	having a sharp end
 pokie	a poker machine, a gambling machine
 polariser	a filter that lets through light vibrating in one direction
 polarizer	a filter that lets through light vibrating in one direction
+polaroid	an instant photograph
 policymaker	a person who sets policies
 policymaking	the setting of policies
 polis	a Greek city-state
@@ -4858,6 +5313,7 @@ pollers	POLLER: a person who takes opinion polls
 pollie	a politician
 poly	a polytechnic
 polyacrylamide	a synthetic polymer used in water treatment and gels
+polyamorous	having several loving relationships at once, openly
 polyamory	the practice of having several romantic relationships at once with consent
 polycarbonate	a strong, clear tough plastic
 polyclinic	a clinic offering many kinds of treatment
@@ -4868,6 +5324,7 @@ polyhedra	POLYHEDRON: a solid with flat faces
 polyunsaturate	a fat or oil with several double bonds, considered healthier
 polyvinyl	relating to a common plastic polymer
 pomander	a ball of sweet-smelling substances
+pomelo	a very large citrus fruit like a sweet grapefruit
 pomological	relating to the study of fruit growing
 pompier	a firefighter, or a conventional academic style
 pompom	a small woolly ball used as decoration
@@ -4884,6 +5341,7 @@ pontificator	a person who speaks in a pompous, dogmatic way
 ponying	PONY: pay a debt
 poo	faeces
 poofter	an offensive word for a gay man
+poofy	puffed up and fluffy
 pooh	faeces, or an exclamation of scorn
 poolside	the area beside a swimming pool
 pooped	exhausted
@@ -4892,7 +5350,9 @@ pootle	move along in a leisurely way
 poppa	father
 poppadom	a thin crisp disc of spiced lentil dough
 poppyseed	the tiny seed of the poppy used in baking
+popsicle	a frozen flavoured treat on a stick
 popup	appearing suddenly, or temporary
+porcini	a brown wild mushroom prized in Italian cooking
 porky	a lie
 porpoised	PORPOISE: leap in and out of water like a porpoise
 porpoising	PORPOISE: leap in and out of water like a porpoise
@@ -4905,6 +5365,7 @@ portobello	a large, flat, dark mushroom
 posological	relating to the study of drug doses
 poss	possible
 postcolonial	relating to the period after colonial rule ended
+postcolonialism	the study of the effects of colonial rule after it ends
 postgrad	a student studying for a degree after a first degree
 posthaste	with great speed
 postie	a person who delivers mail
@@ -4917,6 +5378,8 @@ pottymouth	a person who uses coarse language
 poult	a young game bird
 pourer	a person or thing that pours
 pouty	tending to push out the lips in sulking
+powerlifter	someone who competes at lifting heavy weights
+powerlifting	the sport of lifting heavy weights in three set lifts
 powerpoint	a slide presentation; also a power socket (Australian)
 powertrain	the parts of a vehicle that produce and deliver power to the wheels
 poxed	POX: infected with a disease that causes pustules
@@ -4928,6 +5391,7 @@ pranker	a person who plays tricks
 prayerfully	in a manner of prayer
 preachily	in a moralising way
 preapproved	approved in advance
+prebuilt	built beforehand
 precalculus	the mathematics studied before calculus
 preciseness	exactness and accuracy
 precolonial	existing before colonial rule
@@ -4943,8 +5407,10 @@ preinstalled	installed in advance
 prekindergarten	schooling for children before kindergarten
 preliminarily	as an early first step
 preload	load in advance
+premade	made beforehand
 premed	a student preparing for medical school
 premixed	mixed in advance
+premodern	from before modern times
 premonitorily	as a warning beforehand
 prenatally	before birth
 prenticed	PRENTICE: bind as an apprentice
@@ -4956,6 +5422,7 @@ prepackage	wrap or package ahead of sale
 preparer	a person who prepares something
 preplanned	planned in advance
 prepone	bring forward to an earlier time
+prepper	someone who stocks up for a coming disaster
 preppie	a student of or person like a private school
 preppy	neat and conventional in a smart, privileged style
 preprint	a version of a paper shared before formal publication
@@ -5007,6 +5474,7 @@ private	belonging to or for one person or group; not public
 privateering	the use of armed private ships to attack enemy shipping
 prizegiving	a ceremony awarding prizes
 prizewinner	a person who wins a prize
+probiotic	containing live bacteria thought to be good for the gut; a food or pill of this kind
 probosces	PROBOSCIS: a long flexible nose or mouth part
 proboscides	PROBOSCIS: a long flexible nose or mouth part
 procedurally	in terms of an established way of doing things
@@ -5020,6 +5488,7 @@ profaners	PROFANER: a person who treats sacred things with disrespect
 professorate	the professors of a university, or the office of professor
 profferer	a person who offers something
 proficients	PROFICIENT: a person skilled at something
+profiler	someone who works out what an unknown criminal is like
 proforma	a standard form or invoice sent in advance
 prognoses	PROGNOSIS: a forecast of the likely course of an illness
 programer	a person who writes computer programs
@@ -5039,6 +5508,7 @@ propounder	a person who puts forward an idea
 propranolol	a drug used to treat high blood pressure and anxiety
 proprietorial	relating to ownership
 proscenia	PROSCENIUM: the part of a stage in front of the curtain
+prosecco	a sparkling Italian white wine
 proselyted	PROSELYTE: try to convert someone to a belief
 proselyting	PROSELYTE: try to convert someone to a belief
 proselytiser	a person who tries to convert others
@@ -5046,6 +5516,7 @@ proselytism	the practice of trying to convert people to a religion or belief
 proselytizer	a person who tries to convert others
 prosocial	intended to benefit others
 prostheses	PROSTHESIS: an artificial replacement for a body part
+protea	a South African shrub with large cone-like flowers
 protestor	a person who objects publicly
 protoplasmic	relating to the living matter of cells
 prototyping	the making of early test models
@@ -5053,6 +5524,7 @@ provisoes	PROVISO: a condition attached to an agreement
 provolone	a mild Italian cheese
 psephological	relating to the study of elections and voting
 pshaw	an exclamation of impatience or contempt
+psionic	to do with powers of the mind, such as telepathy
 psst	a sound made to get someone's attention quietly
 psych	prepare mentally, or intimidate
 psychedelics	PSYCHEDELIC: a drug that alters perception
@@ -5070,6 +5542,7 @@ psychophysiologist	a specialist in the link between mind and bodily functions
 psychoses	PSYCHOSIS: a severe mental disorder in which contact with reality is lost
 psychosocial	involving both mind and social factors
 psychotropics	PSYCHOTROPIC: a drug that affects the mind
+psyop	an operation to influence what an enemy thinks
 puddly	full of small pools of water
 pudenda	the external genitals
 puggle	a baby echidna
@@ -5086,8 +5559,10 @@ punchy	forceful and vigorous
 puncturer	a person or thing that makes a small hole
 punditry	opinions given as an expert commentator
 punisher	a person who inflicts a penalty
+punny	making use of puns
 pupae	PUPA: an insect in the stage between larva and adult
 pupilage	the state or period of being a pupil
+pupper	a dog, affectionately
 puppeteering	the operating of puppets
 purified	PURIFY: make clean and free of impurities
 purloiner	a thief
@@ -5109,6 +5584,7 @@ qua	in the capacity of
 quadrennial	happening every four years
 quadrophonic	using four channels of sound
 quadrupole	a set of four electric or magnetic poles
+qualia	the felt qualities of experience, such as the redness of red
 quanta	QUANTUM: a discrete amount of energy
 quantified	QUANTIFY: express as an amount
 quantitation	the measuring of an amount
@@ -5117,10 +5593,13 @@ quarterfinalist	a competitor in a quarterfinal
 quatre	four
 quavery	trembling or shaky in sound
 quayside	the edge of a wharf
+qubit	the basic unit of information in quantum computing
+queef	a noisy release of air from the vagina
 queller	a person who puts down or suppresses
 quencher	something that satisfies thirst or puts out a flame
 quenda	a small Western Australian bandicoot
 queried	QUERY: ask a question about
+queso	a dip of melted cheese
 quickfire	following one another rapidly
 quilter	a person who makes padded stitched covers
 quinoa	a grain-like seed eaten as a food
@@ -5130,6 +5609,7 @@ quippers	QUIPPER: a person who makes witty remarks
 quivery	shaking slightly
 quizzes	QUIZ: a test of knowledge
 quo	a thing, as in status quo
+quoin	a wedge used to lock type in place for printing; the outer corner of a building
 quoited	QUOIT: throw a ring at a peg
 quoiting	QUOIT: throw a ring at a peg
 quokka	a small Australian marsupial that looks as if it is smiling
@@ -5140,6 +5620,7 @@ qwerty	the standard layout of an English keyboard
 rabbiter	a person who hunts rabbits
 rabblerouser	a person who stirs up a crowd
 rabblerousing	the stirring up of crowds
+racecar	a car built for racing
 racegoer	a person who attends horse races
 racemic	containing equal amounts of mirror-image molecules
 radiative	giving out energy as rays
@@ -5156,6 +5637,7 @@ radiosurgery	surgery using focused beams of radiation
 raga	a set of notes forming the basis of an Indian musical piece
 ragga	a style of dance music from Jamaica
 raggedy	torn, untidy or worn
+ragu	an Italian meat sauce for pasta
 ragworm	a marine worm used as fishing bait
 rah	a cheer
 railcard	a card that gives cheaper train fares
@@ -5166,6 +5648,7 @@ rallentandos	RALLENTANDO: a gradual slowing of the music
 rallied	RALLY: come together to support a cause
 ralph	vomit
 ramblings	RAMBLING: a long, wandering speech or walk
+rambutan	a tropical fruit with red, hairy skin
 ramen	Japanese noodles served in broth
 ramified	RAMIFY: branch out
 ramparted	RAMPART: fortify with a defensive wall
@@ -5206,12 +5689,15 @@ reappoint	appoint again
 reappointment	the act of appointing again
 rearers	REARER: a person who raises children or animals
 rearrested	REARREST: arrest again
+rearview	showing what is behind, as a car's mirror does
 reattach	attach again
 reauthorisation	renewed permission
 reauthorise	give official permission again
 reauthorization	renewed permission
 reauthorize	give official permission again
+rebalance	bring back into balance
 rebought	REBUY: buy again
+rebrand	give a product or company a new name or image
 rebuilt	REBUILD: build again
 reburied	REBURY: bury again
 rebuy	buy again
@@ -5247,11 +5733,13 @@ reconquest	the act of conquering again
 reconstitution	the act of rebuilding
 recopied	RECOPY: copy again
 recordable	able to be recorded
+recreationally	for enjoyment
 recta	RECTUM: the final section of the large intestine
 recyclables	RECYCLABLE: material that can be reprocessed
 recycler	a person who reprocesses used materials
 redback	a venomous Australian spider with a red stripe
 redcurrant	a small red edible berry
+redditor	someone who uses the website Reddit
 redecoration	the act of decorating again
 redeveloper	a person who rebuilds an area
 redial	dial again
@@ -5292,7 +5780,9 @@ refocusses	REFOCUS: focus again
 reformat	format again
 reformulation	the act of expressing in a new way
 refractor	something that bends light
+reframe	put in a new frame; express in a different way
 refreeze	freeze again
+refried	fried again, as Mexican beans are
 refroze	REFREEZE: freeze again
 refrozen	REFREEZE: freeze again
 refundable	able to be paid back
@@ -5301,6 +5791,7 @@ reg	registration
 regenerative	capable of growing back
 regex	a pattern used to match text in computing
 regexp	a pattern used to match text in computing
+reggaeton	a dance music from Puerto Rico with rap and Caribbean rhythms
 regionals	REGIONAL: a regional contest
 rego	vehicle registration
 regolith	the layer of loose rock covering solid rock
@@ -5310,8 +5801,10 @@ regrowth	new growth after cutting or damage
 rehab	treatment for addiction or injury
 reheater	a device that warms again
 rehire	hire again
+rehome	find a new home for, especially a pet
 rehydrate	restore water to
 reiki	a Japanese therapy based on channelling energy through the hands
+reimagine	think of or present in a new way
 reimbursable	able to be paid back
 reincorporated	REINCORPORATE: include again
 reinfection	a second infection
@@ -5336,6 +5829,7 @@ relearnt	RELEARN: learn something again, as after forgetting it
 releasable	able to be freed or issued
 relied	RELY: depend on
 relight	light again
+religionist	a religious person, especially a zealous one
 relinquisher	a person who gives up
 relisted	RELIST: list again
 relisten	listen again
@@ -5352,6 +5846,7 @@ rememberer	a person who recalls
 remix	a new version of a recording
 remodeler	a person who rebuilds
 remortgage	take out a new loan on a property
+rendang	a dry, spicy Indonesian curry of meat cooked in coconut milk
 renderer	a person or program that produces an image
 renegotiation	the act of discussing terms again
 renewables	RENEWABLE: a source of energy that does not run out
@@ -5364,6 +5859,7 @@ renumber	number again
 reoccupation	the act of taking possession again
 reoccupy	take possession again
 reoccur	happen again
+reoffend	commit another crime
 reorg	a reorganisation
 repack	pack again
 repackage	package again
@@ -5382,6 +5878,7 @@ replicator	something that makes copies
 replied	REPLY: answer
 repo	a store for a project's code; also the seizing of goods that haven't been paid for
 repopulate	fill with people or animals again
+repost	post again online; something posted again
 repricing	the act of setting a new price
 reprogram	program again
 reprogramme	programme again
@@ -5447,6 +5944,8 @@ rewarder	a person who gives a reward
 rewatch	watch again; a second viewing
 rewatchable	worth watching again
 rewatching	watching again; a second or later viewing
+rewild	return land to its wild state
+rewilding	returning land to its wild state
 rewindable	able to be wound back
 rewinder	a device that winds something back
 reworkings	REWORKING: a revised version of something
@@ -5467,13 +5966,16 @@ rhombi	RHOMBUS: a four-sided shape with equal sides
 rhotic	pronouncing the letter r after a vowel
 ribbers	RIBBER: a person who teases others
 ribcage	the bony frame of ribs around the chest
+ribeye	a tender steak from the ribs
 ribosomal	relating to ribosomes, the cell parts that make proteins
 ricepaper	thin edible paper made from rice
 ricketily	in a shaky, unsteady way
 riddler	a person who poses riddles
+rideable	able to be ridden
 ridership	the number of people who use a public transport service
 rideshare	a shared ride, usually booked through an app
 ridesharing	sharing car rides, usually booked through an app
+riesling	a fragrant white wine, or the grape it is made from
 rifted	RIFT: split or break apart
 rifting	RIFT: split or break apart
 right	correct; also on the side opposite the left
@@ -5495,7 +5997,9 @@ roadblocked	ROADBLOCK: block with a barrier across a road
 roadblocking	ROADBLOCK: block with a barrier across a road
 roadholding	a vehicle's ability to grip the road
 roadie	a person who helps move and set up equipment for a band
+roadmap	a plan of the steps towards a goal
 roadshow	a touring show or promotion
+roadtrip	a long journey by car
 roadwork	repair or construction work on a road
 roadworthy	fit to be driven on roads
 robocall	an automated phone call with a recorded message
@@ -5503,6 +6007,7 @@ robotically	in the manner of a robot, without feeling or variation
 rocketeer	a person who builds or flies rockets
 rockhopper	a small crested penguin
 roger	message received and understood
+roguelike	a video game with random levels in which death is permanent
 rollaway	able to be rolled away on wheels
 rollercoaster	an amusement ride with steep tracks and sharp drops
 rollerskating	gliding on shoes fitted with wheels
@@ -5511,8 +6016,11 @@ rollmop	a pickled herring fillet rolled around onions
 rollout	the gradual introduction of a new product or service
 rollup	something rolled up, such as a hand-rolled cigarette
 romancers	ROMANCER: a person who woos another
+romcom	a romantic comedy
 rondeaux	RONDEAU: a poem with two rhymes and a repeated refrain
+ronin	a samurai without a master
 roo	kangaroo
+roofie	a sedative pill used to drug someone's drink
 roomsful	ROOMFUL: as much as fills a room
 rootkit	malicious software that hides its presence on a computer
 rooves	ROOF: the covering on top of a building
@@ -5528,6 +6036,7 @@ rotator	something that rotates
 roti	a flat round unleavened bread
 roughnecked	ROUGHNECK: work as a labourer on an oil rig
 roughnecking	ROUGHNECK: work as a labourer on an oil rig
+roulade	a filled roll of meat or sponge cake
 roundtrip	a journey to a place and back again
 roust	rouse or drive out roughly
 rousters	ROUSTER: a roustabout; a labourer
@@ -5536,7 +6045,10 @@ routinize	make into a regular routine
 roweled	ROWEL: prick with a small spiked wheel
 roweling	ROWEL: prick with a small spiked wheel
 rowhouse	one of a row of joined houses
+rubricate	mark or print in red
+rubricator	someone who added the red letters to a manuscript or early book
 ruched	RUCHE: gathered into pleats or folds
+ruckman	in Australian Rules, the player who contests the ball at a bounce
 ruddock	the European robin
 rue	to regret bitterly; also a bitter-smelling herb
 rugrat	a small child
@@ -5575,7 +6087,9 @@ salmonellae	SALMONELLA: bacteria that cause food poisoning
 saltie	a saltwater crocodile
 salvoes	SALVO: a simultaneous discharge of guns
 samadhi	a state of deep meditative concentration
+sambal	a hot Indonesian or Malaysian chilli relish
 samey	lacking variety
+samoyed	a thick-coated white dog from Siberia
 sanatoria	SANATORIUM: an institution for convalescents
 sancta	SANCTUM: a sacred place
 sanctioner	a person who gives approval or penalties
@@ -5603,6 +6117,7 @@ satirizer	a person who mocks with satire
 satnav	a vehicle navigation system using satellites
 saunaed	SAUNA: sit in a sauna
 saunaing	SAUNA: sit in a sauna
+sauvignon	a grape used for both white and red wines
 savvied	SAVVY: understood
 savvier	SAVVY: more shrewd and knowledgeable
 savviest	SAVVY: most shrewd and knowledgeable
@@ -5634,6 +6149,7 @@ schlepp	haul or carry with effort
 schlocky	cheap and of poor quality
 schmoe	a foolish or unlucky person
 schoolchildren	SCHOOLCHILD: a child who attends school
+schoolday	a day on which there is school
 schooler	a person who attends school
 schoolies	a holiday taken by school leavers after their final exams (Australian)
 schoolkid	a child who attends school
@@ -5650,10 +6166,12 @@ scorepad	a pad for recording scores
 scoresheet	a sheet for recording scores
 scowler	a person who frowns angrily
 scraggily	in a thin, untidy way
+scrapbooking	the hobby of keeping decorated scrapbooks
 scrapyard	a place where old metal and vehicles are dismantled
 scrawnily	in a thin, bony way
 screamy	tending to scream
 screechily	in a shrill, harsh way
+screenprint	print by forcing ink through a mesh; a picture printed this way
 screenprinting	printing through a stencilled mesh screen
 screensaver	a computer display that appears when idle
 screenshot	an image of what is shown on a screen
@@ -5667,6 +6185,7 @@ scried	SCRY: foretell by gazing into a crystal
 scrimshawed	SCRIMSHAW: carve or engrave on bone or ivory
 scrimshawing	SCRIMSHAW: carve or engrave on bone or ivory
 scriptoria	SCRIPTORIUM: a room in a monastery where manuscripts were copied
+scriptwriting	writing scripts for film, television or radio
 scrog	a stunted bush; brushwood
 scrollable	that can be scrolled through on a screen
 scrota	SCROTUM: the pouch of skin holding the testicles
@@ -5685,6 +6204,7 @@ scuzzy	dirty or unpleasant
 seadog	an experienced sailor
 seadragon	a fish related to the seahorse
 seafloor	the bottom of the sea
+seafoam	froth on the sea; a pale green
 seamer	a bowler who makes the ball deviate off the pitch
 searchable	able to be searched
 seasonality	the pattern of change with the seasons
@@ -5702,6 +6222,7 @@ segfault	a computer error caused by faulty memory access
 seismically	in terms of earthquakes
 seismicity	the frequency of earthquakes in an area
 seismographic	relating to recording earthquakes
+seitan	a meat substitute made from wheat gluten
 selectable	able to be chosen
 selenite	a clear crystalline form of gypsum
 selenological	relating to the study of the moon
@@ -5739,13 +6260,16 @@ serenata	a short cantata or serenade
 servery	a counter where food is served
 servicewoman	a woman in the armed forces
 servicewomen	SERVICEWOMAN: a woman in the armed forces
+sesquipedalian	having many syllables; given to using long words
 sestina	a poem of six stanzas with repeated end-words
+setlist	the songs a band plans to play at a concert
 settable	able to be set
 sevruga	a sturgeon whose roe is made into caviar
 sexily	in a sexually attractive way
 sexological	relating to the study of sex
 sexologist	a person who studies human sexuality
 sexology	the study of human sexuality
+sext	send a sexual text message; the message itself
 sexting	sending sexual messages by phone
 sextonship	the office of a sexton
 sfumato	a soft blending of tones in painting
@@ -5770,23 +6294,32 @@ sharped	SHARP: raised in musical pitch
 sharping	SHARP: raising in musical pitch
 sharpish	rather sharp or quickly
 shat	SHIT: expel waste from the bowels
+shawarma	spiced meat roasted on a spit, sliced and served in flatbread
 shaykh	SHEIKH: an Arab leader
 she	the female person mentioned
 sheave	a grooved wheel for a rope
 shedloads	SHEDLOAD: a very large amount
+sheesh	used to express annoyance or surprise
 sheila	a woman
 shellackings	SHELLACKING: a heavy defeat
 shellback	an experienced sailor
 sherif	SHARIF: a descendant of Muhammad
 shh	be quiet
+shiba	a small Japanese dog with a curled tail
 shied	SHY: moved suddenly aside in fear
 shimmied	SHIMMY: shake or vibrate
 shingleback	a stocky Australian lizard with rough scales
 shinnied	SHINNY: climbed using arms and legs
 shipboards	SHIPBOARD: the deck or side of a ship
 shipmaster	the captain of a merchant ship
+shiraz	a full-bodied red wine, or the grape it is made from
 shitfaced	very drunk
+shithole	a horrible place
 shitload	a very large amount
+shitpost	post something deliberately silly or provocative online; a post of this kind
+shitposting	posting deliberately silly or provocative things online
+shitshow	a chaotic mess
+shitstorm	a violent uproar or run of trouble
 shlepp	haul or carry with effort
 shlocky	cheap and of poor quality
 shockproof	resistant to damage from impact
@@ -5822,29 +6355,37 @@ showrunner	the person in overall charge of a television series
 showstopping	so impressive that it interrupts the show
 shrieker	a person who shrieks
 shriven	SHRIVE: hear the confession of and absolve
+shroom	a mushroom, especially a hallucinogenic one
 shrove	SHRIVE: hear the confession of and absolve
 shucker	a person who removes shells or husks
 shuddersome	causing shudders
 shunners	SHUNNER: a person who avoids someone
 shutoff	a device or act that stops a flow
+siamese	a slender cat with blue eyes and dark ears and paws
 sickener	something that disgusts or disappoints
 sickie	a day of sick leave
 sicko	a person with a disturbing or perverted mind
 sidearm	a weapon, such as a pistol, worn at the side
 sidearms	SIDEARM: a weapon worn at the side
+sideboob	the side of a breast showing beyond the clothing
 sideman	a supporting musician
 sidemen	SIDEMAN: a supporting musician
+sidenote	a note or remark aside from the main text
 sidesteppers	SIDESTEPPER: a person who evades something
 sidestroked	SIDESTROKE: swim on your side
 sidestroking	SIDESTROKE: swim on your side
 sifaka	a white lemur of Madagascar
 sigher	a person who sighs
 sighter	a person who sees something
+sightline	the line from someone's eye to what they are looking at
 sigil	a symbol with magical power
 signally	in a remarkable or striking way
 signori	SIGNORE: an Italian gentleman
+signup	the act of registering for something
 sim	a computer simulation game
+simp	fawn over someone who doesn't return the interest; someone who does so
 simpatico	likeable and in harmony
+simper	smile in a silly, self-conscious way
 simpleminded	lacking intelligence or complexity of thought
 simplified	SIMPLIFY: make easier
 simplistically	in an overly simple way
@@ -5854,12 +6395,14 @@ simulcasting	SIMULCAST: broadcast on more than one medium at once
 since	from a past time until now
 sinfonia	a symphony or short orchestral piece
 sinfully	in a wicked way
+singlehandedly	without help from anyone
 sinological	relating to the study of China
 siree	emphatic word added to yes or no
 sitatunga	a swamp-dwelling African antelope
 sites	SITE: a piece of land where something is or will be
 situ	in the original place
 situational	relating to a particular situation
+situationship	a romance that neither person has defined
 situp	an exercise lifting the trunk from lying down
 sizzler	something that is very hot
 ska	fast Jamaican music with an offbeat rhythm
@@ -5870,6 +6413,7 @@ skeevy	disreputable or unpleasant
 skeletally	in a manner relating to a skeleton
 skeletonize	reduce to a skeleton or outline
 skerrick	the smallest bit
+skerry	a small rocky island
 sketchpad	a pad of paper for drawing
 skilling	the process of teaching skills
 skirtings	SKIRTING: a board along the base of a wall
@@ -5879,6 +6423,7 @@ skittery	nervous and jumpy
 skiver	a person who avoids work
 skivvied	SKIVVY: worked as a servant
 skivvying	SKIVVY: working as a servant
+skua	a large brown seabird that steals other birds' food
 skullbones	SKULLBONE: a bone of the skull
 skunkish	like a skunk
 skunkworks	a small team working on secret innovative projects
@@ -5921,10 +6466,15 @@ slumberland	the state of sleep
 slumdog	a person who lives in a slum
 slumlord	a landlord who rents out poor housing
 slunk	SLINK: move quietly and furtively
+slushie	a flavoured drink of crushed ice
+slushier	SLUSHY: like melting snow
+slushiest	SLUSHY: like melting snow
 slutty	promiscuous
 smalltalk	polite conversation about trivial matters
 smarmed	SMARM: flatter in an insincere way
 smarming	SMARM: flattering in an insincere way
+smartarse	an irritatingly clever person
+smartass	an irritatingly clever person
 smarten	make neater
 smartphone	a mobile phone that works like a small computer
 smartwatch	a wristwatch with computing features
@@ -5941,11 +6491,15 @@ smit	SMITE: struck
 smokey	SMOKY: filled with smoke
 smokily	in a smoky way
 smoko	a short break from work
+smol	small and cute
 smolt	a young salmon going to the sea
+smoosh	squash
+smore	a toasted marshmallow and chocolate between two biscuits
 smote	SMITE: strike hard
 smudger	a person who smudges
 smudgily	in a smudgy way
 smurf	a blue cartoon character
+smush	crush or squash
 snacktime	the time for a snack
 snafu	a confused or bungled situation
 snakeskin	the skin of a snake
@@ -5966,6 +6520,8 @@ snoozy	sleepy or dull
 snorkeler	a person who swims with a breathing tube
 snouted	SNOUT: having a long nose
 snowblower	a machine that clears snow by blowing it away
+snowmelt	water from melting snow
+snowpack	a mass of packed snow lying on the ground
 snowploughed	SNOWPLOUGH: cleared with a plough for snow
 snowploughing	SNOWPLOUGH: clearing with a plough for snow
 snowplowed	SNOWPLOW: cleared with a plough for snow
@@ -5978,12 +6534,15 @@ snuggly	warm and cosy
 soaper	a soap opera
 soapflakes	SOAPFLAKE: thin pieces of soap for washing
 soarer	a person or thing that soars
+soba	Japanese buckwheat noodles
 sociolect	a form of language used by a social group
 sociopolitical	involving both social and political factors
+sockpuppet	a false online identity used to deceive
 sofabed	a sofa that converts into a bed
 softcore	mildly sexual
 softcover	a book with a flexible cover
 soggily	in a soaked way
+soju	a clear Korean spirit
 solaria	SOLARIUM: a room with large windows for sunlight
 soli	SOLO: a piece performed by one person
 solipsistic	holding that only your own mind is sure to exist
@@ -5993,6 +6552,7 @@ someone	some person
 something	a thing that is not named or not known
 somewhats	SOMEWHAT: to some extent
 songfest	an informal gathering for singing
+songline	in Aboriginal belief, a path across the land recorded in song
 songwriting	the writing of songs
 sonically	in terms of sound
 sonics	the science of sound
@@ -6006,6 +6566,7 @@ sootily	in a sooty way
 sophomoric	immature and overconfident
 sorbitol	a sweet alcohol used as a sugar substitute
 sorghum	a tropical cereal grass grown for grain, syrup and fodder
+sorites	the paradox of the heap: which grain's removal makes it no longer one
 sorta	sort of
 sortied	SORTIE: made a sudden attack from a position
 sortieing	SORTIE: making a sudden attack from a position
@@ -6022,11 +6583,14 @@ sourcebook	a book of original documents for study
 sourpussed	SOURPUSS: sullen and sour-faced
 south	the direction to the right of someone facing the sunrise
 southerns	SOUTHERN: a person from the south
+souvlaki	Greek pieces of meat grilled on a skewer
 sox	SOCKS: foot coverings
 spaceport	a base for launching spacecraft
 spacer	a piece that separates two objects
 spacetime	the four-dimensional union of space and time
 spake	SPEAK: said
+spammy	like spam
+spanakopita	a Greek pie of spinach and feta
 sparkie	an electrician
 sparky	an electrician
 sparrowhawk	a small hawk that preys on small birds
@@ -6039,6 +6603,8 @@ spectra	SPECTRUM: a band of colours or a range
 spectrally	in a ghostly way
 speculaas	a spiced Dutch shortcrust biscuit
 speedball	a mixture of heroin and cocaine
+speedrun	a playing of a video game as fast as possible; to do this
+speedrunner	someone who plays video games as fast as possible
 speedster	a fast driver or fast vehicle
 speleological	relating to the study of caves
 spellbook	a book of magic spells
@@ -6054,7 +6620,9 @@ spiffed	SPIFF: smartened up
 spindled	SPINDLE: pierced or shaped like a spindle
 spindling	SPINDLE: growing long and thin
 spinebill	a small honeyeater with a long curved bill
+spinifex	a spiny grass of the Australian desert
 spinoff	a product derived from an earlier one
+spinosaurus	a huge meat-eating dinosaur with a sail on its back
 spired	SPIRE: tapering to a point
 splanchnology	the study of the internal organs
 splittings	SPLITTING: the act of dividing
@@ -6079,6 +6647,8 @@ spousals	SPOUSAL: a marriage ceremony
 spreadable	able to be spread
 springhare	a large leaping African rodent
 springwood	the lighter wood formed in spring
+spruik	promote or advertise loudly in public
+spruiker	someone who loudly promotes a thing to passers-by
 spumone	an Italian layered ice cream
 spumoni	an Italian layered ice cream
 spurrier	a maker of spurs
@@ -6086,6 +6656,7 @@ sputterer	a person who sputters
 squabblesome	inclined to petty quarrels
 squaddie	a private soldier
 squamous	covered in scales
+squee	squeal with delight
 squeezebox	an accordion
 squeezy	able to be squeezed
 squelchily	in a squelching way
@@ -6103,11 +6674,13 @@ sriracha	a hot chilli and garlic sauce
 stabbings	STABBING: an attack with a knife
 staccati	STACCATO: in short detached notes
 staccatos	STACCATO: in short detached notes
+stackable	able to be stacked
 stadia	STADIUM: a large sports arena
 staffroom	a room for the teachers of a school
 stagestruck	obsessed with the theatre
 stairlift	a motorised chair on a staircase rail
 stallholder	a person who runs a market stall
+stan	be an obsessive fan of; a fan of this kind
 stancher	a person or thing that stops a flow
 stanchest	STAUNCH: most loyal
 standalone	able to operate independently
@@ -6116,6 +6689,7 @@ standup	comedy performed by one person on stage
 starburst	a pattern radiating from a centre
 starchily	in a stiff, formal way
 starfall	a shower of meteors
+starfighter	in science fiction, a small armed spacecraft
 starfruit	a yellow tropical fruit with a star-shaped cross-section
 starshine	the light of the stars
 starstruck	overawed by celebrity
@@ -6132,6 +6706,9 @@ staycation	a holiday spent at home
 stdio	standard input and output in programming
 steampunk	science fiction with Victorian steam-powered technology
 steelhead	a sea-going rainbow trout
+steelwork	the steel parts of a building
+steelworker	a worker engaged in making steel
+steelworks	a factory where steel is made
 stemware	glasses that have stems
 stenchy	foul-smelling
 steno	a stenographer
@@ -6142,17 +6719,21 @@ stepmum	the wife of your parent who is not your mother
 steppingstone	a stone to step on or a means of progress
 stereochemistry	the study of the spatial arrangement of atoms
 sterlet	a small sturgeon
+stet	let it stand: a proofreader's mark cancelling a correction
 stewarded	STEWARD: managed or looked after
 stewarding	STEWARD: managing or looking after
 stickies	STICKY: a sticky note
+stickman	a figure drawn with lines for its body and limbs
 stickybeak	a nosy person
 stiffed	STIFF: failed to pay or tip
 stiffing	STIFF: failing to pay or tip
+stiffy	an erection
 stilettoes	STILETTO: a woman's shoe with a thin high heel
 stimulator	something that stimulates
 stimulatory	causing stimulation
 stimuli	STIMULUS: something that prompts a reaction
 stockbroking	buying and selling shares for clients
+stollen	a rich German Christmas bread with fruit and marzipan
 stomata	STOMA: a small pore in a leaf
 stomatological	relating to the study of the mouth
 stomatologist	a specialist in diseases of the mouth
@@ -6169,6 +6750,7 @@ stormtrooper	a member of a violent Nazi militia
 storyboard	a series of sketches planning a film
 storytelling	the telling of tales
 storytime	a time for reading stories aloud
+stoush	a fight or argument
 stovetop	the cooking surface of a stove
 straightjacketed	STRAIGHTJACKET: restrained in a jacket that binds the arms
 straightjacketing	STRAIGHTJACKET: restraining in a jacket that binds the arms
@@ -6176,11 +6758,15 @@ straitjacketed	STRAITJACKET: restrained in a jacket that binds the arms
 straitjacketing	STRAITJACKET: restraining in a jacket that binds the arms
 strappy	having straps
 strata	STRATUM: a layer of rock or society
+strategise	plan how to reach a goal
+strategize	plan how to reach a goal
 stratigraphic	relating to the order of rock layers
 stratospheric	relating to the upper atmosphere or extremely high
+strawman	a weak version of an argument, set up to be easily knocked down
 streakily	in a way marked with streaks
 streamable	that can be streamed over the internet
 streetlamp	a light on a street
+streetscape	the look of a street
 stretchered	STRETCHER: carried on a stretcher
 stretchering	STRETCHER: carrying on a stretcher
 stretchmarks	STRETCHMARK: a streak on the skin from stretching
@@ -6196,9 +6782,11 @@ stript	STRIP: removed the covering from
 stripteased	STRIPTEASE: take off clothes in an erotic show
 stripteasing	STRIPTEASE: taking off clothes in an erotic show
 striven	STRIVE: try hard
+stroganoff	a dish of sliced beef in a sour cream sauce
 stroppers	STROPPER: a bad-tempered person
 stroppily	in a bad-tempered way
 structuralist	a person who studies underlying structures
+strummer	someone who strums
 strutters	STRUTTER: a person who walks proudly
 studlier	STUDLY: more muscular and masculine
 studliest	STUDLY: most muscular and masculine
@@ -6229,6 +6817,7 @@ subparagraph	a subdivision of a paragraph
 subplot	a secondary storyline
 subprime	relating to risky lending to borrowers with poor credit
 subregion	a division of a region
+subsea	beneath the surface of the sea
 substituent	an atom or group that replaces another in a molecule
 substrata	SUBSTRATUM: an underlying layer
 subteen	a child under thirteen
@@ -6237,6 +6826,7 @@ subtotaled	SUBTOTAL: added up part of a total
 subtotaling	SUBTOTAL: adding up part of a total
 subtype	a subdivision of a type
 suburbans	SUBURBAN: a person living in the suburbs
+subwoofer	a loudspeaker for very low notes
 subzero	below zero degrees
 succinate	a salt or ester of succinic acid
 succubi	SUCCUBUS: a female demon said to visit sleepers
@@ -6267,16 +6857,22 @@ supercar	a high-performance sports car
 superconducting	conducting electricity without resistance
 superconductive	able to conduct electricity without resistance
 superconductor	a material that conducts electricity without resistance
+supercontinent	a huge landmass that later split into continents
+superfast	extremely fast
 superfluid	a fluid that flows without friction
 superfood	a food regarded as especially nutritious
 superglue	a very strong quick-setting adhesive
 supergroup	a band formed from members of other famous bands
 superheated	SUPERHEAT: heated above boiling point without turning to vapour
 superhero	a hero with extraordinary powers
+superheroine	a female superhero
 superimposition	the placing of one thing over another
 superintendency	the office or work of a superintendent
+supermajority	a majority far above half, such as two-thirds
 supermassive	extremely large in mass
+supermoon	a full moon that looks larger because it is close to the earth
 supernovae	SUPERNOVA: a star that explodes brilliantly
+superpowered	having superhuman powers
 superset	a set that contains all the members of another
 supersize	make larger than normal
 superspreader	a person who infects many others
@@ -6285,8 +6881,10 @@ superstate	a very powerful state
 superstore	a very large shop
 superuser	a user with full control over a system
 supervillain	a villain with extraordinary powers
+superweapon	an extremely powerful weapon
 superwoman	a woman with extraordinary abilities
 superwomen	SUPERWOMAN: a woman with extraordinary abilities
+superyacht	a very large luxury yacht
 supplied	SUPPLY: provide
 suppurant	producing pus
 supramolecular	relating to systems above the molecular level
@@ -6300,7 +6898,11 @@ surprisings	SURPRISING: unexpected things
 surrogacy	the arrangement of bearing a child for another
 survivability	the ability to survive
 survivable	able to be survived
+sus	suspicious
+suss	work out or realise
+sussed	SUSS: work out or realise
 susses	SUSS: work out or investigate
+sussing	SUSS: work out or realise
 sustainably	in a way that can be kept up without depleting resources
 swamper	a person who cleans or helps with menial work
 swankily	in a showy, stylish way
@@ -6341,9 +6943,12 @@ symptomatology	the set of symptoms of a disease
 synagog	SYNAGOGUE: a Jewish place of worship
 synch	SYNC: operate at the same time
 synopses	SYNOPSIS: a brief summary
+synoptic	giving a general view of the whole
 synth	an electronic musical instrument
 syntheses	SYNTHESIS: the combining of parts into a whole
 synthetize	combine into a whole
+synthpop	pop music made mainly with synthesisers
+syrah	another name for shiraz
 sysadmin	a person who manages computer systems
 sysop	a person who operates a computer bulletin board
 systemically	throughout a whole system
@@ -6360,6 +6965,7 @@ tahr	a wild goat of the Himalayas with curved horns
 taiga	the coniferous forest belt of far northern regions
 tailbone	the small bone at the base of the spine
 tailer	a person or thing that follows or tails another
+takedown	a wrestling move that brings an opponent to the ground; a harsh criticism
 takkie	a rubber-soled canvas sports shoe
 talismanically	in the manner of a lucky charm
 talkback	a broadcast in which listeners phone in to take part
@@ -6370,9 +6976,14 @@ tamperer	a person who interferes with something without permission
 tamperproof	designed so it cannot be interfered with
 tandoori	cooked in a clay oven in the Indian style
 tangibles	TANGIBLE: something that can be touched or physically held
+tannic	having the bitter, drying taste of tannin
+tantra	a set of Hindu and Buddhist mystical teachings and rituals
+tantric	to do with tantra, the mystical teachings, or with slow, ritual sex
+tanuki	a Japanese wild dog that looks like a raccoon; a shape-shifter in folklore
 taramasalata	a creamy pink Greek dip made from fish roe
 tarantulae	TARANTULA: a large hairy spider
 tarball	a single file that bundles many files together
+tardigrade	a microscopic eight-legged animal that can survive almost anything
 tarmacked	TARMAC: surface a road with tar and crushed stone
 tarmacking	TARMAC: surface a road with tar and crushed stone
 tarnation	a mild exclamation of annoyance
@@ -6400,6 +7011,7 @@ taxying	TAXI: move slowly along the ground before takeoff or after landing
 teabag	a small porous pouch of tea leaves for brewing
 teabread	a sweet bread containing dried fruit, eaten sliced and buttered
 tealight	a small flat candle in a metal cup
+teardown	the taking apart of something
 tearer	a person or thing that rips
 teargasses	TEARGAS: a gas that makes the eyes water
 teaspoonsful	TEASPOONFUL: the amount a teaspoon holds
@@ -6416,16 +7028,21 @@ telegenic	looking attractive on television
 telekinetic	relating to moving objects by mind power alone
 telekinetically	by moving objects with the mind alone
 telemarketer	a person who sells by phoning people
+telemedicine	the treatment of patients by phone or video
+telepath	someone who can read minds
 telepathically	by communicating mind to mind without speech
 teleplay	a play written for television
+teleporter	a device that moves things instantly from one place to another
 telesales	selling by telephone
 teletext	a service that broadcasts text pages to television sets
 telethon	a long television broadcast to raise money for charity
 teletype	a machine that sends and prints typed messages over wires
 televisual	relating to television
+telework	work from home, linked by computer
 teleworker	a person who works from home using phone and internet links
 telnet	a protocol for logging in to a remote computer
 temped	TEMP: work as a temporary employee
+tempeh	an Indonesian food of fermented soya beans
 temperer	a person or thing that moderates or toughens
 tempi	TEMPO: the speed at which music is played
 temping	TEMP: work as a temporary employee
@@ -6443,6 +7060,7 @@ teratologist	a scientist who studies birth defects
 termini	TERMINUS: the final stop of a transport line
 terminologist	a person who studies or sets the terms used in a field
 terracotta	brownish-red baked clay used for pots and tiles
+terraform	change a planet so that people could live on it
 terrane	a block of the earth's crust bounded by faults
 terraria	TERRARIUM: a glass case for keeping plants or small land animals
 terrazzo	flooring made of chips of marble set in cement and polished
@@ -6479,10 +7097,12 @@ themselves	those very people or things
 thenceforward	from that time on
 thereunder	under that
 thereupon	immediately after that
+theropod	a two-legged dinosaur of the group that includes tyrannosaurus
 thesauri	THESAURUS: a book of words grouped by similar meaning
 these	the ones here, or the ones just mentioned
 theses	THESIS: a claim put forward to be argued, or a long piece of written research
 they	those people or things
+thicc	having full, attractive curves
 thicko	a stupid person
 thiever	a person who steals
 thine	belonging to you, in old-fashioned speech
@@ -6496,10 +7116,13 @@ thou	you, in old-fashioned speech
 thralled	THRALL: hold in bondage or fascination
 thralling	THRALL: hold in bondage or fascination
 threatener	a person who threatens
+thrifting	shopping for second-hand things
 thriven	THRIVE: grow or do well
 throatily	in a deep, husky voice
 thrombotic	relating to blood clots in vessels
+throuple	a couple with three people in it
 throve	THRIVE: grow or do well
+throwdown	a contest or challenge
 thru	through
 thuggish	violent and brutish
 thumbscrewed	THUMBSCREW: torture or pressure someone
@@ -6523,10 +7146,12 @@ tiffing	TIFF: have a minor quarrel
 tiggy	a children's chasing game; tag (Australian)
 tightener	a device or person that makes something tighter
 tightknit	closely bound together
+tiki	a carved Polynesian figure; a style of bar with a South Seas theme
 tikka	pieces of meat marinated in spices and cooked in a tandoor
 til	until
 till	until; also a cash drawer in a shop
 timbering	timber used for building
+timeframe	the period in which something is planned to happen
 timeout	a short break in play or activity
 timesaving	reducing the time needed
 timescale	the period over which something happens
@@ -6537,6 +7162,7 @@ timetabled	TIMETABLE: schedule at a particular time
 timetabling	TIMETABLE: schedule at a particular time
 timewaster	a person or thing that wastes time
 timezone	a region that keeps the same standard time
+tinea	a fungal infection of the skin, such as athlete's foot
 tinful	the amount a tin holds
 tingler	something that causes a prickling feeling
 tinglier	TINGLY: more prickling or thrilling
@@ -6584,6 +7210,7 @@ tony	stylish and fashionable
 toolbar	a row of buttons giving access to functions on a screen
 toolkit	a set of tools
 tooltip	a small box of help text shown when the pointer hovers over something
+toon	a cartoon character
 tootsies	TOOTSIE: a foot
 topflight	of the highest quality
 topographer	a person who maps the surface features of land
@@ -6596,6 +7223,7 @@ torquing	TORQUE: apply a twisting force to
 torsi	TORSO: the trunk of the body
 torsional	relating to twisting
 tost	TOSS: tossed
+tostada	a crisp fried tortilla with toppings
 totemically	in the manner of a totem
 totty	attractive young people seen as objects of desire
 touche	an acknowledgement of a good point made against you
@@ -6609,6 +7237,7 @@ toward	in the direction of
 towbar	a bar on a vehicle for hitching a trailer
 towelette	a small moist cloth for wiping hands
 towerlike	like a tower
+townhome	a house in a row, sharing walls with its neighbours
 townhouse	a house in a connected row
 townscape	the view or look of a town
 toxically	in a poisonous way
@@ -6617,9 +7246,13 @@ toyland	an imaginary land of toys
 traceability	the ability to be followed back to its origin
 tracheae	TRACHEA: the windpipe
 trackage	the railway tracks of a system; the right to run trains on another's track
+trackies	tracksuit trousers
 trackpad	a flat panel moved over with a finger to control a computer's pointer
+trackpants	tracksuit trousers
+trackside	beside a track
 tracksuit	a loose warm outfit worn for exercise
 tradable	able to be traded
+tradie	a tradesperson, such as a plumber or electrician
 trafficked	TRAFFIC: deal in illegal goods
 trafficking	dealing in illegal goods
 trailblazing	pioneering and leading the way
@@ -6627,6 +7260,7 @@ trailer	an unpowered vehicle towed behind a car or truck; also a short preview o
 trainable	able to be taught
 trainspotter	a person who collects train numbers as a hobby
 trainspotting	the hobby of recording train numbers
+trainwreck	a disaster that is hard to look away from
 trampolining	the sport of bouncing on a trampoline
 trans	relating to a gender different from the one assigned at birth
 transactional	relating to business dealings
@@ -6686,6 +7320,7 @@ trifecta	a bet picking the first three finishers in order
 triffid	a fictional walking, stinging plant from John Wyndham's novel The Day of the Triffids
 triffids	TRIFFID: a fictional walking, stinging plant from John Wyndham's novel The Day of the Triffids
 trifocals	glasses with lenses for near, middle and far vision
+trilemma	a choice between three unwelcome options
 triller	a person or thing that sings with a quavering sound
 tripwire	a wire that triggers something when disturbed
 triumphalism	excessive celebration of one's own success
@@ -6718,6 +7353,7 @@ truthiness	the quality of seeming true without evidence
 trysted	TRYST: meet in secret
 trysting	TRYST: meet in secret
 tsarists	TSARIST: a supporter of rule by tsars
+tuatara	a spiny, lizard-like New Zealand reptile, the last of its kind
 tucker	food (Australian informal)
 tuckshop	a school canteen (Australian)
 tufter	a person or machine that makes tufts
@@ -6727,6 +7363,7 @@ tuile	a thin curved crisp biscuit
 tumbledown	falling to pieces
 tumuli	TUMULUS: an ancient burial mound
 tunable	able to be tuned
+tuneup	an adjustment to make an engine run well
 tungara	a small frog of Central America
 tunneler	a person or animal that digs tunnels
 tunnelings	TUNNELING: the digging of tunnels
@@ -6734,6 +7371,7 @@ tunnellers	TUNNELLER: a person or animal that digs tunnels
 tunnellings	TUNNELLING: the digging of tunnels
 tuple	an ordered list of values
 tuppenny	costing twopence
+tupperware	plastic containers for storing food
 turbo	a turbocharger
 turbocharged	fitted with a turbocharger
 turbocharger	an engine device that uses exhaust gas to boost power
@@ -6746,8 +7384,11 @@ turtlenecked	wearing a high, close-fitting collar
 turves	TURF: squares of grass cut with soil
 tusklike	like a tusk
 tuxedoes	TUXEDO: a man's formal dinner jacket
+twangy	having a twang
 twas	it was
 tween	a child between about eight and twelve
+tweezer	a small pincer for picking up tiny things
+tweezers	small pincers for picking up tiny things
 twerk	dance with suggestive hip movements
 twiddly	fiddly and elaborate
 twink	a young, slim man
@@ -6757,6 +7398,7 @@ twitchily	in a nervous, jerky way
 twitchiness	nervous jerkiness
 twitchy	nervous and jerky
 tyke	a small child, especially a mischievous one
+tympan	the padded sheet behind the paper in a hand press; a drum
 tympana	TYMPANUM: the eardrum
 typewritten	produced on a typewriter
 typewrote	TYPEWRITE: write with a typewriter
@@ -6767,18 +7409,22 @@ tyrannically	in a harsh and oppressive way
 tyroes	TYRO: a beginner
 tzarists	TZARIST: a supporter of rule by tsars
 tzatziki	a Greek dip of yoghurt, cucumber and garlic
+udon	thick Japanese wheat noodles
 ufological	relating to the study of UFOs
 ufologist	a person who studies unidentified flying objects
 ufology	the study of unidentified flying objects
 ugh	an expression of disgust
 uh	a sound of hesitation
+uke	a ukulele
 ukelele	a small four-stringed guitar
 ulnae	ULNA: the inner bone of the forearm
 ultimata	ULTIMATUM: a final demand
+ultrafast	extremely fast
 ultrahigh	extremely high
 ultralight	extremely light
 ultras	ULTRA: an extremist
 ultrashort	extremely short
+ultrathin	extremely thin
 ululator	a person who wails loudly
 um	a sound of hesitation
 umami	the savoury taste found in meat and mushrooms
@@ -6790,6 +7436,9 @@ umped	UMP: act as umpire
 umping	UMP: act as umpire
 unbidden	not asked for
 unbreathable	unfit to be breathed
+uncheck	remove the tick from a box
+unchecked	not restrained or controlled
+uncial	a rounded capital script used in early manuscripts
 unconscionably	to an unreasonable or unfair degree
 unconstitutionality	the quality of breaking constitutional rules
 undecidability	the property of being impossible to settle as true or false by a fixed procedure
@@ -6798,6 +7447,7 @@ undecideds	UNDECIDED: a person who has not made up their mind
 underaged	below the legal age
 underappreciated	not valued enough
 underarms	UNDERARM: the armpit
+undercard	the lesser fights before the main bout
 undercook	cook for too short a time
 undercroft	a vaulted room under a church
 underemployment	having too little work or work below one's skill
@@ -6814,6 +7464,7 @@ underneaths	UNDERNEATH: the lower surface
 underpaid	UNDERPAY: pay too little
 underpinnings	the foundations supporting something
 underpowered	lacking sufficient power
+underreported	reported less than it should be
 underrepresented	not having enough members or examples
 underseas	beneath the sea
 underserved	not given enough service
@@ -6845,12 +7496,17 @@ uninstallable	unable to be removed from a computer
 uninstallers	UNINSTALLER: a program that removes software
 uninterruptible	impossible to interrupt
 unis	UNI: a university
+unlockable	able to be unlocked, as a level in a game is
 unmissable	too good to miss
+unmistakeable	impossible to mistake
 unmute	turn the sound back on
 unputdownable	so gripping that you cannot stop reading
 unrulily	in a disorderly way
 unsavourily	in a distasteful way
+unsaw	UNSEE: forget having seen
 unsearchable	impossible to search
+unsee	forget having seen
+unsees	UNSEE: forget having seen
 unshakeable	firm and unable to be shaken
 untestable	unable to be tested
 until	up to the time of
@@ -6860,10 +7516,14 @@ unwatchable	too bad or disturbing to watch
 unwinnable	impossible to win
 upcycle	make something of greater value out of things thrown away
 updater	a program or person that brings something up to date
+updo	a hairstyle with the hair pinned up
 updraught	an upward current of air
+upgradable	able to be upgraded
+upgradeable	able to be upgraded
 upheld	UPHOLD: support or confirm
 uplifter	something that raises spirits
 uplighter	a lamp that shines light upward
+uplink	a signal sent up to a satellite
 upon	on
 upperclassman	a student in the final years of school or college
 upperclassmen	UPPERCLASSMAN: a student in the final years of school or college
@@ -6895,6 +7555,7 @@ uvulars	UVULAR: a sound made with the back of the tongue near the uvula
 vacua	VACUUM: a space with no air
 vaginae	VAGINA: the passage from the womb to the outside of the body
 vaginally	by way of the vagina
+valerian	a plant whose root is used to aid sleep
 valving	VALVE: fit with a valve
 vampiric	like a vampire
 vampirize	prey on like a vampire
@@ -6915,6 +7576,7 @@ vegeburger	a burger made without meat
 vegges	VEGGIE: a vegetable
 veggieburger	a burger made without meat
 veiler	a person who covers with a veil
+velcro	a fastener of two strips that stick together; to fasten with it
 veneerer	a person who applies thin decorative wood to a surface
 venereological	relating to sexually transmitted diseases
 venereologist	a doctor who treats sexually transmitted diseases
@@ -6945,8 +7607,12 @@ vicelike	gripping tightly
 vicing	VICE: hold in a clamp
 victimologist	a person who studies victims of crime
 victimology	the study of victims of crime
+vid	a video
 videoconference	a meeting held by video link
 videoed	VIDEO: record on video
+videogame	a game played on a screen
+videographer	someone who makes videos
+videography	the making of videos
 videoing	VIDEO: record on video
 videophone	a telephone that shows the caller's picture
 videotex	an interactive system displaying text on a screen
@@ -6956,6 +7622,7 @@ vignetting	VIGNETTE: fade at the edges
 vilified	VILIFY: speak abusively about
 villanelle	a nineteen-line poem with two repeated rhymes
 villi	VILLUS: a tiny finger-like projection lining the gut
+vindaloo	a very hot Indian curry
 viperish	spiteful like a viper
 viperishly	in a spiteful way
 viperous	spiteful like a viper
@@ -7002,11 +7669,16 @@ wack	eccentric or bad
 wackoes	WACKO: an eccentric or crazy person
 wafter	a person or thing that carries gently through the air
 wagashi	traditional Japanese confectionery
+wagyu	a Japanese breed of cattle with richly marbled beef
 waiflike	thin and delicate like a neglected child
 waisted	having a waist of a particular kind
 waitlist	a list of people waiting for something to become available
 waitstaff	the waiters and waitresses in a restaurant
+wakame	an edible brown seaweed used in Japanese soups
+wakeboarded	WAKEBOARD: ride a board while towed behind a motorboat
+wakeboarding	riding a board while towed behind a motorboat
 wakener	a person who rouses others from sleep
+wakeup	a call or signal to wake
 waldo	a remote-controlled mechanical hand
 waled	WALE: mark with raised streaks
 waling	WALE: mark with raised streaks
@@ -7020,6 +7692,7 @@ wallower	a person who rolls about or indulges in something
 wanna	want to
 want	wish to have or do
 wantage	a shortage
+waratah	an Australian shrub with a large red flower, the emblem of New South Wales
 warez	pirated software
 warlockry	the practice of sorcery
 warmup	a period of preparation before exercise
@@ -7028,6 +7701,7 @@ warper	a person or thing that bends out of shape
 warrantied	WARRANTY: covered by a guarantee
 warrantying	WARRANTY: cover with a guarantee
 warted	WART: having warts
+washy	thin, watery or faint
 wast	were, in old-fashioned speech
 wastepaper	paper thrown away as rubbish
 watchable	pleasant to watch
@@ -7052,10 +7726,12 @@ waxily	in a pale, smooth way
 waxworker	a person who makes wax figures
 waylaid	WAYLAY: ambush
 waylayer	a person who lies in wait to ambush
+waypoint	a stopping place or marked point on a route
 wazoo	the backside
 we	you and I, or I and others
 weaner	a young animal just taken off its mother's milk
 weaponise	turn into a weapon
+wearables	WEARABLE: a small computer worn on the body, such as a smartwatch
 weaseled	WEASEL: act evasively
 weaseling	WEASEL: act evasively
 weaselly	sly and untrustworthy
@@ -7086,11 +7762,14 @@ werewolfish	like a werewolf
 werewolves	WEREWOLF: a person who turns into a wolf
 wert	were, in old-fashioned speech
 westing	distance travelled westward
+weta	a large, spiny, flightless New Zealand insect
 wetsuit	a close-fitting rubber suit worn for diving
 wetware	the human brain
+wharfie	someone who loads and unloads ships
 wharfinger	a person who owns or manages a wharf
 wharves	WHARF: a landing place for ships
 what	which thing
+whataboutism	answering a criticism by pointing to someone else's faults
 whatsername	a woman whose name you can't recall
 whatsisname	a man whose name you can't recall
 whatsit	something whose name you can't recall
@@ -7112,6 +7791,7 @@ whereon	on which
 whereto	to which
 whereupon	immediately after which
 wherewith	with which
+wherry	a light rowing boat; a sailing barge of the Norfolk Broads
 whether	introducing alternatives
 whew	an exclamation of relief
 which	what particular one
@@ -7145,19 +7825,25 @@ wholegrain	made from the entire grain
 wholewheat	made from the entire wheat grain
 whom	the object form of who
 whomever	the object form of whoever
+whomp	hit hard; defeat utterly
 whomsoever	the object form of whosoever
 whorish	like a prostitute
 whose	belonging to which person
 whosoever	whoever
+wicca	a modern pagan religion of witchcraft
+wiccan	a follower of the modern pagan religion of witchcraft
 wicketkeeper	the cricketer who stands behind the stumps
 wicking	WICK: draw moisture away by absorption
+widdershins	anticlockwise, thought unlucky
 widener	a person or thing that makes something broader
 widescreen	having a broad picture format
 wielder	a person who handles a weapon or power
 wienie	a frankfurter
+wifey	a wife
 wifi	a wireless connection to a local network and the internet
 wiki	a website that users can edit together
 wildcard	a symbol that stands for any characters in a search
+wildland	land left uncultivated
 wildling	a wild plant or animal
 wiled	WILE: lure
 wiling	WILE: lure
@@ -7208,14 +7894,17 @@ witters	WITTER: talk on and on about trivial matters
 wizening	WIZEN: dry up and shrivel
 wizens	WIZEN: dry up and shrivel
 wizzes	WIZ: an expert
+woah	used to express surprise
 wobbegong	an Australian shark with a flat body and mottled skin
 wodge	a thick lump or chunk
 wolves	WOLF: a wild dog that hunts in packs
 womble	walk in an aimless, ambling way
 womenfolk	the women of a family or community
+womenswear	clothes for women
 wonderstruck	filled with amazement
 wonga	money
 woodblock	a block of wood engraved for printing
+woodchip	a small chip of wood, or wallpaper with a rough surface made with them
 woodies	WOODIE: a wood-panelled station wagon
 wooding	WOOD: supply with timber
 woodlice	WOODLOUSE: a small crustacean found under logs
@@ -7224,6 +7913,7 @@ woofed	WOOF: bark
 woofing	WOOF: bark
 woolie	a woollen garment
 woollies	WOOLLY: a woollen garment
+woomera	an Aboriginal tool for throwing spears
 workability	the quality of being practicable
 workaround	a way of getting around a problem
 workfare	a scheme requiring benefit recipients to work
@@ -7245,6 +7935,7 @@ wrinklies	WRINKLY: an old person
 writable	able to be written to
 writeup	a written report or review
 wunderkind	a child prodigy
+xebec	a small three-masted Mediterranean sailing ship
 xenophobe	a person who fears or dislikes foreigners
 xor	a logical operation true if exactly one input is true
 xrefs	XREF: a cross-reference
@@ -7258,10 +7949,12 @@ yakka	hard work
 yam	the starchy tuber of a tropical climbing plant, eaten as a vegetable
 yammerer	a person who complains loudly
 yappers	YAPPER: a noisy small dog or talkative person
+yappy	given to yapping
 ye	you, in old-fashioned speech
 yeahs	YEAH: an affirmative reply
 years	YEAR: a period of 365 (or 366) days
 yecch	an expression of disgust
+yeet	throw hard
 yellowjacket	a wasp with yellow and black stripes
 yellowy	somewhat yellow
 yelper	a person or animal that gives sharp cries
@@ -7282,6 +7975,7 @@ yogin	a person who practises yoga
 yolked	YOLK: having a yellow part of an egg
 yonks	a very long time
 yoof	young people, in informal speech
+yorker	in cricket, a ball that bounces at the batter's feet
 yorkers	YORKER: a cricket ball pitched right at the batsman's feet
 you	the person being addressed
 your	belonging to you
@@ -7294,20 +7988,25 @@ yoyo	a toy that spins down and back up a string; also to go up and down repeated
 yuck	an exclamation of disgust
 yuhina	a small Asian songbird with a crest
 yuk	an exclamation of disgust
+yukata	a light cotton kimono
 yukky	disgusting
 yum	an exclamation of delight at good food
 yup	yes
 yuppify	make a place fashionable and expensive
 yuppy	a young, ambitious city professional
+zaatar	a Middle Eastern mix of thyme, sesame and sumac
 zaibatsu	a large Japanese business conglomerate
 zappy	lively and energetic
 zeppole	a deep-fried Italian doughnut
 zincked	ZINC: coated with zinc
 zincking	ZINC: coat with zinc
 zine	a small self-published magazine
+zinfandel	a red wine from California, or the grape it is made from
 zinged	ZING: move with a sharp humming sound
 zinging	ZING: move with a sharp humming sound
 zingy	lively and refreshing in taste
+zipline	a cable down which a person slides, hanging from a pulley
+zirconia	a hard white oxide, used to make imitation diamonds
 zitty	covered in pimples
 zombielike	like a mindless walking corpse
 zombification	turning a person into a mindless zombie

@@ -181,6 +181,7 @@ impact	the striking of one body against another
 impacted	wedged or packed in together
 impacter	something that strikes with force
 impacters	IMPACTER: something that strikes with force
+impactful	having a strong effect
 impacting	IMPACT: the striking of one body against another
 impacts	IMPACT: the striking of one body against another
 impair	make worse or less effective

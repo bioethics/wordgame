@@ -60,6 +60,7 @@ unanswerable	impossible to answer
 unanswered	not returned in kind
 unanticipated	not anticipated
 unapologetic	unwilling to make or express an apology
+unapologetically	not apologetically
 unappealing	not able to attract favorable attention
 unappealingly	in an unappealing manner
 unappetising	not appetizing in appearance, aroma, or taste
@@ -239,9 +240,14 @@ uncharitableness	the quality of being uncharitable
 uncharitably	not charitably
 uncharted	(of unknown regions) not yet surveyed or investigated
 unchaste	not chaste
+uncheck	remove the tick from a box
 unchecked	not restrained or controlled
+unchecking	UNCHECK: remove the tick from a box
+unchecks	UNCHECK: remove the tick from a box
 unchivalrous	offensively discourteous
 unchristian	not of a Christian faith
+uncial	a rounded capital script used in early manuscripts
+uncials	UNCIAL: a rounded capital script used in early manuscripts
 uncirculated	not circulated
 uncircumcised	not circumcised
 uncivil	lacking civility or good manners
@@ -464,6 +470,8 @@ underbid	bid lower than a competing bidder
 underbidding	UNDERBID: bid lower than a competing bidder
 underbids	UNDERBID: bid lower than a competing bidder
 underbrush	the brush (small trees and bushes and ferns etc.) growing beneath taller trees in a wood or forest
+undercard	the lesser fights before the main bout
+undercards	UNDERCARD: the lesser fights before the main bout
 undercarriage	framework that serves as a support for the body of a vehicle
 undercarriages	UNDERCARRIAGE: framework that serves as a support for the body of a vehicle
 undercharge	charge (someone) too little money
@@ -571,7 +579,10 @@ underpaying	UNDERPAY: pay too little
 underpayment	a payment smaller than needed or expected
 underpayments	UNDERPAYMENT: a payment smaller than needed or expected
 underpays	UNDERPAY: pay too little
+underperform	perform less well or with less success than expected
 underperformed	UNDERPERFORM: perform less well or with less success than expected
+underperforming	UNDERPERFORM: perform less well or with less success than expected
+underperforms	UNDERPERFORM: perform less well or with less success than expected
 underpin	support from beneath
 underpinned	UNDERPIN: support from beneath
 underpinning	UNDERPIN: support from beneath
@@ -587,6 +598,7 @@ underrate	make too low an estimate of
 underrated	UNDERRATE: make too low an estimate of
 underrates	UNDERRATE: make too low an estimate of
 underrating	UNDERRATE: make too low an estimate of
+underreported	reported less than it should be
 underrepresented	not having enough members or examples
 underscore	give extra weight to (a communication)
 underscored	UNDERSCORE: give extra weight to (a communication)
@@ -727,6 +739,9 @@ undisturbed	untroubled by interference or disturbance
 undivided	not separated into parts or shares; constituting an undivided unit
 undo	cancel, annul, or reverse an action or its effect
 undock	move out of a dock
+undocked	UNDOCK: move out of a dock
+undocking	UNDOCK: move out of a dock
+undocks	UNDOCK: move out of a dock
 undocumented	lacking necessary documents (as for e.g. permission to live or work in a country)
 undoer	a person who unfastens or unwraps or opens
 undoers	UNDOER: a person who unfastens or unwraps or opens
@@ -1153,6 +1168,7 @@ uniqueness	the quality of being one of a kind
 uniquer	UNIQUE: radically distinctive and without equal
 uniquest	UNIQUE: radically distinctive and without equal
 unironed	(of linens or clothes) not ironed
+unironically	not ironically
 unis	UNI: a university
 unisex	not distinguished on the basis of sex
 unison	two or more sounds or tones at the same pitch or in octaves
@@ -1256,6 +1272,7 @@ unloaders	not loaders
 unloading	the labor of taking a load of something off of or out of a vehicle or ship or container etc.
 unloads	UNLOAD: remove (cargo, people, etc.) from and leave
 unlock	open the lock of
+unlockable	able to be unlocked, as a level in a game is
 unlocked	not firmly fastened or secured
 unlocking	UNLOCK: open the lock of
 unlocks	UNLOCK: open the lock of
@@ -1315,6 +1332,7 @@ unmissable	too good to miss
 unmissed	not missed
 unmistakable	clearly evident to the mind
 unmistakably	without possibility of mistake
+unmistakeable	impossible to mistake
 unmitigated	not diminished or moderated in intensity or severity; sometimes used as an intensifier
 unmixed	not mixed with extraneous elements
 unmodified	not changed in form or character
@@ -1406,6 +1424,7 @@ unpins	UNPIN: remove the pins from; unfasten the pins of
 unplaced	not one of the first three in a race or competition
 unplanned	without apparent forethought or prompting or planning
 unplayable	not capable of or suitable for being played or played on
+unplayed	not played
 unpleasant	offensive or disagreeable; causing discomfort or unhappiness
 unpleasantly	in an unpleasant manner
 unpleasantness	the quality of giving displeasure
@@ -1597,6 +1616,7 @@ unsavory	morally offensive
 unsavourily	in a distasteful way
 unsavouriness	the quality of being unsavoury
 unsavoury	morally offensive
+unsaw	UNSEE: forget having seen
 unsay	take back what one has said
 unsaying	UNSAY: take back what one has said
 unsays	UNSAY: take back what one has said
@@ -1636,6 +1656,7 @@ unseating	UNSEAT: remove from political office
 unseats	UNSEAT: remove from political office
 unseaworthy	unfit for a voyage
 unsecured	not firmly fastened or secured
+unsee	forget having seen
 unseeded	not seeded; used of players of lesser skill
 unseeing	not consciously observing
 unseemlier	UNSEEMLY: not in keeping with accepted standards of what is right or proper in polite society
@@ -1643,6 +1664,7 @@ unseemliest	UNSEEMLY: not in keeping with accepted standards of what is right or
 unseemliness	a lack of consideration for others
 unseemly	not in keeping with accepted standards of what is right or proper in polite society
 unseen	not seen or perceived
+unsees	UNSEE: forget having seen
 unsegmented	having a body that is not divided into segments
 unsegregated	rid of segregation; having had segregation ended
 unselfconscious	not self-conscious
@@ -1873,6 +1895,7 @@ unusual	not usual or common or ordinary
 unusually	to a remarkable degree or extent
 unutterable	defying expression or description
 unutterably	to an inexpressible degree
+unvaccinated	not vaccinated
 unvaried	lacking variety
 unvarnished	free from any effort to soften to disguise
 unvarying	unvarying in nature
@@ -1885,6 +1908,7 @@ unventilated	not ventilated
 unverifiable	(of e.g. evidence) not objective or easily verified
 unverified	lacking proof or substantiation
 unversed	not having had extensive practice
+unviable	not viable
 unvisited	not visited
 unvoiced	produced without vibration of the vocal cords
 unwaged	not waged

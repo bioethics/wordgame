@@ -87,6 +87,7 @@ valencies	VALENCY: a property of atoms or radicals; their combining power given 
 valency	a property of atoms or radicals; their combining power given in terms of the number of hydrogen atoms (or the equivalent)
 valentine	a card sent or given (as to a sweetheart) on Saint Valentine's Day
 valentines	VALENTINE: a card sent or given (as to a sweetheart) on Saint Valentine's Day
+valerian	a plant whose root is used to aid sleep
 vales	VALE: a long depression in the surface of the land that usually contains a river
 valet	a manservant who acts as a personal attendant to his employer
 valeted	VALET: a manservant who acts as a personal attendant to his employer
@@ -106,6 +107,8 @@ validly	with validity; in a valid manner
 validness	the quality of having legal force or effectiveness
 valise	a small overnight bag for short trips
 valises	VALISE: a small overnight bag for short trips
+valkyrie	one of the maidens of Odin who chose heroes to be slain in battle and conducted them to Valhalla
+valkyries	VALKYRIE: one of the maidens of Odin who chose heroes to be slain in battle and conducted them to Valhalla
 valley	a long depression in the surface of the land that usually contains a river
 valleys	VALLEY: a long depression in the surface of the land that usually contains a river
 valor	the qualities of a hero or heroine; exceptional or heroic courage when facing danger (especially in battle)

@@ -1,3 +1,4 @@
+frabjous	wonderful, in Lewis Carroll's word
 fracas	noisy quarrel
 fracases	FRACAS: noisy quarrel
 frack	extract gas by fracturing rock with pressurised fluid
@@ -59,10 +60,15 @@ franchises	FRANCHISE: an authorization to sell a company's goods or services in 
 franchising	FRANCHISE: an authorization to sell a company's goods or services in a particular place
 franchisor	a company that grants franchises
 franchisors	FRANCHISOR: a company that grants franchises
+francium	a radioactive element of the alkali-metal group discovered as a disintegration product of actinium
 francophone	French-speaking
 francophones	FRANCOPHONE: French-speaking
 francs	FRANC: the basic monetary unit in many countries; equal to 100 centimes
 frangible	capable of being broken
+frangipane	pastry with a creamy almond-flavored filling
+frangipanes	FRANGIPANE: pastry with a creamy almond-flavored filling
+frangipani	a tropical tree with sweet-scented flowers
+frangipanis	FRANGIPANI: a tropical tree with sweet-scented flowers
 frank	characterized by directness in manner or speech; without subtlety or evasion
 franked	FRANK: characterized by directness in manner or speech; without subtlety or evasion
 franker	FRANK: characterized by directness in manner or speech; without subtlety or evasion
@@ -79,6 +85,8 @@ frantic	excessively agitated; distraught with fear or other violent emotion
 frantically	in an uncontrolled manner
 frappe	thick milkshake containing ice cream
 frappes	FRAPPE: thick milkshake containing ice cream
+frappuccino	a blended iced coffee drink
+frappuccinos	FRAPPUCCINO: a blended iced coffee drink
 frat	a social club for male undergraduates
 fraternal	like or characteristic of or befitting a brother
 fraternally	in a brotherly manner
@@ -123,6 +131,8 @@ freakiest	FREAKY: strange and somewhat frightening
 freaking	FREAK: a person or animal that is markedly unusual or deformed
 freakish	conspicuously or grossly unconventional or unusual
 freakishly	unpredictably
+freakout	an attack of panic or anger
+freakouts	FREAKOUT: an attack of panic or anger
 freaks	FREAK: a person or animal that is markedly unusual or deformed
 freaky	strange and somewhat frightening
 freckle	a small brownish spot (of the pigment melanin) on the skin
@@ -144,6 +154,7 @@ freebooter	someone who takes spoils or plunder (as in war)
 freebooters	FREEBOOTER: someone who takes spoils or plunder (as in war)
 freeborn	born free of free parents
 freed	FREE: grant freedom to; free from confinement
+freediving	diving deep on a single breath
 freedman	a person who has been freed from slavery
 freedmen	FREEDMAN: a person who has been freed from slavery
 freedom	the condition of being free; the power to act or speak or think without externally imposed restraints
@@ -170,7 +181,9 @@ freeloading	FREELOAD: live off somebody's generosity
 freeloads	FREELOAD: live off somebody's generosity
 freely	in a free manner
 freeman	a person who is not a serf or a slave
+freemason	a member of a widespread secret fraternal order pledged to mutual assistance and brotherly love
 freemasonry	Freemasons collectively
+freemasons	FREEMASON: a member of a widespread secret fraternal order pledged to mutual assistance and brotherly love
 freemen	FREEMAN: a person who is not a serf or a slave
 freephone	a phone number that is free to call
 freepost	a postal service where the recipient pays
@@ -290,6 +303,10 @@ friendly	characteristic of or befitting a friend
 friends	FRIEND: a person you know well and regard with affection and trust
 friendship	the state of being friends (or friendly)
 friendships	FRIENDSHIP: the state of being friends (or friendly)
+friendzone	the position of being seen only as a friend by someone you want; to put someone there
+friendzoned	FRIENDZONE: the position of being seen only as a friend by someone you want; to put someone there
+friendzones	FRIENDZONE: the position of being seen only as a friend by someone you want; to put someone there
+friendzoning	FRIENDZONE: the position of being seen only as a friend by someone you want; to put someone there
 frier	flesh of a medium-sized young chicken suitable for frying
 friers	FRIER: flesh of a medium-sized young chicken suitable for frying
 fries	FRY: be excessively hot
@@ -329,10 +346,14 @@ fringes	FRINGE: the outside boundary or surface of something
 fringing	FRINGE: the outside boundary or surface of something
 fripperies	FRIPPERY: something of little value or significance
 frippery	something of little value or significance
+frisbee	a light, plastic disk about 10 inches in diameter; propelled with a flip of the wrist for recreation or competition
+frisbees	FRISBEE: a light, plastic disk about 10 inches in diameter; propelled with a flip of the wrist for recreation or competition
 frisk	search as for concealed weapons by running the hands rapidly over the clothing and through the pockets
 frisked	FRISK: search as for concealed weapons by running the hands rapidly over the clothing and through the pockets
 frisker	one who frisks
 friskers	FRISKER: one who frisks
+frisket	the frame that holds the paper in place on a hand press
+friskets	FRISKET: the frame that holds the paper in place on a hand press
 friskier	FRISKY: playful like a lively kitten
 friskiest	FRISKY: playful like a lively kitten
 friskily	in a playfully frisky manner
@@ -471,6 +492,7 @@ frowziest	FROWZY: negligent of neatness especially in dress and person; habitual
 frowzily	in an untidy, stale-smelling way
 frowziness	the quality of being frowzy
 frowzy	negligent of neatness especially in dress and person; habitually dirty and unkempt
+froyo	frozen yoghurt
 froze	FREEZE: stop moving or become immobilized
 frozen	turned into ice; affected by freezing or by long and severe cold
 frozenly	in a frozen way

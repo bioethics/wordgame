@@ -26,9 +26,12 @@ fibrillation	muscular twitching involving individual muscle fibers acting withou
 fibrils	FIBRIL: a very slender natural or synthetic fiber
 fibrin	a white insoluble fibrous protein formed by the action of thrombin on fibrinogen when blood clots; it forms a network that traps red cells and platelets
 fibrinogen	a protein present in blood plasma; converts to fibrin when blood clots
+fibro	building board made from cement and fibre, common in old Australian houses
 fibroblast	a cell from which connective tissue develops
 fibroblasts	FIBROBLAST: a cell from which connective tissue develops
 fibroid	benign tumor containing fibrous tissue (especially in the uterus)
+fibromyalgia	a condition causing pain and tiredness throughout the body
+fibros	FIBRO: building board made from cement and fibre, common in old Australian houses
 fibrosis	development of excess fibrous connective tissue in an organ
 fibrotic	relating to an excess of fibrous tissue
 fibrous	having or resembling fibers especially fibers used in making cordage such as those of jute
@@ -335,6 +338,7 @@ finned	FIN: organ of locomotion and balance in fishes and some other aquatic ani
 finning	FIN: organ of locomotion and balance in fishes and some other aquatic animals
 finny	having fins
 fins	FIN: organ of locomotion and balance in fishes and some other aquatic animals
+fintech	technology used in banking and finance
 fiord	a long narrow inlet of the sea between steep cliffs; common in Norway
 fiords	FIORD: a long narrow inlet of the sea between steep cliffs; common in Norway
 fir	any of various evergreen trees of the genus Abies; chiefly of upland areas
@@ -402,6 +406,8 @@ firewater	any strong spirits (such as strong whisky or rum)
 firewood	wood used for fuel
 firework	(usually plural) a device with an explosive that burns at a low rate and with colored flames; can be used to illuminate areas or send signals etc.
 fireworks	FIREWORK: (usually plural) a device with an explosive that burns at a low rate and with colored flames; can be used to illuminate areas or send signals etc.
+firie	a firefighter
+firies	FIRIE: a firefighter
 firing	the act of firing weapons or artillery at an enemy
 firings	FIRING: the act of firing weapons or artillery at an enemy
 firm	marked by firm determination or resolution; not shakable

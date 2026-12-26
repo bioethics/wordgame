@@ -55,3 +55,4 @@ awoke	AWAKE: stop sleeping
 awoken	AWAKE: stop sleeping
 awol	absent without permission
 awry	turned or twisted toward one side
+aww	used to express tenderness or sympathy

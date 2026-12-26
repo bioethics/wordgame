@@ -205,6 +205,7 @@ allocations	ALLOCATION: a share set aside for a specific purpose
 allopathic	of or relating to the practice of allopathy
 allophone	any of various acoustically different forms of the same phoneme
 allophones	ALLOPHONE: any of various acoustically different forms of the same phoneme
+allosaurus	late Jurassic carnivorous dinosaur; similar to but somewhat smaller than tyrannosaurus
 allot	give out
 allotment	a share set aside for a specific purpose
 allotments	ALLOTMENT: a share set aside for a specific purpose
@@ -290,6 +291,8 @@ alpine	relating to or characteristic of alps
 alpines	ALPINE: a plant that grows in mountain regions
 already	prior to a specified or implied time
 alright	in a satisfactory or adequate manner
+alsatian	a German shepherd dog
+alsatians	ALSATIAN: a German shepherd dog
 also	in addition
 alt	angular distance above the horizon (especially of a celestial object)
 altar	a raised structure on which gifts or sacrifices to a god are made
@@ -297,6 +300,8 @@ altared	furnished with an altar
 altarpiece	a painted or carved screen placed above and behind an altar or communion table
 altarpieces	ALTARPIECE: a painted or carved screen placed above and behind an altar or communion table
 altars	ALTAR: a raised structure on which gifts or sacrifices to a god are made
+altcoin	any cryptocurrency other than bitcoin
+altcoins	ALTCOIN: any cryptocurrency other than bitcoin
 alter	cause to change; make different; cause a transformation
 alterable	capable of being changed or altered in some characteristic
 alteration	an event that occurs when something passes from one state or phase to another

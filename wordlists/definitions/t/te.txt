@@ -39,6 +39,8 @@ teapots	TEAPOT: pot for brewing tea; usually has a spout and handle
 tear	separate or cause to separate abruptly
 tearaway	a reckless and impetuous person
 tearaways	TEARAWAY: a reckless and impetuous person
+teardown	the taking apart of something
+teardowns	TEARDOWN: the taking apart of something
 teardrop	a drop of the clear salty saline solution secreted by the lacrimal glands
 teardrops	TEARDROP: a drop of the clear salty saline solution secreted by the lacrimal glands
 teared	TEAR: separate or cause to separate abruptly
@@ -175,6 +177,7 @@ teetotaler	a total abstainer
 teetotalers	TEETOTALER: a total abstainer
 teetotaller	a total abstainer
 teetotallers	TEETOTALLER: a total abstainer
+teflon	a material used to coat cooking utensils and in industrial applications where sticking is to be avoided
 telecast	a television broadcast
 telecasted	TELECAST: a television broadcast
 telecaster	a television broadcaster
@@ -213,6 +216,7 @@ telekinetically	by moving objects with the mind alone
 telemarketer	a person who sells by phoning people
 telemarketers	TELEMARKETER: a person who sells by phoning people
 telemarketing	the use of the telephone as an interactive medium for promotion and sales
+telemedicine	the treatment of patients by phone or video
 telemeter	any scientific instrument for observing events at a distance and transmitting the information back to the observer
 telemeters	TELEMETER: any scientific instrument for observing events at a distance and transmitting the information back to the observer
 telemetries	TELEMETRY: automatic transmission and measurement of data from remote sources by wire or radio or other means
@@ -221,8 +225,10 @@ teleological	of or relating to teleology
 teleologist	advocate of teleology
 teleologists	TELEOLOGIST: advocate of teleology
 teleology	a doctrine explaining phenomena by their ends or purposes
+telepath	someone who can read minds
 telepathic	communicating without apparent physical signals
 telepathically	by communicating mind to mind without speech
+telepaths	TELEPATH: someone who can read minds
 telepathy	apparent communication from one mind to another without using sensory perceptions
 telephone	electronic equipment that converts sound into electrical signals that can be transmitted over distances and then converts received signals back into sounds
 telephoned	TELEPHONE: electronic equipment that converts sound into electrical signals that can be transmitted over distances and then converts received signals back into sounds
@@ -239,6 +245,8 @@ teleplays	TELEPLAY: a play written for television
 teleport	transport by dematerializing at one point and assembling at another
 teleportation	a hypothetical mode of instantaneous transportation; matter is dematerialized at one place and recreated at another
 teleported	TELEPORT: transport by dematerializing at one point and assembling at another
+teleporter	a device that moves things instantly from one place to another
+teleporters	TELEPORTER: a device that moves things instantly from one place to another
 teleporting	TELEPORT: transport by dematerializing at one point and assembling at another
 teleports	TELEPORT: transport by dematerializing at one point and assembling at another
 teleprinter	a character printer connected to a telegraph that operates like a typewriter
@@ -270,9 +278,12 @@ televising	TELEVISE: broadcast via television
 television	broadcasting visual images of stationary or moving objects
 televisions	TELEVISION: broadcasting visual images of stationary or moving objects
 televisual	relating to television
+telework	work from home, linked by computer
+teleworked	TELEWORK: work from home, linked by computer
 teleworker	a person who works from home using phone and internet links
 teleworkers	TELEWORKER: a person who works from home using phone and internet links
-teleworking	employment at home while communicating with the workplace by phone or fax or modem
+teleworking	TELEWORK: work from home, linked by computer
+teleworks	TELEWORK: work from home, linked by computer
 telex	a character printer connected to a telegraph that operates like a typewriter
 telexed	TELEX: a character printer connected to a telegraph that operates like a typewriter
 telexes	TELEX: a character printer connected to a telegraph that operates like a typewriter
@@ -294,6 +305,7 @@ temblors	TEMBLOR: shaking and vibration at the surface of the earth resulting fr
 temerity	fearless daring
 temp	a worker (especially in an office) hired on a temporary basis
 temped	TEMP: work as a temporary employee
+tempeh	an Indonesian food of fermented soya beans
 temper	a sudden outburst of anger
 tempera	pigment mixed with water-soluble glutinous materials such as size and egg yolk
 temperament	your usual mood
@@ -482,6 +494,7 @@ teratological	relating to the study of birth defects
 teratologist	a scientist who studies birth defects
 teratologists	TERATOLOGIST: a scientist who studies birth defects
 teratology	the branch of biology concerned with the development of malformations or serious deviations from the normal type of organism
+terbium	a metallic element of the rare earth group; used in lasers; occurs in apatite and monazite and xenotime and ytterbite
 tercentenaries	TERCENTENARY: the 300th anniversary (or the celebration of it)
 tercentenary	the 300th anniversary (or the celebration of it)
 teriyaki	beef or chicken or seafood marinated in spicy soy sauce and grilled or broiled
@@ -526,6 +539,10 @@ terraced	TERRACE: usually paved outdoor area adjoining a residence
 terraces	TERRACE: usually paved outdoor area adjoining a residence
 terracing	TERRACE: usually paved outdoor area adjoining a residence
 terracotta	brownish-red baked clay used for pots and tiles
+terraform	change a planet so that people could live on it
+terraformed	TERRAFORM: change a planet so that people could live on it
+terraforming	TERRAFORM: change a planet so that people could live on it
+terraforms	TERRAFORM: change a planet so that people could live on it
 terrain	a piece of ground having specific characteristics or military potential
 terrains	TERRAIN: a piece of ground having specific characteristics or military potential
 terrane	a block of the earth's crust bounded by faults
@@ -587,6 +604,8 @@ tessellates	TESSELLATE: fit together exactly, of identical shapes
 tessellating	TESSELLATE: fit together exactly, of identical shapes
 tessellation	the careful juxtaposition of shapes in a pattern
 tessellations	TESSELLATION: the careful juxtaposition of shapes in a pattern
+tesseract	the four-dimensional analogue of a cube
+tesseracts	TESSERACT: the four-dimensional analogue of a cube
 test	trying something to find out about it
 testable	able to be tested
 testament	a profession of belief

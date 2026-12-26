@@ -17,6 +17,7 @@ seafarers	SEAFARER: a man who serves as a sailor
 seafaring	used on the high seas
 seafloor	the bottom of the sea
 seafloors	SEAFLOOR: the bottom of the sea
+seafoam	froth on the sea; a pale green
 seafood	edible fish (broadly including freshwater fish) or shellfish or roe etc
 seafowl	a bird that frequents coastal waters and the open ocean: gulls; pelicans; gannets; cormorants; albatrosses; petrels; etc.
 seafront	the waterfront of a seaside town
@@ -334,6 +335,7 @@ seismological	of or concerned with seismology
 seismologist	a geophysicist who studies earthquakes and the mechanical characteristics of the Earth
 seismologists	SEISMOLOGIST: a geophysicist who studies earthquakes and the mechanical characteristics of the Earth
 seismology	the branch of geology that studies earthquakes
+seitan	a meat substitute made from wheat gluten
 seize	take hold of; grab
 seized	SEIZE: take hold of; grab
 seizes	SEIZE: take hold of; grab
@@ -783,6 +785,8 @@ sesame	East Indian annual erect herb; source of sesame seed or benniseed and ses
 sesames	SESAME: East Indian annual erect herb; source of sesame seed or benniseed and sesame oil
 sesquicentennial	the 150th anniversary (or the celebration of it)
 sesquicentennials	SESQUICENTENNIAL: the 150th anniversary (or the celebration of it)
+sesquipedalian	having many syllables; given to using long words
+sesquipedalians	SESQUIPEDALIAN: having many syllables; given to using long words
 sessile	permanently attached to a substrate; not free to move about
 session	a meeting for execution of a group's functions
 sessions	SESSION: a meeting for execution of a group's functions
@@ -791,6 +795,8 @@ sestinas	SESTINA: a poem of six stanzas with repeated end-words
 set	put into a certain place or abstract location
 setback	an unfortunate happening that hinders or impedes; something that is thwarting or frustrating
 setbacks	SETBACK: an unfortunate happening that hinders or impedes; something that is thwarting or frustrating
+setlist	the songs a band plans to play at a concert
+setlists	SETLIST: the songs a band plans to play at a concert
 sets	SET: put into a certain place or abstract location
 sett	rectangular paving stone with curved top; once used to make roads
 settable	able to be set
@@ -867,8 +873,10 @@ sexologists	SEXOLOGIST: a person who studies human sexuality
 sexology	the study of human sexuality
 sexpot	a young woman who is thought to have sex appeal
 sexpots	SEXPOT: a young woman who is thought to have sex appeal
+sext	send a sexual text message; the message itself
 sextant	a measuring instrument for measuring the angular distance between celestial objects; resembles an octant
 sextants	SEXTANT: a measuring instrument for measuring the angular distance between celestial objects; resembles an octant
+sexted	SEXT: send a sexual text message; the message itself
 sextet	a musical composition written for six performers
 sextets	SEXTET: a musical composition written for six performers
 sextette	six performers or singers who perform together
@@ -877,10 +885,19 @@ sexting	sending sexual messages by phone
 sexton	an officer of the church who is in charge of sacred objects
 sextons	SEXTON: an officer of the church who is in charge of sacred objects
 sextonship	the office of a sexton
+sexts	SEXT: send a sexual text message; the message itself
 sextuplet	the cardinal number that is the sum of five and one
 sextuplets	SEXTUPLET: the cardinal number that is the sum of five and one
 sexual	of or relating to or characterized by sexuality
+sexualise	make sexual, endow with sex, attribute sex to
+sexualised	SEXUALISE: make sexual, endow with sex, attribute sex to
+sexualises	SEXUALISE: make sexual, endow with sex, attribute sex to
+sexualising	SEXUALISE: make sexual, endow with sex, attribute sex to
 sexualities	SEXUALITY: the properties that distinguish organisms on the basis of their reproductive roles
 sexuality	the properties that distinguish organisms on the basis of their reproductive roles
+sexualize	make sexual, endow with sex, attribute sex to
+sexualized	SEXUALIZE: make sexual, endow with sex, attribute sex to
+sexualizes	SEXUALIZE: make sexual, endow with sex, attribute sex to
+sexualizing	SEXUALIZE: make sexual, endow with sex, attribute sex to
 sexually	with respect to sexuality
 sexy	marked by or tending to arouse sexual desire or interest

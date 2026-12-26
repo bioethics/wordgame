@@ -43,6 +43,8 @@ luge	a racing sled for one or two people
 luges	LUG: carry with difficulty
 luggage	cases used to carry belongings when traveling
 lugged	LUG: carry with difficulty
+lugger	LUG: carry with difficulty
+luggers	LUGGER: small fishing boat rigged with one or more lugsails
 lugging	LUG: carry with difficulty
 lughole	an ear
 lugholes	LUGHOLE: an ear
@@ -192,6 +194,9 @@ lute	chordophone consisting of a plucked instrument having a pear-shaped body, a
 lutenist	a musician who plays the lute
 lutenists	LUTENIST: a musician who plays the lute
 lutes	LUTE: chordophone consisting of a plucked instrument having a pear-shaped body, a usually bent neck, and a fretted fingerboard
+lutetium	a trivalent metallic element of the rare earth group; usually occurs in association with yttrium
+luthier	a craftsman who makes stringed instruments (as lutes or guitars or violins)
+luthiers	LUTHIER: a craftsman who makes stringed instruments (as lutes or guitars or violins)
 luv	love, as a term of address
 luvs	LUV: love, as a term of address
 luvvie	a theatrical person given to showy behaviour

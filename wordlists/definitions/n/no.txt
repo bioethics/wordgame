@@ -4,6 +4,7 @@ nobble	deprive of by deceit
 nobbled	NOBBLE: deprive of by deceit
 nobbles	NOBBLE: deprive of by deceit
 nobbling	NOBBLE: deprive of by deceit
+nobelium	a radioactive transuranic element synthesized by bombarding curium with carbon ions; 7 isotopes are known
 nobility	a privileged class holding hereditary titles
 noble	impressive in appearance
 nobleman	a titled peer of the realm
@@ -94,6 +95,7 @@ nonappearances	NONAPPEARANCE: failure to appear (especially as at court)
 nonattendance	the failure to attend
 nonbeliever	someone who refuses to believe (as in a divinity)
 nonbelievers	NONBELIEVER: someone who refuses to believe (as in a divinity)
+nonbinary	having a gender that is neither simply male nor simply female
 nonbinding	not legally obligatory
 nonbreakable	not able to be broken easily
 nonce	the present occasion
@@ -117,6 +119,7 @@ nonconforming	not conforming to established customs or doctrines especially in r
 nonconformist	a Protestant in England who is not a member of the Church of England
 nonconformists	NONCONFORMIST: a Protestant in England who is not a member of the Church of England
 nonconformity	unorthodoxy as a consequence of not conforming to expected standards or values
+nonconsensual	done without consent
 noncontagious	(of disease) not capable of being passed on
 noncontributory	not involving payments by the member
 noncooperation	refusal to work together
@@ -308,6 +311,10 @@ normalizing	NORMALIZE: make normal or cause to conform to a norm or standard
 normally	under normal conditions
 normals	NORMAL: conforming with or constituting a norm or standard or level or type or social norm; not abnormal
 normative	pertaining to giving directives or rules
+normativity	the quality of setting how things ought to be
+normcore	a style of deliberately plain, ordinary clothes
+normie	an ordinary, conventional person
+normies	NORMIE: an ordinary, conventional person
 norms	NORM: a standard or model or pattern regarded as typical
 north	the direction to the left of someone facing the sunrise
 northbound	moving toward the north

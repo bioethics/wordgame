@@ -29,6 +29,8 @@ microbiological	relating to the study of microscopic organisms
 microbiologist	a specialist in microbiology
 microbiologists	MICROBIOLOGIST: a specialist in microbiology
 microbiology	the branch of biology that studies microorganisms and their effects on humans
+microbiome	all the microbes living in a body or place
+microbiomes	MICROBIOME: all the microbes living in a body or place
 microblog	a very short blog post
 microblogs	MICROBLOG: a very short blog post
 microbrew	beer made in a small brewery
@@ -65,6 +67,7 @@ microfilming	MICROFILM: film on which materials are photographed at greatly redu
 microfilms	MICROFILM: film on which materials are photographed at greatly reduced size; useful for storage; a magnification system is used to read the material
 microfinance	small-scale financial services for poor people
 microfloppies	MICROFLOPPY: a small floppy computer disk
+microgram	one millionth (1/1,000,000) gram
 micrograms	MICROGRAM: one millionth (1/1,000,000) gram
 microgravity	the condition of very weak gravity
 microlight	a very light small aircraft
@@ -156,6 +159,7 @@ midpoints	MIDPOINT: a point equidistant from the ends of a line or the extremiti
 midrange	in the middle of a range
 midriff	the middle area of the human torso (usually in front)
 midriffs	MIDRIFF: the middle area of the human torso (usually in front)
+midseason	the middle of a season
 midsection	the middle area of the human torso (usually in front)
 midsections	MIDSECTION: the middle area of the human torso (usually in front)
 midship	the middle part of a ship
@@ -274,6 +278,8 @@ militiaman	a member of the militia; serves only during emergencies
 militiamen	MILITIAMAN: a member of the militia; serves only during emergencies
 militias	MILITIA: civilians trained as soldiers but not part of the regular army
 milk	a white nutritious liquid secreted by mammals and used as food by human beings
+milkbar	a corner shop selling milk, papers and sweets
+milkbars	MILKBAR: a corner shop selling milk, papers and sweets
 milkcap	edible mushroom
 milked	MILK: a white nutritious liquid secreted by mammals and used as food by human beings
 milker	cattle that are reared for their milk
@@ -575,6 +581,7 @@ mired	MIRE: a soft wet area of low-lying land that sinks underfoot
 mires	MIRE: a soft wet area of low-lying land that sinks underfoot
 mirier	MIRY: (of soil) soft and watery
 miriest	MIRY: (of soil) soft and watery
+mirin	a sweet Japanese rice wine used in cooking
 miriness	the quality of being miry
 miring	MIRE: a soft wet area of low-lying land that sinks underfoot
 mirror	polished surface that forms images by reflecting light
@@ -595,6 +602,7 @@ misaligned	MISALIGN: align imperfectly or badly
 misalignment	the spatial property of things that are not properly aligned
 misalliance	an unsuitable alliance (especially with regard to marriage)
 misalliances	MISALLIANCE: an unsuitable alliance (especially with regard to marriage)
+misandry	hatred of men
 misanthrope	someone who dislikes people in general
 misanthropes	MISANTHROPE: someone who dislikes people in general
 misanthropic	hating mankind in general
@@ -817,6 +825,7 @@ misogynistic	hating women in particular
 misogynists	MISOGYNIST: a misanthrope who dislikes women in particular
 misogyny	hatred of women
 misperception	a wrong understanding of something
+misperceptions	MISPERCEPTION: a wrong understanding of something
 misplace	place (something) where one cannot find it again
 misplaced	put in the wrong place or position
 misplaces	MISPLACE: place (something) where one cannot find it again
@@ -944,6 +953,7 @@ mistrusts	MISTRUST: regard as untrustworthy; regard with suspicion; have no fait
 mists	MIST: a thin fog with condensation near the ground
 misty	filled or abounding with fog or mist
 mistype	type wrongly
+mistyped	MISTYPE: make a mistake in typing
 mistypes	MISTYPE: type wrongly
 mistyping	MISTYPE: type wrongly
 misunderstand	interpret in the wrong way
@@ -990,8 +1000,14 @@ mixing	the act of mixing together
 mixologist	an employee who mixes and serves alcoholic drinks at a bar
 mixologists	MIXOLOGIST: an employee who mixes and serves alcoholic drinks at a bar
 mixology	skill in preparing mixed drinks
+mixtape	a homemade recording of favourite songs
+mixtapes	MIXTAPE: a homemade recording of favourite songs
 mixture	a substance consisting of two or more substances mixed together (not in fixed proportions and not with chemical bonding)
 mixtures	MIXTURE: a substance consisting of two or more substances mixed together (not in fixed proportions and not with chemical bonding)
+mixup	a confusion of one thing with another
+mixups	MIXUP: a confusion of one thing with another
+mizen	the mast behind the main mast, or its sail
+mizens	MIZEN: the mast behind the main mast, or its sail
 mizzen	third mast from the bow in a vessel having three or more masts; the after and shorter mast of a yawl, ketch, or dandy
 mizzenmast	third mast from the bow in a vessel having three or more masts; the after and shorter mast of a yawl, ketch, or dandy
 mizzenmasts	MIZZENMAST: third mast from the bow in a vessel having three or more masts; the after and shorter mast of a yawl, ketch, or dandy

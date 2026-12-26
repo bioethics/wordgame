@@ -44,6 +44,7 @@ dysphoric	generalized feeling of distress
 dysplasia	abnormal development (of organs or cells) or an abnormal structure resulting from such growth
 dyspnea	difficult or labored respiration
 dyspnoea	difficult or labored respiration
+dysprosium	a trivalent metallic element of the rare earth group; forms compounds that are highly magnetic
 dystonia	a disorder of involuntary muscle contractions
 dystopia	state in which the conditions of life are extremely bad as from deprivation or oppression or terror
 dystopian	as bad as can be; characterized by human misery
