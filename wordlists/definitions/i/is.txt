@@ -32,6 +32,7 @@ isometric	of or involving muscular contraction in which tension increases while 
 isometrics	muscle-building exercises (or a system of musclebuilding exercises) involving muscular contractions against resistance without movement (the muscles contracts but the length of the muscle does not change)
 isomorphic	having similar appearance but genetically different
 isomorphism	similarity or identity of form or shape or structure
+isomorphisms	ISOMORPHISM: similarity or identity of form or shape or structure
 isopod	any of various small terrestrial or aquatic crustaceans with seven pairs of legs adapted for crawling
 isopropyl	a chemical group found in rubbing alcohol
 isosceles	(of a triangle) having two sides of equal length

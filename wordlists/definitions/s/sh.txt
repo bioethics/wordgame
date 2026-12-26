@@ -15,6 +15,8 @@ shacks	SHACK: small crude shelter used as a dwelling
 shad	herring-like food fishes that migrate from the sea to fresh water to spawn
 shade	relative darkness caused by light rays being intercepted by an opaque body
 shaded	protected from heat and light with shade or shadow
+shader	a program that works out light and colour in computer graphics
+shaders	SHADER: a program that works out light and colour in computer graphics
 shades	SHADE: relative darkness caused by light rays being intercepted by an opaque body
 shadier	SHADY: filled with shade
 shadiest	SHADY: filled with shade

@@ -3,6 +3,9 @@ cyanide	an extremely poisonous salt of hydrocyanic acid
 cyanobacteria	predominantly photosynthetic prokaryotic organisms containing a blue pigment in addition to chlorophyll; occur singly or in colonies in diverse habitats; important as phytoplankton
 cyanobacterium	a blue-green organism that makes food by photosynthesis
 cyanogen	a colorless toxic gas with a pungent almond odor; has been used in chemical warfare
+cyber	to do with computers and the internet
+cyberattack	an attempt to damage or break into a computer system
+cyberattacks	CYBERATTACK: an attempt to damage or break into a computer system
 cyberbullied	CYBERBULLY: to bully someone online
 cyberbullies	CYBERBULLY: to bully someone online
 cyberbully	to bully someone online
@@ -10,10 +13,13 @@ cyberbullying	CYBERBULLY: to bully someone online
 cybercafe	a cafe whose customers sit at computer terminals and log on to the internet while they eat and drink
 cybercafes	CYBERCAFE: a cafe whose customers sit at computer terminals and log on to the internet while they eat and drink
 cybercrime	crime committed using a computer and the internet to steal a person's identity or sell contraband or stalk victims or disrupt operations with malevolent programs
+cybercriminal	someone who commits crimes by computer
+cybercriminals	CYBERCRIMINAL: someone who commits crimes by computer
 cybernetic	of or relating the principles of cybernetics
 cybernetics	the field of science concerned with processes of communication and control (especially the comparison of these processes in biological and artificial systems)
 cyberpunk	a genre of fast-paced science fiction involving oppressive futuristic computerized societies
 cyberpunks	CYBERPUNK: a genre of fast-paced science fiction involving oppressive futuristic computerized societies
+cybersecurity	the protection of computers and networks from attack
 cybersex	sexual arousal involving communication on the internet
 cyberspace	a computer network consisting of a worldwide network of computer networks that use the TCP/IP network protocols to facilitate data transmission and exchange
 cyberspaces	CYBERSPACE: a computer network consisting of a worldwide network of computer networks that use the TCP/IP network protocols to facilitate data transmission and exchange

@@ -995,7 +995,9 @@ reexamines	REEXAMINE: look at again; examine again
 reexamining	REEXAMINE: look at again; examine again
 ref	the chief official (as in boxing or American football) who is expected to ensure fair play
 refactor	restructure computer code without changing what it does
+refactored	REFACTOR: restructure computer code without changing what it does
 refactoring	REFACTOR: restructure computer code without changing what it does
+refactors	REFACTOR: restructure computer code without changing what it does
 refashion	make new
 refashioned	REFASHION: make new
 refashioning	REFASHION: make new
@@ -1231,6 +1233,7 @@ regenerative	capable of growing back
 regent	someone who rules during the absence or incapacity or minority of the country's monarch
 regents	REGENT: someone who rules during the absence or incapacity or minority of the country's monarch
 regex	a pattern used to match text in computing
+regexes	REGEX: a pattern used to match text in computing
 regexp	a pattern used to match text in computing
 regexps	REGEXP: a pattern used to match text in computing
 reggae	popular music originating in the West Indies; repetitive bass riffs and regular chords played on the off beat by a guitar
@@ -2052,6 +2055,7 @@ replied	REPLY: answer
 replies	REPLY: a statement (either spoken or written) that is made to reply to a question or request or criticism or accusation
 reply	a statement (either spoken or written) that is made to reply to a question or request or criticism or accusation
 replying	REPLY: a statement (either spoken or written) that is made to reply to a question or request or criticism or accusation
+repo	a store for a project's code; also the seizing of goods that haven't been paid for
 repopulate	fill with people or animals again
 repopulated	REPOPULATE: fill with people or animals again
 repopulates	REPOPULATE: fill with people or animals again
@@ -2065,6 +2069,7 @@ reporter	a person who investigates and reports or edits news stories
 reporters	REPORTER: a person who investigates and reports or edits news stories
 reporting	the news as presented by reporters for newspapers or radio or television
 reports	REPORT: to give an account or representation of in words
+repos	REPO: a store for a project's code; also the seizing of goods that haven't been paid for
 repose	freedom from activity (work or strain or responsibility)
 reposed	REPOSE: freedom from activity (work or strain or responsibility)
 reposeful	affording physical or mental rest
@@ -2438,6 +2443,10 @@ resourcefully	in a resourceful manner
 resourcefulness	the quality of being able to cope with a difficult situation
 resources	RESOURCE: available source of wealth; a new or reserve supply that can be drawn upon when needed
 resourcing	RESOURCE: supply with what is needed
+respawn	come back to life in a video game
+respawned	RESPAWN: come back to life in a video game
+respawning	RESPAWN: come back to life in a video game
+respawns	RESPAWN: come back to life in a video game
 respect	(usually preceded by `in') a detail or point
 respectability	honorableness by virtue of being respectable and having a good reputation
 respectable	characterized by socially or conventionally acceptable morals

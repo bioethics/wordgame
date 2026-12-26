@@ -76,6 +76,7 @@ algologists	ALGOLOGIST: a scientist who studies algae
 algology	the branch of botany that studies algae
 algorithm	a precise rule (or set of rules) specifying how to solve some problem
 algorithmic	of or relating to or having the characteristics of an algorithm
+algorithmically	by means of an algorithm
 algorithms	ALGORITHM: a precise rule (or set of rules) specifying how to solve some problem
 alias	a name that has been assumed temporarily
 aliased	ALIAS: give a false or alternate name to

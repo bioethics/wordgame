@@ -24,6 +24,8 @@ habitues	HABITUE: a regular patron
 hacienda	the main house on a ranch or large estate
 haciendas	HACIENDA: the main house on a ranch or large estate
 hack	one who works hard at boring tasks
+hackathon	an event where people write software together against the clock
+hackathons	HACKATHON: an event where people write software together against the clock
 hacked	HACK: one who works hard at boring tasks
 hacker	someone who plays golf poorly
 hackers	HACKER: someone who plays golf poorly
@@ -38,6 +40,7 @@ hackneys	HACKNEY: a carriage for hire
 hacks	HACK: one who works hard at boring tasks
 hacksaw	saw used with one hand for cutting metal
 hacksaws	HACKSAW: saw used with one hand for cutting metal
+hacktivism	breaking into computer systems for a political cause
 hacktivist	a person who breaks into computers to make a political point
 hacktivists	HACKTIVIST: a person who breaks into computers to make a political point
 had	HAVE: have or possess, either in a concrete or an abstract sense

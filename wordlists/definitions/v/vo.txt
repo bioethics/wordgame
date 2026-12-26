@@ -156,6 +156,8 @@ vower	someone who makes a solemn promise to do something or behave in a certain 
 vowers	VOWER: someone who makes a solemn promise to do something or behave in a certain way
 vowing	VOW: make a vow; promise
 vows	VOW: make a vow; promise
+voxel	a point in a three-dimensional image, as a pixel is in a flat one
+voxels	VOXEL: a point in a three-dimensional image, as a pixel is in a flat one
 voyage	an act of traveling by water
 voyaged	VOYAGE: an act of traveling by water
 voyager	a traveler to a distant land (especially one who travels by sea)

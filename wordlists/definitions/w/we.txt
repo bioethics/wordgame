@@ -126,6 +126,7 @@ webmasters	WEBMASTER: a technician who designs or maintains a website
 webmistress	a woman who runs a website
 webmistresses	WEBMISTRESS: a woman who runs a website
 webpage	a document connected to the World Wide Web and viewable by anyone connected to the internet who has a web browser
+webpages	WEBPAGE: a document connected to the World Wide Web and viewable by anyone connected to the internet who has a web browser
 webs	WEB: an intricate network suggesting something that was formed by weaving or interweaving
 website	a computer connected to the internet that maintains a series of web pages on the World Wide Web
 websites	WEBSITE: a computer connected to the internet that maintains a series of web pages on the World Wide Web

@@ -80,6 +80,8 @@ kilned	KILN: dried or baked in an oven
 kilning	KILN: drying or baking in an oven
 kilns	KILN: a furnace for firing or burning or drying such things as porcelain or bricks
 kilo	one thousand grams; the basic unit of mass adopted under the Systeme International d'Unites
+kilobit	a unit of information equal to 1000 bits
+kilobits	KILOBIT: a unit of information equal to 1000 bits
 kilobyte	a unit of information equal to 1024 bytes
 kilobytes	KILOBYTE: a unit of information equal to 1024 bytes
 kilocycle	one thousand periods per second

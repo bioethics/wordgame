@@ -387,6 +387,8 @@ bookstore	a shop where books are sold
 bookstores	BOOKSTORE: a shop where books are sold
 bookworm	someone who spends a great deal of time reading
 bookworms	BOOKWORM: someone who spends a great deal of time reading
+boolean	having only two possible values, true or false, as in the logic named after George Boole
+booleans	BOOLEAN: having only two possible values, true or false, as in the logic named after George Boole
 boom	make a resonant sound, like artillery
 boombox	a large portable stereo
 boomboxes	BOOMBOX: a large portable stereo

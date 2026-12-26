@@ -258,6 +258,7 @@ deceptively	in a misleading way
 deceptiveness	the quality of being deceptive
 decibel	a logarithmic unit of sound intensity; 10 times the logarithm of the ratio of the sound intensity to some reference intensity
 decibels	DECIBEL: a logarithmic unit of sound intensity; 10 times the logarithm of the ratio of the sound intensity to some reference intensity
+decidability	the property of being settled as true or false by a fixed procedure
 decidable	able to be settled one way or the other
 decide	reach, make, or come to a decision about something
 decided	DECIDE: reach, make, or come to a decision about something
@@ -458,6 +459,7 @@ decrypt	convert code into ordinary language
 decrypted	DECRYPT: convert code into ordinary language
 decrypting	DECRYPT: convert code into ordinary language
 decryption	the activity of making clear or converting from code into plain text
+decrypts	DECRYPT: convert code into ordinary language
 dedicate	give entirely to a specific person, activity, or cause
 dedicated	devoted to a cause or ideal or purpose
 dedicatee	a person to whom a work is dedicated
@@ -480,6 +482,7 @@ deducting	DEDUCT: make a subtraction
 deduction	a reduction in the gross amount on which a tax is calculated; reduces taxes by the percentage fixed for the taxpayer's income bracket
 deductions	DEDUCTION: a reduction in the gross amount on which a tax is calculated; reduces taxes by the percentage fixed for the taxpayer's income bracket
 deductive	relating to logical deduction
+deductively	in a deductive way
 deducts	DEDUCT: make a subtraction
 deed	a legal document signed and sealed and delivered to effect a transfer of property and to show the legal right to possess it
 deeded	DEED: transfer by a legal document

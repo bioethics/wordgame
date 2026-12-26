@@ -5640,3 +5640,9 @@ zoologists
 zoology
 artefact
 artefacts
+asymptote
+asymptotes
+combinatorics
+mechatronics
+superset
+supersets

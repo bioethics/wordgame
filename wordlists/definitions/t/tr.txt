@@ -26,6 +26,8 @@ tracker	someone who tracks down game
 trackers	TRACKER: someone who tracks down game
 tracking	TRACK: a line or route along which something travels or moves
 trackless	having no tracks
+trackpad	a flat panel moved over with a finger to control a computer's pointer
+trackpads	TRACKPAD: a flat panel moved over with a finger to control a computer's pointer
 tracks	TRACK: a line or route along which something travels or moves
 tracksuit	a loose warm outfit worn for exercise
 tracksuits	TRACKSUIT: a loose warm outfit worn for exercise
@@ -845,6 +847,8 @@ troglodyte	someone who lives in a cave
 troglodytes	type genus of the Troglodytidae
 troika	a Russian carriage pulled by three horses abreast
 troikas	TROIKA: a Russian carriage pulled by three horses abreast
+trojan	a harmful program disguised as a useful one
+trojans	TROJAN: a harmful program disguised as a useful one
 troll	a supernatural creature (either a dwarf or a giant) that is supposed to live in caves or in the mountains
 trolled	TROLL: a supernatural creature (either a dwarf or a giant) that is supposed to live in caves or in the mountains
 troller	a fisherman who uses a hook and line

@@ -583,6 +583,7 @@ heterosexuality	a sexual attraction to (or sexual relations with) persons of the
 heterosexuals	HETEROSEXUAL: sexually attracted to members of the opposite sex
 heterozygous	having dissimilar alleles at corresponding chromosomal loci
 heuristic	a commonsense rule (or set of rules) intended to increase the probability of solving some problem
+heuristically	by rules of thumb, or by trial and error
 heuristics	HEURISTIC: a commonsense rule (or set of rules) intended to increase the probability of solving some problem
 hew	strike with an axe; cut down, strike
 hewed	HEW: strike with an axe; cut down, strike

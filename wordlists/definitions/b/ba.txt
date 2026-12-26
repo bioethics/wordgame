@@ -83,10 +83,13 @@ backdate	make effective from an earlier date
 backdated	BACKDATE: make effective from an earlier date
 backdates	BACKDATE: make effective from an earlier date
 backdating	BACKDATE: make effective from an earlier date
-backdoor	an entrance at the rear of a building
+backdoor	an entrance at the rear of a building; also a hidden way past a computer's security
+backdoors	BACKDOOR: an entrance at the rear of a building; also a hidden way past a computer's security
 backdrop	scenery hung at back of stage
 backdrops	BACKDROP: scenery hung at back of stage
 backed	BACK: in or to or toward a former location
+backend	the part of a website or program that users don't see
+backends	BACKEND: the part of a website or program that users don't see
 backer	invests in a theatrical production
 backers	BACKER: invests in a theatrical production
 backfield	the offensive football players who line up behind the linemen

@@ -44,6 +44,7 @@ onstage	situated or taking place on the area of a stage visible to the audience
 onto	to a position on
 ontogeny	the process of an individual organism growing organically; a purely biological unfolding of events involved in an organism changing gradually from a simple to a more complex level
 ontological	of or relating to ontology
+ontologies	ONTOLOGY: the metaphysical study of the nature of being and existence
 ontologist	a student of the nature of existence
 ontologists	ONTOLOGIST: a student of the nature of existence
 ontology	the metaphysical study of the nature of being and existence

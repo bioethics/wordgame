@@ -238,6 +238,7 @@ breaking	the act of breaking something
 breakneck	moving at very high speed
 breakout	an escape from jail
 breakouts	BREAKOUT: an escape from jail
+breakpoint	a place in a program where it is set to pause, so that it can be checked
 breakpoints	BREAKPOINT: a place where a program is paused
 breaks	BREAK: terminate
 breakthrough	a productive insight

@@ -333,7 +333,8 @@ honeymooner	someone recently married
 honeymooners	HONEYMOONER: someone recently married
 honeymooning	HONEYMOON: a holiday taken by a newly married couple
 honeymoons	HONEYMOON: a holiday taken by a newly married couple
-honeypot	South African shrub whose flowers when open are cup-shaped resembling artichokes
+honeypot	a pot for honey; also a decoy set to attract hackers or spies
+honeypots	HONEYPOT: a pot for honey; also a decoy set to attract hackers or spies
 honeys	HONEY: a sweet yellow liquid produced by bees
 honeysuckle	shrub or vine of the genus Lonicera
 honeysuckles	HONEYSUCKLE: shrub or vine of the genus Lonicera

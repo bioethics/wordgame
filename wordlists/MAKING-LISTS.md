@@ -521,6 +521,22 @@ What the session history, the commits and the author's Drive show:
   Athlete's list all along without being playable), with RESHOOT and RETIE
   in every tense.
 
+- **26 December.** BOOLEAN was missing, because 3of6game leaves out whatever
+  dictionaries print with a capital, and most of them print Boole's. A net of
+  about 900 computing and logic words caught it and 99 more. The rule used, for
+  specialised words only: a word joins if its Zipf frequency (the `wordfreq`
+  Python package; the base-10 log of uses per billion words) is 2.0 or more and
+  it reads as a word rather than a piece of code; or if it completes a family
+  already here (WEBPAGE had no WEBPAGES, BREAKPOINTS no BREAKPOINT, FALSIFIABLE
+  no FALSIFIABILITY). A word's other forms come with it. BOOLEAN scores 2.95. Out by
+  frequency: TRILEMMA, CONTRAPOSITIVE, BICONDITIONAL, ENTHYMEME, SORITES,
+  BIJECTION. Out as code, abbreviation or proper name though common enough:
+  STRUCT, ENUM, NAND, ASCII, URL, UNICODE, SUBREDDIT, BAYESIAN. Out by judgement,
+  as programmers' shop talk: NAMESPACE, SUBNET, BOOTLOADER, PLAINTEXT,
+  MULTITHREADING, SERVERLESS. **Not a rule
+  for the whole dictionary**: 39% of it scores below 2.0, RUNTY (1.39) and
+  TRIFFID (1.45) included.
+
 Not found anywhere these sessions can reach: the tool or chat that produced
 the ranked lists and the later batches. The ranking, the drift into
 association and the noisy tails look like a word-similarity tool. The

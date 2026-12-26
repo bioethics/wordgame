@@ -133,6 +133,8 @@ changed	made or become different in nature or form
 changeless	not subject or susceptible to change or variation in form or quality or nature
 changeling	a child secretly exchanged for another in infancy
 changelings	CHANGELING: a child secretly exchanged for another in infancy
+changelog	a list of what was altered in each version of a program
+changelogs	CHANGELOG: a list of what was altered in each version of a program
 changeover	an event that results in a transformation
 changeovers	CHANGEOVER: an event that results in a transformation
 changer	a person who changes something
@@ -710,6 +712,8 @@ chipping	CHIP: a small fragment of something broken off from the whole
 chippings	CHIPPING: the act of chipping something
 chippy	a carpenter
 chips	CHIP: a small fragment of something broken off from the whole
+chipset	a group of microchips designed to work together
+chipsets	CHIPSET: a group of microchips designed to work together
 chiral	not identical to its mirror image
 chiromancer	fortuneteller who predicts your future by the lines on your palms
 chiromancers	CHIROMANCER: fortuneteller who predicts your future by the lines on your palms

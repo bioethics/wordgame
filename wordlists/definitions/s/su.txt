@@ -820,6 +820,8 @@ supersede	take the place or move into the position of
 superseded	SUPERSEDE: take the place or move into the position of
 supersedes	SUPERSEDE: take the place or move into the position of
 superseding	SUPERSEDE: take the place or move into the position of
+superset	a set that contains all the members of another
+supersets	SUPERSET: a set that contains all the members of another
 supersize	make larger than normal
 supersized	SUPERSIZE: make larger than normal
 supersizes	SUPERSIZE: make larger than normal

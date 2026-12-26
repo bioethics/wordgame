@@ -535,6 +535,7 @@ tautness	the physical condition of being stretched or strained
 tautog	large dark-colored food fish of the Atlantic coast of North America
 tautogs	TAUTOG: large dark-colored food fish of the Atlantic coast of North America
 tautological	repetition of same sense in different words
+tautologically	in a way that says the same thing twice, or is true by definition
 tautologies	TAUTOLOGY: useless repetition
 tautologist	a person who says the same thing twice over in different words
 tautologists	TAUTOLOGIST: a person who says the same thing twice over in different words

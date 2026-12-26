@@ -1264,6 +1264,10 @@ autoclave
 autoclaved
 autoclaves
 autoclaving
+autocomplete
+autocompleted
+autocompletes
+autocompleting
 autocorrect
 autocorrected
 autocorrecting
@@ -6801,6 +6805,7 @@ decrying
 decrypt
 decrypted
 decrypting
+decrypts
 dedicate
 dedicated
 dedicates
@@ -9199,6 +9204,10 @@ enchant
 enchanted
 enchanting
 enchants
+encipher
+enciphered
+enciphering
+enciphers
 encircle
 encircled
 encircles
@@ -20449,6 +20458,10 @@ prejudice
 prejudiced
 prejudices
 prejudicing
+preload
+preloaded
+preloading
+preloads
 prelude
 preluded
 preludes
@@ -22196,6 +22209,8 @@ reexamined
 reexamines
 reexamining
 ref
+refactored
+refactors
 refashion
 refashioned
 refashioning
@@ -23051,6 +23066,10 @@ resound
 resounded
 resounding
 resounds
+respawn
+respawned
+respawning
+respawns
 respect
 respected
 respecting

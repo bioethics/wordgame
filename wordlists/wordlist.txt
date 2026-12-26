@@ -782,6 +782,8 @@ addlepate
 addlepated
 addles
 addling
+addon
+addons
 address
 addressable
 addressed
@@ -1667,6 +1669,7 @@ algologists
 algology
 algorithm
 algorithmic
+algorithmically
 algorithms
 alias
 aliased
@@ -3908,6 +3911,8 @@ asymmetrically
 asymmetries
 asymmetry
 asymptomatic
+asymptote
+asymptotes
 asymptotic
 asymptotically
 asynchronous
@@ -4267,6 +4272,10 @@ autobiography
 autochthonous
 autoclave
 autoclaves
+autocomplete
+autocompleted
+autocompletes
+autocompleting
 autocorrect
 autocorrected
 autocorrecting
@@ -4590,9 +4599,12 @@ backdated
 backdates
 backdating
 backdoor
+backdoors
 backdrop
 backdrops
 backed
+backend
+backends
 backer
 backers
 backfield
@@ -7863,6 +7875,8 @@ bookstore
 bookstores
 bookworm
 bookworms
+boolean
+booleans
 boom
 boombox
 boomboxes
@@ -8422,6 +8436,7 @@ breaking
 breakneck
 breakout
 breakouts
+breakpoint
 breakpoints
 breaks
 breakthrough
@@ -11434,6 +11449,8 @@ changed
 changeless
 changeling
 changelings
+changelog
+changelogs
 changeover
 changeovers
 changer
@@ -12011,6 +12028,8 @@ chipping
 chippings
 chippy
 chips
+chipset
+chipsets
 chiral
 chiromancer
 chiromancers
@@ -13324,6 +13343,8 @@ coddled
 coddles
 coddling
 code
+codebase
+codebases
 coded
 codeine
 codename
@@ -13761,6 +13782,7 @@ combers
 combination
 combinations
 combinatorial
+combinatorics
 combine
 combined
 combiner
@@ -14260,6 +14282,7 @@ compulsorily
 compulsory
 compunction
 compunctions
+computability
 computable
 computation
 computational
@@ -16051,6 +16074,7 @@ counterespionage
 counterexample
 counterexamples
 counterfactual
+counterfactuals
 counterfeit
 counterfeited
 counterfeiter
@@ -17531,6 +17555,9 @@ cyanide
 cyanobacteria
 cyanobacterium
 cyanogen
+cyber
+cyberattack
+cyberattacks
 cyberbullied
 cyberbullies
 cyberbully
@@ -17538,10 +17565,13 @@ cyberbullying
 cybercafe
 cybercafes
 cybercrime
+cybercriminal
+cybercriminals
 cybernetic
 cybernetics
 cyberpunk
 cyberpunks
+cybersecurity
 cybersex
 cyberspace
 cyberspaces
@@ -18216,6 +18246,7 @@ deceptively
 deceptiveness
 decibel
 decibels
+decidability
 decidable
 decide
 decided
@@ -18416,6 +18447,7 @@ decrypt
 decrypted
 decrypting
 decryption
+decrypts
 dedicate
 dedicated
 dedicatee
@@ -18438,6 +18470,7 @@ deducting
 deduction
 deductions
 deductive
+deductively
 deducts
 deed
 deeded
@@ -22473,6 +22506,8 @@ droopingly
 droops
 droopy
 drop
+dropdown
+dropdowns
 dropkick
 dropkicks
 droplet
@@ -24005,6 +24040,10 @@ enchiladas
 enchiridia
 enchiridion
 enchiridions
+encipher
+enciphered
+enciphering
+enciphers
 encircle
 encircled
 encirclement
@@ -24422,6 +24461,8 @@ ensuring
 entail
 entailed
 entailing
+entailment
+entailments
 entails
 entangle
 entangled
@@ -24822,6 +24863,8 @@ erasing
 erasure
 erasures
 ere
+ereader
+ereaders
 erect
 erected
 erecter
@@ -25054,6 +25097,7 @@ ethereal
 ethereality
 ethereally
 etherealness
+ethernet
 ethic
 ethical
 ethically
@@ -26388,6 +26432,7 @@ falsetto
 falsettos
 falsie
 falsies
+falsifiability
 falsifiable
 falsification
 falsifications
@@ -29390,6 +29435,8 @@ frontbench
 frontbencher
 frontbenchers
 fronted
+frontend
+frontends
 frontier
 frontiers
 frontiersman
@@ -29984,6 +30031,8 @@ gamelan
 gamelans
 gamely
 gameness
+gamepad
+gamepads
 gameplay
 gamer
 gamers
@@ -32695,6 +32744,8 @@ habitues
 hacienda
 haciendas
 hack
+hackathon
+hackathons
 hacked
 hacker
 hackers
@@ -32709,6 +32760,7 @@ hackneys
 hacks
 hacksaw
 hacksaws
+hacktivism
 hacktivist
 hacktivists
 had
@@ -34088,6 +34140,7 @@ heterosexuality
 heterosexuals
 heterozygous
 heuristic
+heuristically
 heuristics
 hew
 hewed
@@ -34731,6 +34784,7 @@ honeymooners
 honeymooning
 honeymoons
 honeypot
+honeypots
 honeys
 honeysuckle
 honeysuckles
@@ -38906,6 +38960,7 @@ isometric
 isometrics
 isomorphic
 isomorphism
+isomorphisms
 isopod
 isopropyl
 isosceles
@@ -39972,6 +40027,8 @@ kilned
 kilning
 kilns
 kilo
+kilobit
+kilobits
 kilobyte
 kilobytes
 kilocycle
@@ -44250,6 +44307,7 @@ mechanize
 mechanized
 mechanizes
 mechanizing
+mechatronics
 med
 medal
 medaled
@@ -44985,6 +45043,7 @@ middlebrows
 middleman
 middlemen
 middles
+middleware
 middleweight
 middleweights
 middling
@@ -46982,6 +47041,8 @@ multistoreys
 multistory
 multitask
 multitasked
+multitasker
+multitaskers
 multitasking
 multitasks
 multitude
@@ -49606,6 +49667,7 @@ onstage
 onto
 ontogeny
 ontological
+ontologies
 ontologist
 ontologists
 ontology
@@ -51932,6 +51994,8 @@ passageways
 passant
 passbook
 passbooks
+passcode
+passcodes
 passe
 passed
 passel
@@ -51969,6 +52033,7 @@ passivizing
 passkey
 passkeys
 passphrase
+passphrases
 passport
 passports
 password
@@ -52895,6 +52960,8 @@ perky
 perlite
 perm
 permafrost
+permalink
+permalinks
 permanence
 permanency
 permanent
@@ -53133,6 +53200,7 @@ pestling
 pesto
 pests
 pet
+petabyte
 petabytes
 petal
 petaled
@@ -55835,6 +55903,10 @@ preliminarily
 preliminary
 prelims
 preliterate
+preload
+preloaded
+preloading
+preloads
 prelude
 preludes
 premarital
@@ -55953,6 +56025,7 @@ preprint
 preprinted
 preprinting
 preprints
+preprogrammed
 preps
 prepubescent
 prepubescents
@@ -56407,6 +56480,7 @@ pro
 proactive
 proactively
 probabilistic
+probabilistically
 probabilities
 probability
 probable
@@ -56634,6 +56708,7 @@ programing
 programmable
 programmables
 programmatic
+programmatically
 programme
 programmed
 programmer
@@ -59845,7 +59920,9 @@ reexamines
 reexamining
 ref
 refactor
+refactored
 refactoring
+refactors
 refashion
 refashioned
 refashioning
@@ -60081,6 +60158,7 @@ regenerative
 regent
 regents
 regex
+regexes
 regexp
 regexps
 reggae
@@ -60902,6 +60980,7 @@ replied
 replies
 reply
 replying
+repo
 repopulate
 repopulated
 repopulates
@@ -60915,6 +60994,7 @@ reporter
 reporters
 reporting
 reports
+repos
 repose
 reposed
 reposeful
@@ -61288,6 +61368,10 @@ resourcefully
 resourcefulness
 resources
 resourcing
+respawn
+respawned
+respawning
+respawns
 respect
 respectability
 respectable
@@ -62361,6 +62445,7 @@ robocalling
 robocalls
 robot
 robotic
+robotically
 robotics
 robots
 robs
@@ -62968,6 +63053,7 @@ runt
 runtier
 runtiest
 runtime
+runtimes
 runtiness
 runts
 runty
@@ -65483,6 +65569,8 @@ shacks
 shad
 shade
 shaded
+shader
+shaders
 shades
 shadier
 shadiest
@@ -72136,6 +72224,8 @@ supersede
 superseded
 supersedes
 superseding
+superset
+supersets
 supersize
 supersized
 supersizes
@@ -73525,6 +73615,7 @@ tautness
 tautog
 tautogs
 tautological
+tautologically
 tautologies
 tautologist
 tautologists
@@ -75726,6 +75817,8 @@ tracker
 trackers
 tracking
 trackless
+trackpad
+trackpads
 tracks
 tracksuit
 tracksuits
@@ -76547,6 +76640,8 @@ troglodyte
 troglodytes
 troika
 troikas
+trojan
+trojans
 troll
 trolled
 troller
@@ -77779,6 +77874,7 @@ undeceive
 undeceived
 undeceives
 undeceiving
+undecidability
 undecidable
 undecided
 undecideds
@@ -78206,6 +78302,7 @@ unfairness
 unfaithful
 unfaithfully
 unfaithfulness
+unfalsifiable
 unfaltering
 unfamiliar
 unfamiliarity
@@ -80810,6 +80907,8 @@ vower
 vowers
 vowing
 vows
+voxel
+voxels
 voyage
 voyaged
 voyager
@@ -81604,6 +81703,7 @@ webmasters
 webmistress
 webmistresses
 webpage
+webpages
 webs
 website
 websites

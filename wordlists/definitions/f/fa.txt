@@ -223,6 +223,7 @@ falsetto	a male singing voice with artificially high tones in an upper register
 falsettos	FALSETTO: a male singing voice with artificially high tones in an upper register
 falsie	padding that is worn inside a brassiere
 falsies	FALSIE: padding that is worn inside a brassiere
+falsifiability	the property of being open to disproof by evidence
 falsifiable	capable of being tested (verified or falsified) by experiment or observation
 falsification	the act of rendering something false as by fraudulent changes (of documents or measures etc.) or counterfeiting
 falsifications	FALSIFICATION: the act of rendering something false as by fraudulent changes (of documents or measures etc.) or counterfeiting

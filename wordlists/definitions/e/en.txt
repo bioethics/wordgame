@@ -64,6 +64,10 @@ enchiladas	ENCHILADA: tortilla with meat filling baked in tomato sauce seasoned 
 enchiridia	ENCHIRIDION: a handbook or manual
 enchiridion	a concise reference book providing specific information about a subject or location
 enchiridions	ENCHIRIDION: a concise reference book providing specific information about a subject or location
+encipher	put into code
+enciphered	ENCIPHER: put into code
+enciphering	ENCIPHER: put into code
+enciphers	ENCIPHER: put into code
 encircle	form or draw a circle around
 encircled	confined on all sides
 encirclement	a war measure that isolates some area of importance to the enemy
@@ -481,6 +485,8 @@ ensuring	ENSURE: make certain of
 entail	have as a logical consequence
 entailed	ENTAIL: have as a logical consequence
 entailing	ENTAIL: have as a logical consequence
+entailment	something that follows logically from something else
+entailments	ENTAILMENT: something that follows logically from something else
 entails	ENTAIL: have as a logical consequence
 entangle	twist together or entwine into a confusing mass
 entangled	deeply involved especially in something complicated

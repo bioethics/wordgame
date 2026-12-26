@@ -1387,6 +1387,7 @@ book
 bookable
 booked
 bookish
+boolean
 booming
 boon
 boorish
@@ -2944,6 +2945,7 @@ cutter
 cutthroat
 cutting
 cyan
+cyber
 cybernetic
 cyclic
 cyclical
@@ -9741,6 +9743,7 @@ preppier
 preppiest
 preppy
 preprandial
+preprogrammed
 prepubescent
 prerecorded
 prerequisite
@@ -14100,6 +14103,7 @@ unfairer
 unfairest
 unfairly
 unfaithful
+unfalsifiable
 unfaltering
 unfamiliar
 unfashionable

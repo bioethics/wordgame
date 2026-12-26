@@ -22,6 +22,7 @@ ethereal	characterized by lightness and insubstantiality; as impalpable or intan
 ethereality	the quality of being light, delicate and heavenly
 ethereally	in a light, delicate, heavenly way
 etherealness	the quality of being ethereal
+ethernet	a system for joining computers in a network by cable
 ethic	the principles of right and wrong that are accepted by an individual or a social group
 ethical	of or relating to the philosophical study of ethics
 ethically	in an ethical manner; from an ethical point of view; according to ethics

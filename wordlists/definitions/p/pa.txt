@@ -916,6 +916,8 @@ passageways	PASSAGEWAY: a passage between rooms or between buildings
 passant	in walking position with right foreleg raised
 passbook	a record of deposits and withdrawals and interest held by depositors at certain banks
 passbooks	PASSBOOK: a record of deposits and withdrawals and interest held by depositors at certain banks
+passcode	a string of numbers or letters that unlocks something
+passcodes	PASSCODE: a string of numbers or letters that unlocks something
 passe	out of fashion
 passed	PASS: go across or through
 passel	(often followed by `of') a large number or amount or extent
@@ -953,6 +955,7 @@ passivizing	PASSIVIZE: put a verb into the passive voice
 passkey	key that secures entrance everywhere
 passkeys	PASSKEY: key that secures entrance everywhere
 passphrase	a sequence of words used as a password
+passphrases	PASSPHRASE: a sequence of words used as a password
 passport	a document issued by a country to a citizen allowing that person to travel abroad and re-enter the home country
 passports	PASSPORT: a document issued by a country to a citizen allowing that person to travel abroad and re-enter the home country
 password	a secret word or phrase known only to a restricted group

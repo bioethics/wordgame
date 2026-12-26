@@ -130,6 +130,7 @@ middlebrows	MIDDLEBROW: someone who is neither a highbrow nor a lowbrow
 middleman	someone who buys large quantities of goods and resells to merchants rather than to the ultimate customers
 middlemen	MIDDLEMAN: someone who buys large quantities of goods and resells to merchants rather than to the ultimate customers
 middles	MIDDLE: an area that is approximately central within some larger region
+middleware	software that connects other programs to each other
 middleweight	a professional boxer who weighs between 155 and 160 pounds
 middleweights	MIDDLEWEIGHT: a professional boxer who weighs between 155 and 160 pounds
 middling	MIDDLE: an area that is approximately central within some larger region

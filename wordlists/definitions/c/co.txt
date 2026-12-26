@@ -193,6 +193,8 @@ coddled	CODDLE: treat with excessive indulgence
 coddles	CODDLE: treat with excessive indulgence
 coddling	CODDLE: treat with excessive indulgence
 code	a set of rules or principles or laws (especially written ones)
+codebase	all the source code of a program or project
+codebases	CODEBASE: all the source code of a program or project
 coded	CODE: a set of rules or principles or laws (especially written ones)
 codeine	derivative of opium; used as an antitussive (to relieve coughing) and an analgesic (to relieve pain)
 codename	a secret name used in place of a real one
@@ -630,6 +632,7 @@ combers	COMBER: a long curling sea wave
 combination	a collection of things that have been combined; an assemblage of separate parts or qualities
 combinations	COMBINATION: a collection of things that have been combined; an assemblage of separate parts or qualities
 combinatorial	relating to or involving combinations
+combinatorics	the mathematics of counting, choosing and arranging things
 combine	have or possess in combination
 combined	made or joined or united into one
 combiner	one that joins things together
@@ -1129,6 +1132,7 @@ compulsorily	in a manner that cannot be evaded
 compulsory	required by rule
 compunction	a feeling of deep regret (usually for some misdeed)
 compunctions	COMPUNCTION: a feeling of deep regret (usually for some misdeed)
+computability	the property of being solvable by a computer, given enough time
 computable	may be computed or estimated
 computation	the procedure of calculating; determining something by mathematical or logical methods
 computational	of or involving computation or computers
@@ -2918,6 +2922,7 @@ counterespionage	spying on the spies
 counterexample	refutation by example
 counterexamples	COUNTEREXAMPLE: refutation by example
 counterfactual	going counter to the facts (usually as a hypothesis)
+counterfactuals	statements about what would have happened if things had been different
 counterfeit	not genuine; imitating something superior
 counterfeited	COUNTERFEIT: not genuine; imitating something superior
 counterfeiter	someone who makes copies illegally

@@ -93,6 +93,7 @@ mechanize	make mechanical
 mechanized	equipped with machinery
 mechanizes	MECHANIZE: make mechanical
 mechanizing	MECHANIZE: make mechanical
+mechatronics	engineering that combines mechanics, electronics and computing
 med	a master's degree in education
 medal	an award for winning a championship or commemorating some other event
 medaled	MEDAL: win or be awarded a medal

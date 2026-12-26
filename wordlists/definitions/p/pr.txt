@@ -362,6 +362,10 @@ preliminarily	as an early first step
 preliminary	denoting an action or event preceding or in preparation for something more important
 prelims	written matter preceding the main text of a book
 preliterate	not yet having acquired the ability to read and write
+preload	load in advance
+preloaded	PRELOAD: load in advance
+preloading	PRELOAD: load in advance
+preloads	PRELOAD: load in advance
 prelude	something that serves as a preceding event or introduces what follows
 preludes	PRELUDE: something that serves as a preceding event or introduces what follows
 premarital	relating to events before a marriage
@@ -480,6 +484,7 @@ preprint	a version of a paper shared before formal publication
 preprinted	PREPRINT: a version of a paper shared before formal publication
 preprinting	PREPRINT: a version of a paper shared before formal publication
 preprints	PREPRINT: a version of a paper shared before formal publication
+preprogrammed	set up in advance to act in a certain way
 preps	PREP: preparatory school work done outside school (especially at home)
 prepubescent	(especially of human beings) at the age immediately before puberty; often marked by accelerated growth
 prepubescents	PREPUBESCENT: a child not yet at puberty
@@ -934,6 +939,7 @@ pro	an athlete who plays for pay
 proactive	(of a policy or person or action) controlling a situation by causing something to happen rather than waiting to respond to it after it happens
 proactively	in a proactive way
 probabilistic	of or relating to or based on probability
+probabilistically	by the use of probability theory
 probabilities	PROBABILITY: a measure of how likely it is that some event will occur; a number expressing the ratio of favorable cases to the whole number of cases possible
 probability	a measure of how likely it is that some event will occur; a number expressing the ratio of favorable cases to the whole number of cases possible
 probable	likely but not certain to be or become true or real
@@ -1161,6 +1167,7 @@ programing	PROGRAM: a series of steps to be carried out or goals to be accomplis
 programmable	able to be set to carry out instructions
 programmables	PROGRAMMABLE: able to be set to carry out instructions
 programmatic	relating to a programme or plan
+programmatically	by means of a computer program
 programme	a radio or television show
 programmed	PROGRAM: a series of steps to be carried out or goals to be accomplished
 programmer	PROGRAM: a series of steps to be carried out or goals to be accomplished

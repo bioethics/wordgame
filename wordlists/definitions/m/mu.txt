@@ -208,6 +208,8 @@ multistoreys	MULTISTOREY: a building with many floors
 multistory	having more than one story
 multitask	do several things at once
 multitasked	MULTITASK: do several things at once
+multitasker	someone who does several things at once
+multitaskers	MULTITASKER: someone who does several things at once
 multitasking	MULTITASK: do several things at once
 multitasks	MULTITASK: do several things at once
 multitude	a large indefinite number

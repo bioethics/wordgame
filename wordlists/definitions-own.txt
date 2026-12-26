@@ -22,6 +22,8 @@
 # (KINDY, TUCKSHOP, DUX, CHALKFACE, SCHOOLIES…), their plurals borrowing them.
 # 16 November: contemporary words (REWATCH, LIVESTREAM, CHATBOT, HANGRY…),
 # their tenses and plurals borrowing them.
+# 26 December: computing and logic (BOOLEAN, BACKEND, ENTAILMENT…), and BACKDOOR
+# and HONEYPOT given the senses WordNet lacks.
 #
 a	one; any (the indefinite article)
 abaci	ABACUS: a frame with beads used for counting
@@ -58,6 +60,7 @@ acrobatically	in the manner of an acrobat
 acupuncturist	a person who treats illness by inserting fine needles into the skin
 addenda	ADDENDUM: an extra item added to a book or document
 addlepate	a muddled or foolish person
+addon	an extra part or program that adds to what something does
 addresser	one who addresses something, such as an envelope
 adieux	ADIEU: a goodbye
 adjoint	in mathematics, a matrix or operator paired with another in a set way
@@ -121,6 +124,7 @@ alderwomen	ALDERWOMAN: a woman who is a member of a city council
 alginate	a substance from seaweed used as a thickener
 algological	relating to the study of algae
 algologist	a scientist who studies algae
+algorithmically	by means of an algorithm
 aliased	ALIAS: give a false or alternate name to
 aliasing	ALIAS: give a false or alternate name to
 aligner	one who or that which aligns
@@ -305,6 +309,7 @@ aureus	a gold coin of ancient Rome
 aurorae	AURORA: a display of coloured lights in the night sky
 autecological	relating to the ecology of a single species
 autecology	the study of one species and its environment
+autocomplete	finish a word or phrase for someone as they type it; the feature that does this
 autocorrect	correct a typed word automatically, as a phone or computer does; the feature that does it
 autocorrelation	the matching of a signal with a delayed copy of itself
 autocross	a motor race over rough ground
@@ -339,6 +344,8 @@ backburner	a low-priority position
 backcomb	comb hair toward the roots to make it fuller
 backcountry	remote rural land
 backcourt	the rear part of a tennis or basketball court
+backdoor	an entrance at the rear of a building; also a hidden way past a computer's security
+backend	the part of a website or program that users don't see
 backfill	refill an excavation with earth
 backflip	a backward somersault
 backhouse	an outdoor toilet
@@ -649,6 +656,7 @@ bookmaking	the taking of bets
 bookmarked	BOOKMARK: save a place to find again
 bookmarking	BOOKMARK: save a place to find again
 bookshelves	BOOKSHELF: a shelf for books
+boolean	having only two possible values, true or false, as in the logic named after George Boole
 boombox	a large portable stereo
 boomtown	a town that grows suddenly with prosperity
 boonies	remote country
@@ -682,6 +690,7 @@ breakage	damage or loss caused by things being broken
 breakdancing	an acrobatic street dance
 breakeven	the point where income equals costs
 breakfaster	one who eats breakfast
+breakpoint	a place in a program where it is set to pause, so that it can be checked
 breakpoints	BREAKPOINT: a place where a program is paused
 breastfed	BREASTFEED: feed a baby with milk from the breast
 breathable	allowing air to pass through
@@ -928,6 +937,7 @@ chalkface	the classroom, as the place where teaching actually happens
 chamoix	chamois
 champers	champagne
 chancers	CHANCER: people who take risks to get ahead
+changelog	a list of what was altered in each version of a program
 chanson	a French song
 chanteuse	a female singer, especially of nightclub songs
 chanticleer	a rooster
@@ -974,6 +984,7 @@ chinstrap	a strap passing under the chin to hold a hat or helmet on
 chinwag	a friendly chat
 chippie	a carpenter
 chippy	a carpenter
+chipset	a group of microchips designed to work together
 chiral	not identical to its mirror image
 chirper	one that makes short, high chirping sounds
 chital	a spotted deer of South Asia
@@ -1091,6 +1102,7 @@ coccyges	COCCYX: the small bone at the base of the spine
 cochleae	COCHLEA: the spiral part of the inner ear
 cockies	COCKY: an Australian farmer, or a cockatoo
 cockily	in an arrogant, overconfident way
+codebase	all the source code of a program or project
 codename	a secret name used in place of a real one
 codependency	an unhealthy reliance on another person's needs
 codependent	relying unhealthily on another person's needs
@@ -1130,6 +1142,7 @@ colourfast	not likely to run or fade when washed
 colourfully	in a vivid or lively way
 colourist	an artist who is skilled at using colour
 colourway	a particular combination of colours in a design
+combinatorics	the mathematics of counting, choosing and arranging things
 combiner	one that joins things together
 comedic	relating to comedy
 commandoes	COMMANDO: a soldier trained for raids
@@ -1160,6 +1173,7 @@ compounders	COMPOUNDER: one who mixes or combines
 comprehensibly	in a way that can be understood
 compressive	tending to squeeze or press together
 compulsories	COMPULSORY: required exercise in a contest
+computability	the property of being solvable by a computer, given enough time
 computerate	able to use computers
 computerisation	the act of equipping with or controlling by computers
 concealable	able to be hidden
@@ -1277,6 +1291,7 @@ could	COULD: past tense of can, or expressing possibility
 coulis	a thin sauce of puréed fruit or vegetables
 councilor	a member of a council
 countably	in a way that can be counted
+counterfactuals	statements about what would have happened if things had been different
 countersank	COUNTERSINK: cut a recess so a screw sits flush
 countersunk	COUNTERSINK: cut a recess so a screw sits flush
 couriered	COURIER: send by messenger
@@ -1409,7 +1424,11 @@ cutie	an attractive or endearing person
 cutup	a person who clowns around
 cutwater	the front edge of a ship's bow
 cyanobacterium	a blue-green organism that makes food by photosynthesis
+cyber	to do with computers and the internet
+cyberattack	an attempt to damage or break into a computer system
 cyberbully	to bully someone online
+cybercriminal	someone who commits crimes by computer
+cybersecurity	the protection of computers and networks from attack
 cybersquatter	a person who registers web names to sell later at profit
 cybersquatting	registering web addresses to sell them later at profit
 cyberstalking	persistent online harassment of a person
@@ -1466,6 +1485,7 @@ deaves	DEAVE: deafen
 debunker	one who exposes false claims
 decathlete	an athlete who competes in ten events
 decennial	happening every ten years
+decidability	the property of being settled as true or false by a fixed procedure
 decidable	able to be settled one way or the other
 decider	something that settles a matter
 deckchair	a folding chair with a canvas seat
@@ -1787,6 +1807,7 @@ drongo	a fool
 droolier	DROOLY: dribbling saliva
 drooliest	DROOLY: dribbling saliva
 droopily	in a limp, hanging way
+dropdown	a menu that opens downwards when it is clicked
 dropoff	the place or time where children are left, as at school
 drouthes	DROUTH: a long dry spell
 drowner	one who submerges
@@ -1912,6 +1933,7 @@ enameler	a person who coats or decorates with enamel
 enamellers	ENAMELLER: a person who coats or decorates with enamel
 enamellings	ENAMELLING: the art of coating or decorating with enamel
 enchiridia	ENCHIRIDION: a handbook or manual
+encipher	put into code
 encoder	a device or person that converts information into code
 ender	one who or that which ends something
 endive	a leafy plant of the chicory family, eaten in salads
@@ -1930,6 +1952,7 @@ enroute	on the way
 enshrinement	the act of preserving something as sacred or protected
 ensnarement	the act of trapping, or the state of being trapped
 ensnarer	one who traps
+entailment	something that follows logically from something else
 entrainment	the carrying along of one thing by another, or the synchronising of rhythms
 entrepreneurship	the activity of starting and running businesses
 entropic	relating to entropy, the measure of disorder
@@ -1951,6 +1974,7 @@ equivalency	the state of being equal in value
 equivoque	a word or phrase with a double meaning
 er	a sound of hesitation
 ere	before
+ereader	a device for reading electronic books
 ergative	of a verb whose object when transitive becomes its subject when intransitive
 ergonomically	in a way designed for comfort and efficiency in use
 errata	ERRATUM: an error in printing or writing
@@ -1968,6 +1992,7 @@ etailing	selling goods online
 etc	and so on
 ethereality	the quality of being light, delicate and heavenly
 ethereally	in a light, delicate, heavenly way
+ethernet	a system for joining computers in a network by cable
 ethnomethodologist	a sociologist who studies how people make sense of everyday life
 ethnomethodology	the study of how people make sense of everyday social life
 ethnomusicological	relating to the study of music in its cultural setting
@@ -2071,6 +2096,7 @@ fajita	strips of grilled meat served in a tortilla
 fallibly	in a way liable to error
 fallowed	FALLOW: leave land unplanted for a season
 fallowing	FALLOW: leave land unplanted for a season
+falsifiability	the property of being open to disproof by evidence
 falsified	FALSIFY: alter in order to deceive
 falterer	one who hesitates or stumbles
 fanboy	an obsessive male fan
@@ -2318,6 +2344,7 @@ frolicker	one who plays about cheerfully
 frolicking	FROLIC: play about cheerfully
 from	indicating a starting point
 frontbench	the senior politicians seated at the front of a parliament
+frontend	the part of a website or program that users see
 frontline	the position closest to the conflict
 frontman	the lead singer or spokesman of a group
 frontmen	FRONTMAN: the lead singer or spokesman of a group
@@ -2366,6 +2393,7 @@ galette	a flat round cake or pastry
 galliard	a lively dance of the sixteenth century
 gallivanter	one who roams about for pleasure
 galloper	a horse going at a gallop
+gamepad	a handheld controller for video games
 gameplay	the way a game is played
 gamers	GAMER: a person who plays video games
 gamester	a gambler
@@ -2618,8 +2646,10 @@ gynaecologic	relating to women's reproductive health
 gynaecomastia	enlargement of breast tissue in men
 gypsy	a Romani person (a word many consider offensive); also anyone who lives a wandering life
 habilitation	training to gain the skills for everyday life or work
+hackathon	an event where people write software together against the clock
 hackish	in the manner of a hack or a hacker
 hackneying	HACKNEY: make commonplace through overuse
+hacktivism	breaking into computer systems for a political cause
 hacktivist	a person who breaks into computers to make a political point
 hadst	HAVE: possess
 haematologic	relating to the study of blood
@@ -2749,6 +2779,7 @@ heroes	HERO: a person admired for courage or achievements
 herpetological	relating to the study of reptiles and amphibians
 herself	that female person, as the object or for emphasis
 hetero	heterosexual
+heuristically	by rules of thumb, or by trial and error
 hexadecimals	HEXADECIMAL: a number system with base sixteen
 hexagrammic	relating to a hexagram
 hexers	HEXER: someone who casts hexes
@@ -2808,6 +2839,7 @@ homuncular	relating to a tiny human figure
 homunculi	HOMUNCULUS: a tiny human figure
 hon	short for honey, used as a term of endearment
 honeyeater	a nectar-feeding bird of Australia and nearby regions
+honeypot	a pot for honey; also a decoy set to attract hackers or spies
 honoraria	HONORARIUM: a payment for a service given without a fee
 honorer	a person who honours
 honourary	given as an honour without the usual requirements
@@ -3667,6 +3699,7 @@ meanderer	someone who wanders or winds along aimlessly
 meanderings	MEANDERING: a winding or aimless course
 meathead	a stupid person
 meatloaves	MEATLOAF: minced meat baked in a loaf shape
+mechatronics	engineering that combines mechanics, electronics and computing
 medaled	MEDAL: win or be awarded a medal
 medaling	MEDAL: win or be awarded a medal
 media	means of mass communication such as newspapers and television
@@ -3753,6 +3786,7 @@ micros	MICRO: a microcomputer or microprocessor
 microstructure	the structure of a material seen under a microscope
 microwavable	able to be heated in a microwave oven
 microwaveable	able to be heated in a microwave oven
+middleware	software that connects other programs to each other
 midfielder	a player positioned between defenders and forwards
 midlife	the middle years of a person's life
 midmorning	the middle of the morning
@@ -3974,6 +4008,7 @@ multiplexing	MULTIPLEX: combine several signals into one
 multiplexor	a device combining several signals into one
 multistoreys	MULTISTOREY: a building with many floors
 multitask	do several things at once
+multitasker	someone who does several things at once
 multiuser	usable by several people at once
 multiverse	a hypothetical set of many universes
 multiyear	lasting several years
@@ -4543,6 +4578,7 @@ partook	PARTAKE: take part or have a share
 partway	to some point along the way
 pash	a passionate kiss
 pashmina	a fine, soft shawl made of goat wool
+passcode	a string of numbers or letters that unlocks something
 passersby	PASSERBY: a person who happens to pass by
 passionfruit	a tangy, seedy purple fruit of a tropical vine
 passivise	put a verb into the passive voice
@@ -4622,6 +4658,7 @@ periphrases	PERIPHRASIS: the use of many words where few would do
 peristaltic	relating to the wave-like muscle contractions that move food along the gut
 peritonea	PERITONEUM: the membrane lining the abdomen
 perlite	a light volcanic glass used in gardening and insulation
+permalink	a web address meant never to change
 permittivity	a measure of how a material resists an electric field
 perp	a person who commits a crime
 perpendicularly	at right angles to a given line or surface
@@ -4905,6 +4942,7 @@ preggers	pregnant
 preinstalled	installed in advance
 prekindergarten	schooling for children before kindergarten
 preliminarily	as an early first step
+preload	load in advance
 premed	a student preparing for medical school
 premixed	mixed in advance
 premonitorily	as a warning beforehand
@@ -4921,6 +4959,7 @@ prepone	bring forward to an earlier time
 preppie	a student of or person like a private school
 preppy	neat and conventional in a smart, privileged style
 preprint	a version of a paper shared before formal publication
+preprogrammed	set up in advance to act in a certain way
 prepubescents	PREPUBESCENT: a child not yet at puberty
 prequel	a work set before an earlier one in a story
 preregister	register in advance
@@ -4986,6 +5025,7 @@ prognoses	PROGNOSIS: a forecast of the likely course of an illness
 programer	a person who writes computer programs
 programmable	able to be set to carry out instructions
 programmatic	relating to a programme or plan
+programmatically	by means of a computer program
 project	a planned piece of work
 projective	relating to projection
 proliferative	growing or multiplying rapidly
@@ -5340,6 +5380,7 @@ replenisher	a person who refills
 replicable	able to be repeated
 replicator	something that makes copies
 replied	REPLY: answer
+repo	a store for a project's code; also the seizing of goods that haven't been paid for
 repopulate	fill with people or animals again
 repricing	the act of setting a new price
 reprogram	program again
@@ -5363,6 +5404,7 @@ resold	RESELL: sell again
 resolver	a person or thing that settles
 resourced	RESOURCE: supply with what is needed
 resourcing	RESOURCE: supply with what is needed
+respawn	come back to life in a video game
 respell	spell again
 respelt	RESPELL: spell again
 restauranteur	a person who owns or runs a restaurant
@@ -5457,6 +5499,7 @@ roadshow	a touring show or promotion
 roadwork	repair or construction work on a road
 roadworthy	fit to be driven on roads
 robocall	an automated phone call with a recorded message
+robotically	in the manner of a robot, without feeling or variation
 rocketeer	a person who builds or flies rockets
 rockhopper	a small crested penguin
 roger	message received and understood
@@ -5707,6 +5750,7 @@ sexting	sending sexual messages by phone
 sextonship	the office of a sexton
 sfumato	a soft blending of tones in painting
 sh	be quiet
+shader	a program that works out light and colour in computer graphics
 shadily	in a dubious or dishonest way
 shadowily	in a dim, shadowy way
 shaikh	SHEIKH: an Arab leader
@@ -6233,6 +6277,7 @@ superimposition	the placing of one thing over another
 superintendency	the office or work of a superintendent
 supermassive	extremely large in mass
 supernovae	SUPERNOVA: a star that explodes brilliantly
+superset	a set that contains all the members of another
 supersize	make larger than normal
 superspreader	a person who infects many others
 superstardom	the status of being a huge star
@@ -6346,6 +6391,7 @@ tattie	a potato
 tattooer	a person who tattoos skin
 tattooist	a person who tattoos skin
 taunter	a person who mocks or jeers at someone
+tautologically	in a way that says the same thing twice, or is true by definition
 tautologist	a person who says the same thing twice over in different words
 tautologous	repeating the same idea in different words
 taverna	a small Greek restaurant
@@ -6571,6 +6617,7 @@ toyland	an imaginary land of toys
 traceability	the ability to be followed back to its origin
 tracheae	TRACHEA: the windpipe
 trackage	the railway tracks of a system; the right to run trains on another's track
+trackpad	a flat panel moved over with a finger to control a computer's pointer
 tracksuit	a loose warm outfit worn for exercise
 tradable	able to be traded
 trafficked	TRAFFIC: deal in illegal goods
@@ -6645,6 +6692,7 @@ triumphalism	excessive celebration of one's own success
 triumphalist	boastful about one's own success
 trivialisation	making something seem less important than it is
 trivialization	making something seem less important than it is
+trojan	a harmful program disguised as a useful one
 trollop	a woman thought to be sexually promiscuous (dated, insulting)
 trolly	a small wheeled cart
 tromp	walk with heavy steps
@@ -6744,6 +6792,7 @@ unbidden	not asked for
 unbreathable	unfit to be breathed
 unconscionably	to an unreasonable or unfair degree
 unconstitutionality	the quality of breaking constitutional rules
+undecidability	the property of being impossible to settle as true or false by a fixed procedure
 undecidable	impossible to settle one way or the other
 undecideds	UNDECIDED: a person who has not made up their mind
 underaged	below the legal age
@@ -6785,6 +6834,7 @@ underwire	a wire support sewn into a bra
 underwritten	UNDERWRITE: guarantee financially
 underwrote	UNDERWRITE: guarantee financially
 unelectable	unlikely to win an election
+unfalsifiable	impossible to disprove by any evidence
 unfathomably	in a way too deep to understand
 unfollow	stop following someone on social media
 unfriended	UNFRIEND: remove someone from your online friends
@@ -6940,6 +6990,7 @@ voluntarism	reliance on voluntary action
 volunteerism	the practice of doing unpaid community work
 vortices	VORTEX: a whirling mass of liquid or air
 vorticity	a measure of how strongly a fluid spins
+voxel	a point in a three-dimensional image, as a pixel is in a flat one
 voyageur	a boatman in the Canadian fur trade
 vulcanological	relating to the study of volcanoes
 vulcanologist	a person who studies volcanoes

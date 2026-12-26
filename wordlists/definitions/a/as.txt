@@ -346,6 +346,8 @@ asymmetrically	in an asymmetrical manner
 asymmetries	ASYMMETRY: a lack of symmetry
 asymmetry	a lack of symmetry
 asymptomatic	having no symptoms of illness or disease
+asymptote	a straight line that is the limiting value of a curve; can be considered as tangent at infinity
+asymptotes	ASYMPTOTE: a straight line that is the limiting value of a curve; can be considered as tangent at infinity
 asymptotic	relating to or of the nature of an asymptote
 asymptotically	toward an asymptote
 asynchronous	not synchronous; not occurring or existing at the same time or having the same period or phase

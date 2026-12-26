@@ -51,6 +51,8 @@ addlepate	a muddled or foolish person
 addlepated	ADDLEPATE: a muddled or foolish person
 addles	ADDLE: mix up or confuse
 addling	ADDLE: mix up or confuse
+addon	an extra part or program that adds to what something does
+addons	ADDON: an extra part or program that adds to what something does
 address	speak to
 addressable	capable of being addressed
 addressed	(of mail) marked with a destination

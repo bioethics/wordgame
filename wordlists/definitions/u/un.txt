@@ -416,6 +416,7 @@ undeceive	free from deception or illusion
 undeceived	freed of a mistaken or misguided notion
 undeceives	UNDECEIVE: free from deception or illusion
 undeceiving	UNDECEIVE: free from deception or illusion
+undecidability	the property of being impossible to settle as true or false by a fixed procedure
 undecidable	impossible to settle one way or the other
 undecided	not yet having made a commitment
 undecideds	UNDECIDED: a person who has not made up their mind
@@ -843,6 +844,7 @@ unfairness	injustice by virtue of not conforming with rules or standards
 unfaithful	not true to duty or obligation or promises
 unfaithfully	in an unfaithful undependable unreliable manner
 unfaithfulness	the quality of being unfaithful
+unfalsifiable	impossible to disprove by any evidence
 unfaltering	marked by firm determination or resolution; not shakable
 unfamiliar	not known or well known
 unfamiliarity	unusualness as a consequence of not being well known

@@ -620,6 +620,8 @@ perky	characterized by liveliness and lightheartedness
 perlite	a light volcanic glass used in gardening and insulation
 perm	a series of waves in the hair made by applying heat and chemicals
 permafrost	ground that is permanently frozen
+permalink	a web address meant never to change
+permalinks	PERMALINK: a web address meant never to change
 permanence	the property of being able to exist for an indefinite duration
 permanency	the property of being able to exist for an indefinite duration
 permanent	continuing or enduring without marked change in status or condition or place
@@ -858,6 +860,7 @@ pestling	PESTLE: a club-shaped hand tool for grinding and mixing substances in a
 pesto	a sauce typically served with pasta; contains crushed basil leaves and garlic and pine nuts and Parmesan cheese in olive oil
 pests	PEST: any unwanted and destructive insect or other animal that attacks food or crops or livestock etc.
 pet	a domesticated animal kept for companionship or amusement
+petabyte	a unit of information equal to 1000 terabytes or 10^15 bytes
 petabytes	PETABYTE: a unit of information equal to 1000 terabytes or 10^15 bytes
 petal	part of the perianth that is usually brightly colored
 petaled	(of flowers) having petals

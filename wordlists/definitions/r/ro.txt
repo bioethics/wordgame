@@ -71,6 +71,7 @@ robocalling	ROBOCALL: an automated phone call with a recorded message
 robocalls	ROBOCALL: an automated phone call with a recorded message
 robot	a mechanism that can move automatically
 robotic	of or relating to mechanical robots
+robotically	in the manner of a robot, without feeling or variation
 robotics	the area of AI concerned with the practical use of robots
 robots	ROBOT: a mechanism that can move automatically
 robs	ROB: take something away by force or without the consent of the owner

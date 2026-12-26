@@ -407,6 +407,8 @@ frontbench	the senior politicians seated at the front of a parliament
 frontbencher	FRONTBENCH: the senior politicians seated at the front of a parliament
 frontbenchers	FRONTBENCHER: a member of the House of Commons who is a minister in the government or who holds an official position in an opposition party
 fronted	FRONT: the side that is forward or prominent
+frontend	the part of a website or program that users see
+frontends	FRONTEND: the part of a website or program that users see
 frontier	a wilderness at the edge of a settled area of a country
 frontiers	FRONTIER: a wilderness at the edge of a settled area of a country
 frontiersman	a man who lives on the frontier

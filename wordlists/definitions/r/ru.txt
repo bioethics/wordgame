@@ -199,6 +199,7 @@ runt	the smallest and weakest animal in a litter; a small, weak person
 runtier	RUNTY: small and weak; undersized
 runtiest	RUNTY: small and weak; undersized
 runtime	the period during which a program is running
+runtimes	RUNTIME: the period during which a program is running
 runtiness	smallness of stature
 runts	RUNT: the smallest and weakest animal in a litter; a small, weak person
 runty	small and weak; undersized

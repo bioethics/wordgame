@@ -16,6 +16,8 @@ erasing	ERASE: remove from memory or existence
 erasure	deletion by an act of expunging or erasing
 erasures	ERASURE: deletion by an act of expunging or erasing
 ere	before
+ereader	a device for reading electronic books
+ereaders	EREADER: a device for reading electronic books
 erect	construct, build, or erect
 erected	ERECT: construct, build, or erect
 erecter	ERECT: construct, build, or erect

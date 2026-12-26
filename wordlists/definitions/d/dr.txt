@@ -321,6 +321,8 @@ droopingly	in a drooping manner
 droops	DROOP: droop, sink, or settle from or as if from pressure or loss of tautness
 droopy	hanging down (as from exhaustion or weakness)
 drop	let fall to the ground
+dropdown	a menu that opens downwards when it is clicked
+dropdowns	DROPDOWN: a menu that opens downwards when it is clicked
 dropkick	drop and kick (a ball) as it touches the ground, as for a field goal
 dropkicks	DROPKICK: drop and kick (a ball) as it touches the ground, as for a field goal
 droplet	a tiny drop
