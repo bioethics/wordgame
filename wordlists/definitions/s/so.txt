@@ -28,6 +28,8 @@ soarers	SOARER: a person or thing that soars
 soaring	ascending to a level markedly higher than the usual
 soaringly	in a soaring way
 soars	SOAR: rise rapidly
+soave	a dry white wine from near Verona
+soaves	SOAVE: a dry white wine from near Verona
 sob	weep convulsively
 soba	Japanese buckwheat noodles
 sobbed	SOB: weep convulsively

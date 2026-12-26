@@ -296,6 +296,8 @@ creeps	CREEP: move slowly; in the case of people or animals with the body near t
 creepy	causing a sensation as of things crawling on your skin
 creepypasta	a horror story passed around the internet
 creepypastas	CREEPYPASTA: a horror story passed around the internet
+cremant	a sparkling French wine from outside Champagne
+cremants	CREMANT: a sparkling French wine from outside Champagne
 cremate	reduce to ashes
 cremated	CREMATE: reduce to ashes
 cremates	CREMATE: reduce to ashes

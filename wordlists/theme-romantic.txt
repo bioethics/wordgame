@@ -84,6 +84,8 @@ afterglow
 afterlife
 ageless
 aghast
+aglianico
+aglianicos
 agonies
 agonized
 agony
@@ -96,6 +98,8 @@ airy
 aisle
 aisles
 alabaster
+albarino
+albarinos
 album
 alcove
 alienation
@@ -118,6 +122,8 @@ always
 amaranth
 amaretto
 amarettos
+amarone
+amarones
 amatory
 amazed
 amazement
@@ -132,6 +138,8 @@ ambivalence
 ambivalent
 ambled
 ambrosia
+amontillado
+amontillados
 amorous
 amorously
 amour
@@ -207,6 +215,8 @@ ardour
 aria
 aristocrat
 aristocratic
+arneis
+arneiss
 aroma
 aromas
 arousal
@@ -232,6 +242,10 @@ assiduously
 assignation
 assignations
 assizes
+assyrtiko
+assyrtikos
+asti
+astis
 astonished
 astonishing
 astonishingly
@@ -308,13 +322,21 @@ banshee
 banter
 bantered
 bantering
+barbaresco
+barbarescos
+barbera
+barberas
 bard
+bardolino
+bardolinos
 bards
 bare
 barer
 barest
 baritone
 barmaid
+barolo
+barolos
 baroness
 bashful
 bashfully
@@ -341,6 +363,7 @@ beatific
 beatified
 beatnik
 beau
+beaujolais
 beaus
 beauteous
 beauties
@@ -437,6 +460,7 @@ bitterness
 bittersweet
 blackbird
 blankly
+blaufrankisch
 blaze
 blazing
 bleakness
@@ -488,6 +512,7 @@ bookish
 books
 booze
 boozy
+bordeaux
 bordering
 bored
 boronia
@@ -657,8 +682,12 @@ caress
 caressed
 caresses
 caressing
+carignan
+carignans
 caring
 caritas
+carmenere
+carmeneres
 carnal
 carnality
 carnation
@@ -682,7 +711,9 @@ cataracts
 catharsis
 cathartic
 cathedral
+cava
 cavalier
+cavas
 caves
 cavort
 cavorting
@@ -707,6 +738,7 @@ ceremonious
 ceremony
 cerise
 cerulean
+chablis
 chaise
 chamber
 chambered
@@ -754,6 +786,8 @@ cheese
 cheesecake
 cheesy
 chemise
+chenin
+chenins
 cherish
 cherished
 cherishes
@@ -798,10 +832,14 @@ church
 churches
 cinematic
 cinnamon
+cinsault
+cinsaults
 circlet
 clammy
 clamored
 clandestine
+claret
+clarets
 clarinet
 clasp
 clasped
@@ -857,6 +895,8 @@ coldness
 collarbone
 collarbones
 colloquies
+colombard
+colombards
 colonnade
 coltish
 combustion
@@ -985,6 +1025,8 @@ correspondences
 correspondent
 corsage
 corseted
+corvina
+corvinas
 cosseting
 cottages
 countenance
@@ -1050,6 +1092,8 @@ creations
 creativity
 creek
 creepy
+cremant
+cremants
 crepuscular
 crepuscule
 crescendo
@@ -1336,6 +1380,8 @@ divorce
 divorced
 divorcee
 doggedness
+dolcetto
+dolcettos
 doleful
 domesticity
 dominatrix
@@ -1816,6 +1862,8 @@ fiance
 fiancee
 fiancees
 fiances
+fiano
+fianos
 fickle
 fiction
 fidelity
@@ -1831,6 +1879,8 @@ finale
 finery
 fingerprints
 fingertip
+fino
+finos
 fireflies
 firefly
 firelight
@@ -1957,6 +2007,8 @@ frangipanes
 frangipani
 frangipanis
 frankincense
+frascati
+frascatis
 freesia
 frenzied
 freshness
@@ -2015,12 +2067,16 @@ gallant
 gallantry
 gallants
 galliard
+gamay
+gamays
 gambols
 gamely
 gamine
 gardenia
 gardenias
 gardens
+garganega
+garganegas
 garish
 garishly
 garland
@@ -2064,6 +2120,8 @@ gerberas
 gesture
 gestures
 getaway
+gewurztraminer
+gewurztraminers
 ghastly
 ghost
 ghostly
@@ -2107,6 +2165,8 @@ gleams
 gleeful
 glen
 glens
+glera
+gleras
 glided
 glimmer
 glimmered
@@ -2192,6 +2252,8 @@ greenery
 greet
 greeted
 greets
+grenache
+grenaches
 grevillea
 grevilleas
 griefs
@@ -2368,6 +2430,8 @@ hisses
 histrionic
 hither
 hoarfrost
+hock
+hocks
 holiday
 hollow
 hollows
@@ -2769,6 +2833,8 @@ ladies
 lady
 ladylike
 lakeside
+lambrusco
+lambruscos
 lament
 lamentation
 lamentations
@@ -3013,6 +3079,10 @@ majestically
 malbec
 malbecs
 malevolent
+malmsey
+malmseys
+malvasia
+malvasias
 manchego
 manners
 manor
@@ -3022,10 +3092,13 @@ manuka
 manukas
 manuscript
 manuscripts
+manzanilla
+manzanillas
 mar
 marble
 marchesa
 marchioness
+margaux
 margrave
 marigolds
 marital
@@ -3038,6 +3111,8 @@ marries
 marry
 marrying
 marsala
+marsanne
+marsannes
 marsh
 marshmallows
 marveled
@@ -3058,6 +3133,8 @@ masterwork
 masturbate
 masturbated
 masturbation
+mataro
+mataros
 matchless
 mate
 matinal
@@ -3069,6 +3146,7 @@ maudlin
 mauve
 mawkish
 mawkishly
+mead
 meadow
 meadows
 meal
@@ -3082,6 +3160,8 @@ medallion
 medieval
 meditations
 meditative
+medoc
+medocs
 meek
 meeting
 meetings
@@ -3131,6 +3211,8 @@ metaphorical
 metaphors
 metaphysical
 meteor
+meursault
+meursaults
 mezcal
 mezcals
 midnight
@@ -3190,7 +3272,11 @@ monarchism
 monasteries
 monastery
 monotonous
+montepulciano
+montepulcianos
 monthlong
+montrachet
+montrachets
 monuments
 mood
 moods
@@ -3218,6 +3304,10 @@ morose
 moroseness
 morrow
 mortified
+moscato
+moscatos
+moselle
+moselles
 mossy
 motet
 moth
@@ -3229,6 +3319,8 @@ mournful
 mournfully
 mournfulness
 mourning
+mourvedre
+mourvedres
 mousy
 muffled
 mulberry
@@ -3237,6 +3329,13 @@ murmur
 murmured
 murmuring
 murmurs
+muscadet
+muscadets
+muscadine
+muscadines
+muscat
+muscatel
+muscatels
 muscularity
 muse
 mused
@@ -3287,6 +3386,8 @@ naughtiness
 naughty
 nave
 neath
+nebbiolo
+nebbiolos
 necklace
 necklaces
 neckline
@@ -3393,6 +3494,8 @@ officiant
 officiating
 ogled
 ogling
+oloroso
+olorosos
 ombre
 ombres
 oozes
@@ -3428,6 +3531,8 @@ ornamentation
 ornamented
 orreries
 orrery
+orvieto
+orvietos
 ostentatious
 otherworldly
 ottoman
@@ -3616,6 +3721,8 @@ photoshoots
 pianissimo
 pianist
 piano
+picpoul
+picpouls
 pictured
 picturesque
 picturesquely
@@ -3638,6 +3745,8 @@ pink
 pinkish
 pinnacles
 pinot
+pinotage
+pinotages
 pinots
 pious
 piquant
@@ -3708,6 +3817,8 @@ polaroid
 polaroids
 polyamorous
 pomander
+pomerol
+pomerols
 pommels
 ponderous
 ponytail
@@ -3716,8 +3827,10 @@ poplar
 porn
 pornographic
 pornography
+port
 portico
 portrait
+ports
 possessively
 possessiveness
 postcards
@@ -3765,6 +3878,8 @@ prickly
 priestess
 priests
 primal
+primitivo
+primitivos
 primrose
 princely
 princess
@@ -4028,6 +4143,8 @@ resurrection
 retelling
 reticent
 retiring
+retsina
+retsinas
 return
 reunion
 reunions
@@ -4148,6 +4265,8 @@ rouged
 round
 roused
 rousing
+roussanne
+roussannes
 rovers
 rowboat
 rubato
@@ -4201,12 +4320,16 @@ sambuca
 sambucas
 sameness
 sampler
+sancerre
+sancerres
 sanctification
 sanctified
 sanctifying
 sanctimonious
 sandalwood
 sang
+sangiovese
+sangioveses
 sapphic
 sapphire
 sappy
@@ -4224,6 +4347,8 @@ saucily
 saucy
 sauntered
 sauntering
+sauterne
+sauternes
 sauvignon
 savage
 saved
@@ -4295,8 +4420,12 @@ seductresses
 seeming
 seemly
 sees
+sekt
+sekts
 selfless
 selflessness
+semillon
+semillons
 sensibility
 sensitivity
 sensual
@@ -4371,6 +4500,8 @@ sheltered
 sheltering
 shepherd
 shepherdess
+sherries
+sherry
 shiest
 shimmer
 shimmering
@@ -4424,6 +4555,8 @@ silks
 silky
 silly
 silvan
+silvaner
+silvaners
 silvered
 silvery
 simper
@@ -4514,6 +4647,8 @@ snuggled
 snuggles
 snuggling
 soared
+soave
+soaves
 sobbing
 sobs
 sociability
@@ -4615,6 +4750,8 @@ spousal
 springtime
 sprite
 spruce
+spumante
+spumantes
 spume
 spunk
 spunky
@@ -4868,6 +5005,8 @@ sworn
 sybaritic
 sylph
 sylvan
+sylvaner
+sylvaners
 symbolism
 symbolizing
 sympathies
@@ -4925,6 +5064,8 @@ tempestuous
 tempestuously
 temple
 temples
+tempranillo
+tempranillos
 tempt
 temptation
 tempted
@@ -5024,6 +5165,10 @@ tirelessly
 titillating
 toffee
 togetherness
+tokaji
+tokajis
+tokay
+tokays
 token
 tombs
 tone
@@ -5046,6 +5191,7 @@ torrent
 torrential
 torrents
 torrid
+torrontes
 touch
 touched
 touches
@@ -5101,6 +5247,8 @@ treasured
 treasures
 treasuring
 treasury
+trebbiano
+trebbianos
 tree
 trees
 trellis
@@ -5293,6 +5441,8 @@ valley
 valleys
 valorous
 valour
+valpolicella
+valpolicellas
 vamp
 vampire
 vampires
@@ -5319,9 +5469,16 @@ veranda
 verandah
 verboten
 verdant
+verdejo
+verdejos
+verdelho
+verdelhos
 verdure
 verge
 vermeil
+vermentino
+vermentinos
+vermouth
 vernal
 verse
 verses
@@ -5350,6 +5507,8 @@ vintage
 vintages
 vintner
 vintners
+viognier
+viogniers
 viol
 violet
 violets
@@ -5393,6 +5552,8 @@ voluptuousness
 votaries
 votary
 votive
+vouvray
+vouvrays
 vow
 vowed
 vowing
@@ -5613,6 +5774,8 @@ writings
 written
 wronged
 wrote
+xinomavro
+xinomavros
 yearn
 yearned
 yearning
@@ -9139,3 +9302,5 @@ tiaras
 yachting
 yachts
 foxiness
+zweigelt
+zweigelts

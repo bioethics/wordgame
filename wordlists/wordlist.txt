@@ -1393,6 +1393,8 @@ agitator
 agitators
 agitprop
 agleam
+aglianico
+aglianicos
 aglitter
 aglow
 agnostic
@@ -1617,6 +1619,8 @@ alas
 alb
 albacore
 albacores
+albarino
+albarinos
 albatross
 albatrosses
 albedo
@@ -1974,6 +1978,8 @@ amaranth
 amaranths
 amaretto
 amarettos
+amarone
+amarones
 amaryllis
 amaryllises
 amass
@@ -3447,6 +3453,8 @@ armrests
 arms
 armsful
 army
+arneis
+arneiss
 aroma
 aromas
 aromatherapist
@@ -3876,6 +3884,8 @@ assuring
 asswipe
 asswipes
 assyriology
+assyrtiko
+assyrtikos
 astatine
 aster
 asterisk
@@ -3889,10 +3899,12 @@ asters
 asthma
 asthmatic
 asthmatics
+asti
 astigmatic
 astigmatism
 astigmatisms
 astir
+astis
 astonish
 astonished
 astonishes
@@ -5192,6 +5204,8 @@ baptizing
 bar
 barb
 barbacoa
+barbaresco
+barbarescos
 barbarian
 barbarians
 barbaric
@@ -5216,6 +5230,8 @@ barbequed
 barbeques
 barbequing
 barber
+barbera
+barberas
 barbered
 barbering
 barberries
@@ -5238,6 +5254,8 @@ barcarolles
 barcode
 barcodes
 bard
+bardolino
+bardolinos
 bards
 bare
 bareback
@@ -5321,6 +5339,8 @@ barnstorming
 barnstorms
 barnyard
 barnyards
+barolo
+barolos
 barometer
 barometers
 barometric
@@ -5736,6 +5756,7 @@ beatnik
 beatniks
 beats
 beau
+beaujolais
 beaus
 beaut
 beauteous
@@ -7144,6 +7165,7 @@ blathers
 blatherskite
 blatherskites
 blats
+blaufrankisch
 blaze
 blazed
 blazer
@@ -8080,6 +8102,7 @@ bopping
 bops
 borage
 borax
+bordeaux
 bordello
 bordellos
 border
@@ -10663,6 +10686,8 @@ caricaturing
 caricaturist
 caricaturists
 caries
+carignan
+carignans
 carillon
 carillons
 caring
@@ -10682,6 +10707,8 @@ carload
 carloads
 carmaker
 carmakers
+carmenere
+carmeneres
 carmine
 carmines
 carnage
@@ -11200,6 +11227,7 @@ cautions
 cautious
 cautiously
 cautiousness
+cava
 cavalcade
 cavalcades
 cavalier
@@ -11210,6 +11238,7 @@ cavalries
 cavalry
 cavalryman
 cavalrymen
+cavas
 cavatina
 cavatinas
 cave
@@ -11521,6 +11550,7 @@ cetologist
 cetologists
 cetology
 ceviche
+chablis
 chad
 chador
 chadors
@@ -12024,6 +12054,8 @@ chemo
 chemotherapeutic
 chemotherapy
 chenille
+chenin
+chenins
 cheongsam
 cheongsams
 cheque
@@ -12658,6 +12690,8 @@ cinnabar
 cinnamon
 cinnamony
 cinque
+cinsault
+cinsaults
 cipher
 ciphered
 ciphering
@@ -13905,6 +13939,8 @@ collusion
 collusive
 cologne
 colognes
+colombard
+colombards
 colon
 colonel
 colonels
@@ -16138,6 +16174,8 @@ coruscates
 coruscating
 corvette
 corvettes
+corvina
+corvinas
 corydoras
 corymb
 corymbs
@@ -16919,6 +16957,8 @@ creeps
 creepy
 creepypasta
 creepypastas
+cremant
+cremants
 cremate
 cremated
 cremates
@@ -22097,6 +22137,8 @@ doings
 dojo
 dojos
 dolce
+dolcetto
+dolcettos
 doldrums
 dole
 doled
@@ -27547,6 +27589,8 @@ fiance
 fiancee
 fiancees
 fiances
+fiano
+fianos
 fiasco
 fiascoes
 fiascos
@@ -27882,6 +27926,8 @@ finks
 finned
 finning
 finny
+fino
+finos
 fins
 fintech
 fiord
@@ -29559,6 +29605,8 @@ frappe
 frappes
 frappuccino
 frappuccinos
+frascati
+frascatis
 frat
 fraternal
 fraternally
@@ -30497,6 +30545,8 @@ galvanizes
 galvanizing
 galvanometer
 galvanometers
+gamay
+gamays
 gambit
 gambits
 gamble
@@ -30633,6 +30683,8 @@ gardenias
 gardening
 gardens
 garfish
+garganega
+garganegas
 garganey
 garganeys
 gargantuan
@@ -31209,6 +31261,8 @@ getup
 getups
 gewgaw
 gewgaws
+gewurztraminer
+gewurztraminers
 geyser
 geysers
 gharial
@@ -31554,6 +31608,8 @@ gleefully
 glen
 glenoid
 glens
+glera
+gleras
 glib
 glibber
 glibbest
@@ -32536,6 +32592,8 @@ gregariously
 gregariousness
 gremlin
 gremlins
+grenache
+grenaches
 grenade
 grenades
 grenadier
@@ -41302,6 +41360,8 @@ lambently
 lambing
 lambkin
 lambkins
+lambrusco
+lambruscos
 lambs
 lambskin
 lambskins
@@ -44159,6 +44219,8 @@ mallows
 mallrat
 mallrats
 malls
+malmsey
+malmseys
 malnourished
 malnourishment
 malnutrition
@@ -44183,6 +44245,8 @@ maltreatment
 maltreats
 malts
 malty
+malvasia
+malvasias
 malware
 mam
 mama
@@ -44456,6 +44520,8 @@ manuring
 manuscript
 manuscripts
 many
+manzanilla
+manzanillas
 manzanita
 map
 maple
@@ -44508,6 +44574,7 @@ margarine
 margarines
 margarita
 margaritas
+margaux
 marge
 margin
 marginal
@@ -44625,6 +44692,8 @@ marry
 marrying
 mars
 marsala
+marsanne
+marsannes
 marsh
 marshal
 marshaled
@@ -44797,6 +44866,8 @@ masturbatory
 mat
 matador
 matadors
+mataro
+mataros
 match
 matcha
 matchbook
@@ -45173,6 +45244,8 @@ mediums
 mediumship
 medley
 medleys
+medoc
+medocs
 meds
 medulla
 medullae
@@ -45707,6 +45780,8 @@ metrosexual
 metrosexuals
 mettle
 mettlesome
+meursault
+meursaults
 mew
 mewed
 mewing
@@ -47179,6 +47254,8 @@ montage
 montages
 montane
 monte
+montepulciano
+montepulcianos
 montero
 montes
 month
@@ -47186,6 +47263,8 @@ monthlies
 monthlong
 monthly
 months
+montrachet
+montrachets
 monument
 monumental
 monumentally
@@ -47401,6 +47480,10 @@ mortuaries
 mortuary
 mosaic
 mosaics
+moscato
+moscatos
+moselle
+moselles
 mosey
 moseyed
 moseying
@@ -47589,6 +47672,8 @@ mournfully
 mournfulness
 mourning
 mourns
+mourvedre
+mourvedres
 mouse
 moused
 mousedeer
@@ -47994,6 +48079,10 @@ murmurs
 murre
 murrelet
 murres
+muscadet
+muscadets
+muscadine
+muscadines
 muscat
 muscatel
 muscatels
@@ -48570,6 +48659,8 @@ neatest
 neath
 neatly
 neatness
+nebbiolo
+nebbiolos
 nebula
 nebulae
 nebular
@@ -50479,6 +50570,8 @@ olives
 olivine
 olm
 olms
+oloroso
+olorosos
 olympiad
 olympiads
 ombre
@@ -50999,6 +51092,8 @@ orthopedist
 orthopedists
 orthorhombic
 orthotics
+orvieto
+orvietos
 orzo
 oscillate
 oscillated
@@ -54651,6 +54746,8 @@ picnicker
 picnickers
 picnicking
 picnics
+picpoul
+picpouls
 pics
 pictogram
 pictograms
@@ -54922,6 +55019,8 @@ pinniped
 pinny
 pinochle
 pinot
+pinotage
+pinotages
 pinots
 pinpoint
 pinpointed
@@ -55955,6 +56054,8 @@ pomelo
 pomelos
 pomeranian
 pomeranians
+pomerol
+pomerols
 pommel
 pommeled
 pommeling
@@ -57340,6 +57441,8 @@ primitively
 primitiveness
 primitives
 primitivism
+primitivo
+primitivos
 primly
 primmer
 primmest
@@ -63890,6 +63993,8 @@ rouse
 roused
 rouses
 rousing
+roussanne
+roussannes
 roust
 roustabout
 roustabouts
@@ -64581,6 +64686,8 @@ samurais
 sanatoria
 sanatorium
 sanatoriums
+sancerre
+sancerres
 sancta
 sanctification
 sanctified
@@ -64668,6 +64775,8 @@ sang
 sanger
 sangers
 sangfroid
+sangiovese
+sangioveses
 sangria
 sanguinary
 sanguine
@@ -64881,6 +64990,8 @@ saute
 sauted
 sauteed
 sauteing
+sauterne
+sauternes
 sautes
 sauvignon
 savage
@@ -66142,6 +66253,8 @@ seizes
 seizing
 seizure
 seizures
+sekt
+sekts
 seldom
 select
 selectable
@@ -66232,6 +66345,8 @@ semifinalists
 semifinals
 semiliterate
 semiliterates
+semillon
+semillons
 semimonthlies
 semimonthly
 seminal
@@ -67900,6 +68015,8 @@ silts
 siltstone
 silty
 silvan
+silvaner
+silvaners
 silver
 silvered
 silverfish
@@ -69492,6 +69609,8 @@ soarers
 soaring
 soaringly
 soars
+soave
+soaves
 sob
 soba
 sobbed
@@ -70942,6 +71061,8 @@ spryly
 spryness
 spud
 spuds
+spumante
+spumantes
 spume
 spumed
 spumes
@@ -74191,6 +74312,8 @@ sylph
 sylphlike
 sylphs
 sylvan
+sylvaner
+sylvaners
 symbiont
 symbioses
 symbiosis
@@ -75340,6 +75463,8 @@ temporized
 temporizes
 temporizing
 tempos
+tempranillo
+tempranillos
 temps
 tempt
 temptation
@@ -76679,6 +76804,8 @@ toilette
 toiling
 toils
 toilsome
+tokaji
+tokajis
 tokay
 tokays
 toke
@@ -76933,6 +77060,7 @@ torrent
 torrential
 torrents
 torrid
+torrontes
 tors
 torsi
 torsion
@@ -77698,6 +77826,8 @@ treatment
 treatments
 treats
 treaty
+trebbiano
+trebbianos
 treble
 trebled
 trebles
@@ -81267,6 +81397,8 @@ valleys
 valor
 valorous
 valour
+valpolicella
+valpolicellas
 valuable
 valuables
 valuate
@@ -81640,6 +81772,10 @@ verbosity
 verboten
 verbs
 verdant
+verdejo
+verdejos
+verdelho
+verdelhos
 verdict
 verdicts
 verdigris
@@ -81670,6 +81806,8 @@ veritably
 verities
 verity
 vermeil
+vermentino
+vermentinos
 vermicelli
 vermiculite
 vermilion
@@ -81983,6 +82121,8 @@ vintner
 vintners
 vinyl
 vinyls
+viognier
+viogniers
 viol
 viola
 violable
@@ -82345,6 +82485,8 @@ vouchsafe
 vouchsafed
 vouchsafes
 vouchsafing
+vouvray
+vouvrays
 vow
 vowed
 vowel
@@ -84773,6 +84915,8 @@ xerox
 xeroxed
 xeroxes
 xeroxing
+xinomavro
+xinomavros
 xor
 xrefs
 xterm
@@ -85210,6 +85354,8 @@ zoos
 zoster
 zucchini
 zucchinis
+zweigelt
+zweigelts
 zwieback
 zydeco
 zygote

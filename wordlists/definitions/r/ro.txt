@@ -428,6 +428,8 @@ rouse	become active
 roused	ROUSE: become active
 rouses	ROUSE: become active
 rousing	capable of arousing enthusiasm or excitement
+roussanne	a white grape of the Rhone, or its wine
+roussannes	ROUSSANNE: a white grape of the Rhone, or its wine
 roust	rouse or drive out roughly
 roustabout	a member of a ship's crew who performs manual labor
 roustabouts	ROUSTABOUT: a member of a ship's crew who performs manual labor

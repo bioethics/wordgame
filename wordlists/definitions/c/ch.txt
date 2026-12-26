@@ -1,3 +1,4 @@
+chablis	a dry white wine from northern Burgundy
 chad	a small piece of paper that is supposed to be removed when a hole is punched in a card or paper tape
 chador	a cloth used as a head covering (and veil and shawl) by Muslim and Hindu women
 chadors	CHADOR: a cloth used as a head covering (and veil and shawl) by Muslim and Hindu women
@@ -501,6 +502,8 @@ chemo	chemotherapy
 chemotherapeutic	of or relating to chemotherapy
 chemotherapy	the use of chemical agents to treat or control disease (or mental illness)
 chenille	a heavy fabric woven with chenille cord; used in rugs and bedspreads
+chenin	a white grape of the Loire and South Africa, or its wine
+chenins	CHENIN: a white grape of the Loire and South Africa, or its wine
 cheongsam	a fitted Chinese dress with a high collar
 cheongsams	CHEONGSAM: a fitted Chinese dress with a high collar
 cheque	a written order directing a bank to pay money

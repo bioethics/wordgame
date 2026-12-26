@@ -391,6 +391,8 @@ gregariously	in a gregarious manner
 gregariousness	the quality of being gregarious--having a dislike of being alone
 gremlin	fairies that are somewhat mischievous
 gremlins	GREMLIN: fairies that are somewhat mischievous
+grenache	a red grape of Spain and southern France, or its wine
+grenaches	GRENACHE: a red grape of Spain and southern France, or its wine
 grenade	a small explosive bomb thrown by hand or fired from a missile
 grenades	GRENADE: a small explosive bomb thrown by hand or fired from a missile
 grenadier	an infantryman equipped with grenades

@@ -66,6 +66,8 @@ picnicker	a person who is picnicking
 picnickers	PICNICKER: a person who is picnicking
 picnicking	PICNIC: eat a meal outdoors
 picnics	PICNIC: a day devoted to an outdoor social gathering
+picpoul	a white grape of southern France, or its sharp wine
+picpouls	PICPOUL: a white grape of southern France, or its sharp wine
 pics	PIC: a representation of a person or scene in the form of a print or transparent slide or in digital format
 pictogram	a picture used as a symbol
 pictograms	PICTOGRAM: a picture used as a symbol
@@ -337,6 +339,8 @@ pinniped	aquatic carnivorous mammal having a streamlined body specialized for sw
 pinny	a sleeveless dress resembling an apron; worn over other clothing
 pinochle	a card game played with a pack of forty-eight cards (two of each suit for high cards); play resembles whist
 pinot	any of several grapes used for red and white wines
+pinotage	a red grape bred in South Africa, or its wine
+pinotages	PINOTAGE: a red grape bred in South Africa, or its wine
 pinots	PINOT: any of several grapes used for red and white wines
 pinpoint	a very brief moment
 pinpointed	PINPOINT: a very brief moment

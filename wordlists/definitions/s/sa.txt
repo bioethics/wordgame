@@ -343,6 +343,8 @@ samurais	SAMURAI: a Japanese warrior who was a member of the feudal military ari
 sanatoria	SANATORIUM: an institution for convalescents
 sanatorium	a hospital for recuperation or for the treatment of chronic diseases
 sanatoriums	SANATORIUM: a hospital for recuperation or for the treatment of chronic diseases
+sancerre	a dry white wine from the Loire
+sancerres	SANCERRE: a dry white wine from the Loire
 sancta	SANCTUM: a sacred place
 sanctification	a religious ceremony in which something is made holy
 sanctified	made or declared or believed to be holy; devoted to a deity or some religious ceremony or use
@@ -430,6 +432,8 @@ sang	SING: deliver by singing
 sanger	English biochemist who determined the sequence of amino acids in insulin and who invented a technique to determine the genetic sequence of an organism (born in 1918)
 sangers	SANGER: English biochemist who determined the sequence of amino acids in insulin and who invented a technique to determine the genetic sequence of an organism (born in 1918)
 sangfroid	calmness in difficult circumstances
+sangiovese	the red grape used for chianti, or its wine
+sangioveses	SANGIOVESE: the red grape used for chianti, or its wine
 sangria	sweetened red wine and orange or lemon juice with soda water
 sanguinary	accompanied by bloodshed
 sanguine	confidently optimistic and cheerful
@@ -643,6 +647,8 @@ saute	fry briefly over high heat
 sauted	SAUTE: fry briefly over high heat
 sauteed	SAUTE: fry briefly over high heat
 sauteing	SAUTE: fry briefly over high heat
+sauterne	a sweet white wine, named after sauternes
+sauternes	a sweet golden wine from near Bordeaux
 sautes	SAUTE: fry briefly over high heat
 sauvignon	a grape used for both white and red wines
 savage	(of persons or their actions) able or disposed to inflict pain or suffering

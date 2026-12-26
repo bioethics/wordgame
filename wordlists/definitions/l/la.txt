@@ -192,6 +192,8 @@ lambently	in a lambent way
 lambing	LAMB: young sheep
 lambkin	a very young lamb
 lambkins	LAMBKIN: a very young lamb
+lambrusco	a lightly sparkling Italian red wine
+lambruscos	LAMBRUSCO: a lightly sparkling Italian red wine
 lambs	LAMB: young sheep
 lambskin	the skin of a lamb with the wool still on
 lambskins	LAMBSKIN: the skin of a lamb with the wool still on

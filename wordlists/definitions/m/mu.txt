@@ -319,6 +319,10 @@ murmurs	MURMUR: a low continuous indistinct sound; often accompanied by movement
 murre	black-and-white diving bird of northern seas
 murrelet	a small seabird of the auk family
 murres	MURRE: black-and-white diving bird of northern seas
+muscadet	a dry white wine from the mouth of the Loire
+muscadets	MUSCADET: a dry white wine from the mouth of the Loire
+muscadine	a thick-skinned grape of the American South, or its wine
+muscadines	MUSCADINE: a thick-skinned grape of the American South, or its wine
 muscat	sweet aromatic grape used for raisins and wine
 muscatel	wine from muscat grapes
 muscatels	MUSCATEL: wine from muscat grapes

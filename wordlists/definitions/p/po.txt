@@ -339,6 +339,8 @@ pomelo	a very large citrus fruit like a sweet grapefruit
 pomelos	POMELO: a very large citrus fruit like a sweet grapefruit
 pomeranian	breed of very small compact long-haired dogs of the spitz type
 pomeranians	POMERANIAN: breed of very small compact long-haired dogs of the spitz type
+pomerol	a red Bordeaux wine from around Pomerol
+pomerols	POMEROL: a red Bordeaux wine from around Pomerol
 pommel	strike, usually with the fist
 pommeled	POMMEL: strike, usually with the fist
 pommeling	POMMEL: strike, usually with the fist

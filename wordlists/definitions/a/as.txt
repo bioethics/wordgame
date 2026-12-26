@@ -270,6 +270,8 @@ assuring	ASSURE: make certain of
 asswipe	a contemptible person
 asswipes	ASSWIPE: a contemptible person
 assyriology	archeology of the ancient Assyrians
+assyrtiko	a white grape of Santorini, or its wine
+assyrtikos	ASSYRTIKO: a white grape of Santorini, or its wine
 astatine	a highly unstable radioactive element (the heaviest of the halogen series); a decay product of uranium and thorium
 aster	any of various chiefly fall-blooming herbs of the genus Aster with showy daisylike flowers
 asterisk	a star-shaped character * used in printing
@@ -283,10 +285,12 @@ asters	ASTER: any of various chiefly fall-blooming herbs of the genus Aster with
 asthma	respiratory disorder characterized by wheezing; usually of allergic origin
 asthmatic	a person suffering from asthma
 asthmatics	ASTHMATIC: a person suffering from asthma
+asti	a sweet, sparkling Italian white wine
 astigmatic	of or relating to a defect in the eye or in a lens caused by a deviation from spherical curvature which prevents light rays from meeting at a common focus and so results in distorted images
 astigmatism	impaired eyesight resulting usually from irregular conformation of the cornea; common in nearsighted people
 astigmatisms	ASTIGMATISM: impaired eyesight resulting usually from irregular conformation of the cornea; common in nearsighted people
 astir	on the move
+astis	ASTI: a sweet, sparkling Italian white wine
 astonish	affect with wonder
 astonished	filled with the emotional impact of overwhelming surprise or shock
 astonishes	ASTONISH: affect with wonder

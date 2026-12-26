@@ -884,6 +884,8 @@ caricaturing	CARICATURE: represent in or produce a caricature of
 caricaturist	someone who parodies in an exaggerated manner
 caricaturists	CARICATURIST: someone who parodies in an exaggerated manner
 caries	soft decayed area in a tooth; progressive decay can lead to the death of a tooth
+carignan	a red grape of the western Mediterranean, or its wine
+carignans	CARIGNAN: a red grape of the western Mediterranean, or its wine
 carillon	set of bells hung in a bell tower
 carillons	CARILLON: set of bells hung in a bell tower
 caring	CARE: the work of providing treatment for or attending to someone or something
@@ -903,6 +905,8 @@ carload	a gathering of passengers sufficient to fill an automobile
 carloads	CARLOAD: a gathering of passengers sufficient to fill an automobile
 carmaker	a business engaged in the manufacture of automobiles
 carmakers	CARMAKER: a business engaged in the manufacture of automobiles
+carmenere	a red grape grown mostly in Chile, or its wine
+carmeneres	CARMENERE: a red grape grown mostly in Chile, or its wine
 carmine	a variable color averaging a vivid red
 carmines	CARMINE: a variable color averaging a vivid red
 carnage	the savage and excessive killing of many people
@@ -1421,6 +1425,7 @@ cautions	CAUTION: the trait of being cautious; being attentive to possible dange
 cautious	people who are fearful and cautious
 cautiously	as if with kid gloves; with caution or prudence or tact
 cautiousness	the trait of being cautious; being attentive to possible danger
+cava	a sparkling Spanish white wine
 cavalcade	a procession of people traveling on horseback
 cavalcades	CAVALCADE: a procession of people traveling on horseback
 cavalier	given to haughty disregard of others
@@ -1431,6 +1436,7 @@ cavalries	CAVALRY: troops trained to fight on horseback
 cavalry	troops trained to fight on horseback
 cavalryman	a soldier in a motorized army unit
 cavalrymen	CAVALRYMAN: a soldier in a motorized army unit
+cavas	CAVA: a sparkling Spanish white wine
 cavatina	a short simple song or melody
 cavatinas	CAVATINA: a short simple song or melody
 cave	a geological formation consisting of an underground enclosure with access from the surface of the ground or from the sea

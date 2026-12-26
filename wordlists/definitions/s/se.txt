@@ -342,6 +342,8 @@ seizes	SEIZE: take hold of; grab
 seizing	SEIZE: take hold of; grab
 seizure	a sudden occurrence (or recurrence) of a disease
 seizures	SEIZURE: a sudden occurrence (or recurrence) of a disease
+sekt	a sparkling German wine
+sekts	SEKT: a sparkling German wine
 seldom	not often
 select	pick out, select, or choose from a number of alternatives
 selectable	able to be chosen
@@ -432,6 +434,8 @@ semifinalists	SEMIFINALIST: one of four competitors remaining in a tournament by
 semifinals	SEMIFINAL: one of the two competitions in the next to the last round of an elimination tournament
 semiliterate	literate but poorly informed
 semiliterates	people who can read and write only a little
+semillon	a white grape used for dry and sweet wines, or its wine
+semillons	SEMILLON: a white grape used for dry and sweet wines, or its wine
 semimonthlies	SEMIMONTHLY: occurring twice a month
 semimonthly	occurring twice a month
 seminal	containing seeds of later development

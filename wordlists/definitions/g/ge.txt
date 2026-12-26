@@ -328,5 +328,7 @@ getup	a set of clothing (with accessories)
 getups	GETUP: a set of clothing (with accessories)
 gewgaw	cheap showy jewelry or ornament on clothing
 gewgaws	GEWGAW: cheap showy jewelry or ornament on clothing
+gewurztraminer	a pink-skinned grape, or its spicy, perfumed white wine
+gewurztraminers	GEWURZTRAMINER: a pink-skinned grape, or its spicy, perfumed white wine
 geyser	to overflow like a geyser
 geysers	GEYSER: to overflow like a geyser

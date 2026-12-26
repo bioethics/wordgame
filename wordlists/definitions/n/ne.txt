@@ -24,6 +24,8 @@ neatest	NEAT: clean or organized
 neath	beneath
 neatly	with neatness
 neatness	the trait of being neat and orderly
+nebbiolo	the red grape used for barolo, or its wine
+nebbiolos	NEBBIOLO: the red grape used for barolo, or its wine
 nebula	an immense cloud of gas (mainly hydrogen) and dust in interstellar space
 nebulae	NEBULA: a cloud of gas and dust in space
 nebular	of or relating to or resembling a nebula

@@ -623,6 +623,8 @@ baptizing	BAPTIZE: administer baptism to
 bar	a room or establishment where alcoholic drinks are served over a counter
 barb	an aggressive remark directed at a person like a missile and intended to have a telling effect
 barbacoa	slow-cooked meat from Mexico
+barbaresco	a red wine from Piedmont, made from nebbiolo grapes
+barbarescos	BARBARESCO: a red wine from Piedmont, made from nebbiolo grapes
 barbarian	a member of an uncivilized people
 barbarians	BARBARIAN: a member of an uncivilized people
 barbaric	without civilizing influences
@@ -647,6 +649,8 @@ barbequed	BARBEQUE: a cookout in which food is cooked over an open fire; especia
 barbeques	BARBEQUE: a cookout in which food is cooked over an open fire; especially a whole animal carcass roasted on a spit
 barbequing	BARBEQUE: a cookout in which food is cooked over an open fire; especially a whole animal carcass roasted on a spit
 barber	a hairdresser who cuts hair and shaves beards as a trade
+barbera	a red grape of northern Italy, or its wine
+barberas	BARBERA: a red grape of northern Italy, or its wine
 barbered	BARBER: a hairdresser who cuts hair and shaves beards as a trade
 barbering	BARBER: a hairdresser who cuts hair and shaves beards as a trade
 barberries	BARBERRY: any of numerous plants of the genus Berberis having prickly stems and yellow flowers followed by small red berries
@@ -669,6 +673,8 @@ barcarolles	BARCAROLLE: a boating song sung by Venetian gondoliers
 barcode	a pattern of lines that identifies a product
 barcodes	BARCODE: a pattern of lines that identifies a product
 bard	a lyric poet
+bardolino	a light red wine from near Lake Garda
+bardolinos	BARDOLINO: a light red wine from near Lake Garda
 bards	BARD: a lyric poet
 bare	completely unclothed
 bareback	riding without a saddle
@@ -752,6 +758,8 @@ barnstorming	BARNSTORM: tour the country making political speeches, giving lectu
 barnstorms	BARNSTORM: tour the country making political speeches, giving lectures, or presenting plays
 barnyard	a yard adjoining a barn
 barnyards	BARNYARD: a yard adjoining a barn
+barolo	a powerful red wine from Piedmont, made from nebbiolo grapes
+barolos	BAROLO: a powerful red wine from Piedmont, made from nebbiolo grapes
 barometer	an instrument that measures atmospheric pressure
 barometers	BAROMETER: an instrument that measures atmospheric pressure
 barometric	relating to atmospheric pressure or indicated by a barometer

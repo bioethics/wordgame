@@ -114,6 +114,8 @@ valleys	VALLEY: a long depression in the surface of the land that usually contai
 valor	the qualities of a hero or heroine; exceptional or heroic courage when facing danger (especially in battle)
 valorous	having or showing valor
 valour	the qualities of a hero or heroine; exceptional or heroic courage when facing danger (especially in battle)
+valpolicella	a light red wine from near Verona
+valpolicellas	VALPOLICELLA: a light red wine from near Verona
 valuable	having great material or monetary value especially for use or exchange
 valuables	VALUABLE: having great material or monetary value especially for use or exchange
 valuate	evaluate or estimate the nature, quality, ability, extent, or significance of

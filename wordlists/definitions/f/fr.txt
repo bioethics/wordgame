@@ -87,6 +87,8 @@ frappe	thick milkshake containing ice cream
 frappes	FRAPPE: thick milkshake containing ice cream
 frappuccino	a blended iced coffee drink
 frappuccinos	FRAPPUCCINO: a blended iced coffee drink
+frascati	a white wine from near Rome
+frascatis	FRASCATI: a white wine from near Rome
 frat	a social club for male undergraduates
 fraternal	like or characteristic of or befitting a brother
 fraternally	in a brotherly manner

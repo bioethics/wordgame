@@ -58,6 +58,8 @@ cinnabar	a heavy reddish mineral consisting of mercuric sulfide; the chief sourc
 cinnamon	aromatic bark used as a spice
 cinnamony	tasting or smelling of cinnamon
 cinque	the cardinal number that is the sum of four and one
+cinsault	a red grape of southern France, or its wine
+cinsaults	CINSAULT: a red grape of southern France, or its wine
 cipher	a message written in a secret code
 ciphered	CIPHER: a message written in a secret code
 ciphering	CIPHER: a message written in a secret code

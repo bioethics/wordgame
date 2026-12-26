@@ -348,6 +348,8 @@ temporized	TEMPORIZE: draw out a discussion or process in order to gain time
 temporizes	TEMPORIZE: draw out a discussion or process in order to gain time
 temporizing	TEMPORIZE: draw out a discussion or process in order to gain time
 tempos	TEMPO: the speed at which a composition is to be played
+tempranillo	the red grape used for rioja, or its wine
+tempranillos	TEMPRANILLO: the red grape used for rioja, or its wine
 temps	TEMP: a worker (especially in an office) hired on a temporary basis
 tempt	dispose or incline or entice to
 temptation	something that seduces or has the quality to seduce

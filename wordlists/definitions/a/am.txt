@@ -13,6 +13,8 @@ amaranth	any of various plants of the genus Amaranthus having dense plumes of gr
 amaranths	AMARANTH: any of various plants of the genus Amaranthus having dense plumes of green or red flowers; often cultivated for food
 amaretto	an Italian almond liqueur
 amarettos	AMARETTO: an Italian almond liqueur
+amarone	a rich red wine from near Verona, made from dried grapes
+amarones	AMARONE: a rich red wine from near Verona, made from dried grapes
 amaryllis	bulbous plant having showy white to reddish flowers
 amaryllises	AMARYLLIS: bulbous plant having showy white to reddish flowers
 amass	collect or gather

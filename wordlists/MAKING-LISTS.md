@@ -545,6 +545,10 @@ What the session history, the commits and the author's Drive show:
   the reasons are in
   [everyday-review-26-december.md](everyday-review-26-december.md), awaiting the
   author's verdict.
+- **26 December, wines.** The author wanted every variety in, and all of them
+  romantic: 77 wines and wine grapes, CHABLIS to XINOMAVRO, with no frequency bar.
+  The older ones (CLARET, SHERRY, MUSCATEL) went on the romantic list too.
+  Half-names stayed out: GRUNER, VELTLINER, VERDOT.
 
 Not found anywhere these sessions can reach: the tool or chat that produced
 the ranked lists and the later batches. The ranking, the drift into

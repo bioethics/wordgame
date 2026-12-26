@@ -488,6 +488,7 @@ bopping	BOP: hit hard
 bops	BOP: hit hard
 borage	an herb whose leaves are used to flavor sauces and punches; young leaves can be eaten in salads or cooked
 borax	an ore of boron consisting of hydrated sodium borate; used as a flux or cleansing agent
+bordeaux	a wine from the region around Bordeaux in France, usually red
 bordello	a building where prostitutes are available
 bordellos	BORDELLO: a building where prostitutes are available
 border	a line that indicates a boundary

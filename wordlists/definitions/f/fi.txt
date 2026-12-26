@@ -2,6 +2,8 @@ fiance	a man who is engaged to be married
 fiancee	a woman who is engaged to be married
 fiancees	FIANCEE: a woman who is engaged to be married
 fiances	FIANCE: a man who is engaged to be married
+fiano	a white grape of southern Italy, or its wine
+fianos	FIANO: a white grape of southern Italy, or its wine
 fiasco	a sudden and violent collapse
 fiascoes	FIASCO: a complete failure
 fiascos	FIASCO: a sudden and violent collapse
@@ -337,6 +339,8 @@ finks	FINK: someone acting as an informer or decoy for the police
 finned	FIN: organ of locomotion and balance in fishes and some other aquatic animals
 finning	FIN: organ of locomotion and balance in fishes and some other aquatic animals
 finny	having fins
+fino	a pale, very dry sherry
+finos	FINO: a pale, very dry sherry
 fins	FIN: organ of locomotion and balance in fishes and some other aquatic animals
 fintech	technology used in banking and finance
 fiord	a long narrow inlet of the sea between steep cliffs; common in Norway

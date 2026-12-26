@@ -2,7 +2,7 @@
 
 1,511 words joined the dictionary in this pass: 890 base words and their other
 forms. 466 of those bases are comfortable. The other 424 are the barely-ins below, and
-after them come 177 near misses.
+after them come 173 near misses.
 
 The number after a word is its Zipf frequency, a log scale: 3 is once in a million
 words, 2 is once in ten million, 1 is once in a hundred million. It is the
@@ -17,8 +17,8 @@ To change anything, just name the word or the group, and which way it should go.
 
 - **Trademarks.** VELCRO is in and VEGEMITE is out. The test was whether people
   use the name for any version of the thing.
-- **Wines.** RIOJA, MADEIRA and MARSALA are in; BORDEAUX and CHABLIS are out.
-  I can't defend that line with much vigour. All in would be the tidier answer.
+- **Wines.** Settled: all in. 77 more wines and wine grapes joined after this list
+  was first written, and all are on the romantic list.
 - **Swearing.** Frequent swearing is in, as the dictionary already does. Porn
   categories and insults aimed at a group are out. INCEL is in, as a word people
   mostly meet in the news.
@@ -118,11 +118,11 @@ I let in the ones people use for the thing itself (VELCRO, FRISBEE); these still
 
 BANDAID 2.2, CHAPSTICK 2.5, CRAYOLA 2.4, CROCKPOT 2.4, CROSSFIT 3.2, FORMICA 2.4, KLEENEX 2.7, LEGO 3.8, MARMITE 2.5, NUTELLA 2.8, PYREX 2.5, ROLLERBLADE 1.8, SEGWAY 2.6, SPEEDO 2.7, STETSON 2.7, VASELINE 2.8, VEGEMITE 2.4, ZIPLOCK 2.1, ZUMBA 2.8
 
-### Place names on a label (6)
+### Place names on a menu (2)
 
-Usually capitalised, and still the name of a region. RIOJA, MADEIRA and MARSALA went in, so this line is wobbly.
+A regional cuisine rather than a dish, and usually capitalised.
 
-BEAUJOLAIS 2.3, BORDEAUX 3.4, CHABLIS 2.2, MOSELLE 2.3, SICHUAN 3.0, SZECHUAN 2.3
+SICHUAN 3.0, SZECHUAN 2.3
 
 ### Capitalised adjectives, periods and groups (22)
 

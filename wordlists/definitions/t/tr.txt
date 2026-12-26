@@ -540,6 +540,8 @@ treatment	care provided to improve a situation (especially medical procedures or
 treatments	TREATMENT: care provided to improve a situation (especially medical procedures or applications that are intended to relieve illness or injury)
 treats	TREAT: interact in a certain way
 treaty	a written agreement between two states or sovereigns
+trebbiano	a common white grape of Italy, or its wine
+trebbianos	TREBBIANO: a common white grape of Italy, or its wine
 treble	having or denoting a high range
 trebled	TREBLE: having or denoting a high range
 trebles	TREBLE: having or denoting a high range

@@ -434,6 +434,8 @@ mallows	MALLOW: any of various plants of the family Malvaceae
 mallrat	a young person who spends time at shopping centres
 mallrats	MALLRAT: a young person who spends time at shopping centres
 malls	MALL: mercantile establishment consisting of a carefully landscaped complex of shops representing leading merchandisers; usually includes restaurants and a convenient parking area; a modern version of the traditional marketplace
+malmsey	a sweet, fortified madeira wine
+malmseys	MALMSEY: a sweet, fortified madeira wine
 malnourished	not being provided with adequate nourishment
 malnourishment	not having enough food to develop or function normally
 malnutrition	a state of poor nutrition; can result from insufficient or excessive or unbalanced diet or from inability to absorb foods
@@ -458,6 +460,8 @@ maltreatment	cruel or inhumane treatment
 maltreats	MALTREAT: treat badly
 malts	MALT: a cereal grain (usually barley) that is kiln-dried after having been germinated by soaking in water; used especially in brewing and distilling
 malty	tasting of malt
+malvasia	a family of Mediterranean grapes, or their wine
+malvasias	MALVASIA: a family of Mediterranean grapes, or their wine
 malware	malicious software, designed to break into a system
 mam	mother, in informal speech
 mama	informal terms for a mother
@@ -731,6 +735,8 @@ manuring	MANURE: any animal or plant material used to fertilize land especially 
 manuscript	the form of a literary work submitted for publication
 manuscripts	MANUSCRIPT: the form of a literary work submitted for publication
 many	a quantifier that can be used with count nouns and is often preceded by `as' or `too' or `so' or `that'; amounting to a large but indefinite number
+manzanilla	a pale, dry sherry with a salty taste
+manzanillas	MANZANILLA: a pale, dry sherry with a salty taste
 manzanita	chiefly evergreen shrubs of warm dry areas of western North America
 map	make a map of; show or establish the features of details of
 maple	wood of any of various maple trees; especially the hard close-grained wood of the sugar maple; used especially for furniture and flooring
@@ -783,6 +789,7 @@ margarine	a spread made chiefly from vegetable oils and used as a substitute for
 margarines	MARGARINE: a spread made chiefly from vegetable oils and used as a substitute for butter
 margarita	a cocktail made of tequila and triple sec with lime and lemon juice
 margaritas	MARGARITA: a cocktail made of tequila and triple sec with lime and lemon juice
+margaux	a red Bordeaux wine from the village of Margaux
 marge	a spread made chiefly from vegetable oils and used as a substitute for butter
 margin	the boundary line or the area immediately inside the boundary
 marginal	at or constituting a border or edge
@@ -900,6 +907,8 @@ marry	take in marriage
 marrying	MARRY: take in marriage
 mars	a small reddish planet that is the 4th from the sun and is periodically visible to the naked eye; minerals rich in iron cover its surface and are responsible for its characteristic color
 marsala	dark sweet or semisweet dessert wine from Sicily
+marsanne	a white grape of the Rhone, or its wine
+marsannes	MARSANNE: a white grape of the Rhone, or its wine
 marsh	low-lying wet land with grassy vegetation; usually is a transition zone between land and water
 marshal	place in proper rank
 marshaled	MARSHAL: place in proper rank
@@ -1072,6 +1081,8 @@ masturbatory	relating to stimulating one's own genitals; self-indulgent
 mat	a thick flat pad used as a floor covering
 matador	the principal bullfighter who is appointed to make the final passes and kill the bull
 matadors	MATADOR: the principal bullfighter who is appointed to make the final passes and kill the bull
+mataro	another name for the red grape mourvedre, or its wine
+mataros	MATARO: another name for the red grape mourvedre, or its wine
 match	be compatible, similar or consistent; coincide in their characteristics
 matcha	powdered green tea
 matchbook	a small folder of paper safety matches

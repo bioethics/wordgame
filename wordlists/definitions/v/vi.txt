@@ -204,6 +204,8 @@ vintner	someone who sells wine
 vintners	VINTNER: someone who sells wine
 vinyl	a univalent chemical radical derived from ethylene
 vinyls	VINYL: a univalent chemical radical derived from ethylene
+viognier	a white grape with a peachy scent, or its wine
+viogniers	VIOGNIER: a white grape with a peachy scent, or its wine
 viol	any of a family of bowed stringed instruments that preceded the violin family
 viola	a bowed stringed instrument slightly larger than a violin, tuned a fifth lower
 violable	capable of being violated

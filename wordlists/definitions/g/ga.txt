@@ -155,6 +155,8 @@ galvanizes	GALVANIZE: to stimulate to action
 galvanizing	affected by emotion as if by electricity; thrilling
 galvanometer	meter for detecting or comparing or measuring small electric currents
 galvanometers	GALVANOMETER: meter for detecting or comparing or measuring small electric currents
+gamay	the red grape used for beaujolais, or its wine
+gamays	GAMAY: the red grape used for beaujolais, or its wine
 gambit	a maneuver in a game or conversation
 gambits	GAMBIT: a maneuver in a game or conversation
 gamble	take a risk in the hope of a favorable outcome
@@ -291,6 +293,8 @@ gardenias	GARDENIA: any of various shrubs and small trees of the genus Gardenia 
 gardening	the cultivation of plants
 gardens	GARDEN: a plot of ground where plants are cultivated
 garfish	primitive predaceous North American fish covered with hard scales and having long jaws with needlelike teeth
+garganega	the white grape used for soave
+garganegas	GARGANEGA: the white grape used for soave
 garganey	small Eurasian teal
 garganeys	GARGANEY: small Eurasian teal
 gargantuan	of great mass; huge and bulky

@@ -436,6 +436,8 @@ montage	a paste-up made by sticking together pieces of paper or photographs to f
 montages	MONTAGE: a paste-up made by sticking together pieces of paper or photographs to form an artistic image
 montane	of or inhabiting mountainous regions
 monte	a gambling card game of Spanish origin; 3 or 4 cards are dealt face up and players bet that one of them will be matched before the others as the cards are dealt from the pack one at a time
+montepulciano	a red grape of central Italy, or its wine
+montepulcianos	MONTEPULCIANO: a red grape of central Italy, or its wine
 montero	a hunter's cap
 montes	MONTE: a gambling card game of Spanish origin; 3 or 4 cards are dealt face up and players bet that one of them will be matched before the others as the cards are dealt from the pack one at a time
 month	one of the twelve divisions of the calendar year
@@ -443,6 +445,8 @@ monthlies	MONTHLY: of or occurring or payable every month
 monthlong	last through a month
 monthly	of or occurring or payable every month
 months	MONTH: one of the twelve divisions of the calendar year
+montrachet	a fine white Burgundy
+montrachets	MONTRACHET: a fine white Burgundy
 monument	a structure erected to commemorate persons or events
 monumental	relating or belonging to or serving as a monument
 monumentally	to a huge degree
@@ -658,6 +662,10 @@ mortuaries	MORTUARY: a building (or room) where dead bodies are kept before buri
 mortuary	a building (or room) where dead bodies are kept before burial or cremation
 mosaic	art consisting of a design made of small pieces of colored stone or glass
 mosaics	MOSAIC: art consisting of a design made of small pieces of colored stone or glass
+moscato	a sweet, lightly sparkling wine made from muscat grapes
+moscatos	MOSCATO: a sweet, lightly sparkling wine made from muscat grapes
+moselle	a light white wine from the Moselle valley
+moselles	MOSELLE: a light white wine from the Moselle valley
 mosey	walk leisurely
 moseyed	MOSEY: walk leisurely
 moseying	MOSEY: walk leisurely
@@ -846,6 +854,8 @@ mournfully	in a mournful manner
 mournfulness	a state of gloomy sorrow
 mourning	MOURN: feel sadness
 mourns	MOURN: feel sadness
+mourvedre	a dark red grape of Spain and southern France, or its wine
+mourvedres	MOURVEDRE: a dark red grape of Spain and southern France, or its wine
 mouse	any of numerous small rodents typically resembling diminutive rats having pointed snouts and small ears on elongated bodies with slender usually hairless tails
 moused	MOUSE: any of numerous small rodents typically resembling diminutive rats having pointed snouts and small ears on elongated bodies with slender usually hairless tails
 mousedeer	a tiny hornless deer-like animal
