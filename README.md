@@ -2349,7 +2349,10 @@ Your place is one more than the number of words that score strictly more than
 yours, so ties go your way. The best of the case is listed under the slip,
 each word with its own setting a tap away, and your word sits among them as
 you printed it — your place, your score, your setting — with the case's
-better setting of the same word beneath it when there was one.
+better setting of the same word beneath it when there was one. When that
+better setting is itself in the top ten it keeps its row there as well, so the
+ten never skip a place (until 26 December it was left out, and a BALLOONS
+printed for 78th place left the list going 3, 5).
 
 The list is the top ten, and a word in the top ten is seen against what beat
 it. A word further down sees only the ten and a long jump, so between them

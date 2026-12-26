@@ -1747,7 +1747,9 @@ function stonePanel(list) {
 
 // The best of the case, each with how it was set — the winner's open. Your
 // word is in the list as YOU printed it, and, when the case could have set it
-// better, that setting under it.
+// better, that setting under it. If that better setting is one of the ten it
+// keeps its own row there too: the one word listed twice, since leaving it out
+// would skip a place.
 function bestWords(r, field) {
   const mineWord = r.letters[0];
   if (!S.openInit) {
@@ -1759,8 +1761,8 @@ function bestWords(r, field) {
   list.className = 'best best-list';
   const mine = field.ranked.find(e => e.word === mineWord);
   const yours = { word: mineWord, score: r.score, yours: true, better: mine && mine.score > r.score ? mine : null };
-  const shown = field.ranked.slice(0, 10).filter(e => e.word !== mineWord || !yours.better);
-  const at = shown.findIndex(e => e.word === mineWord);
+  const shown = field.ranked.slice(0, 10);
+  const at = yours.better ? -1 : shown.findIndex(e => e.word === mineWord);
   if (at >= 0) shown[at] = { ...shown[at], yours: true };
   else {
     const k = shown.findIndex(e => e.score < r.score);
@@ -1846,8 +1848,8 @@ function bestPairs(r, field) {
   const list = document.createElement('ol');
   list.className = 'best best-list';
   const same = e => name(e.words) === mineKey || name([...e.words].reverse()) === mineKey;
-  const shown = field.top.slice(0, 10).filter(e => !same(e) || !better);
-  const at = shown.findIndex(same);
+  const shown = field.top.slice(0, 10);
+  const at = better ? -1 : shown.findIndex(same);
   const yours = { words: r.letters, score: r.score, yours: true, better };
   if (at >= 0) shown[at] = { ...shown[at], yours: true };
   else {
