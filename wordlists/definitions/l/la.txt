@@ -495,8 +495,6 @@ latchkeys	LATCHKEY: key for raising or drawing back a latch or opening an outsid
 late	being or occurring at an advanced period of time or after a usual or expected time
 latecomer	someone who arrives late
 latecomers	LATECOMER: someone who arrives late
-lateen	a triangular sail on a long sloping spar
-lateens	LATEEN: a triangular sail on a long sloping spar
 lately	in the recent past
 latencies	LATENCY: the state of being not yet evident or active
 latency	the state of being not yet evident or active

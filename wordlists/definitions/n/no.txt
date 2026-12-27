@@ -312,7 +312,6 @@ normally	under normal conditions
 normals	NORMAL: conforming with or constituting a norm or standard or level or type or social norm; not abnormal
 normative	pertaining to giving directives or rules
 normativity	the quality of setting how things ought to be
-normcore	a style of deliberately plain, ordinary clothes
 normie	an ordinary, conventional person
 normies	NORMIE: an ordinary, conventional person
 norms	NORM: a standard or model or pattern regarded as typical

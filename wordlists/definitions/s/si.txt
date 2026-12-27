@@ -267,8 +267,6 @@ silts	SILT: mud or clay or small rocks deposited by a river or lake
 siltstone	a fine-grained sandstone of consolidated silt
 silty	full of silt
 silvan	relating to or characteristic of wooded regions
-silvaner	a white grape of Germany and Alsace, or its wine
-silvaners	SILVANER: a white grape of Germany and Alsace, or its wine
 silver	a soft white precious univalent metallic element having the highest electrical and thermal conductivity of any metal; occurs in argentite and in free form; used in coins and jewelry and tableware and photography
 silvered	SILVER: a soft white precious univalent metallic element having the highest electrical and thermal conductivity of any metal; occurs in argentite and in free form; used in coins and jewelry and tableware and photography
 silverfish	silver-grey wingless insect found in houses feeding on book bindings and starched clothing

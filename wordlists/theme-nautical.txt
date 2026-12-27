@@ -1470,7 +1470,6 @@ fathomless
 fathoms
 feathers
 felucca
-feluccas
 fender
 fenders
 ferried
@@ -1723,7 +1722,6 @@ fry
 frying
 fucus
 fulmar
-fulmars
 funfair
 funfairs
 funnel
@@ -1779,7 +1777,6 @@ gelatos
 genoa
 gentoo
 geoduck
-geoducks
 getaway
 getaways
 gig
@@ -1860,7 +1857,6 @@ gorgonian
 gourami
 gouramis
 grampus
-grampuses
 granny
 grapeshot
 grapnel
@@ -2040,7 +2036,6 @@ hawse
 hawsehole
 hawser
 hawsers
-hawses
 haze
 hazed
 hazes
@@ -2404,7 +2399,6 @@ lashes
 lashing
 lashings
 lateen
-lateens
 latitude
 latitudes
 launch
@@ -2787,7 +2781,6 @@ mistral
 mists
 misty
 mizen
-mizens
 mizzen
 mizzenmast
 mizzenmasts
@@ -3219,7 +3212,6 @@ pirates
 piratical
 pirating
 pirogue
-pirogues
 piscatorial
 pitch
 pitched
@@ -3619,7 +3611,6 @@ roped
 ropes
 roping
 rorqual
-rorquals
 rosette
 rosettes
 rough
@@ -4096,7 +4087,6 @@ skating
 skeg
 skeleton
 skeletons
-skerries
 skerry
 skies
 skiff
@@ -4109,7 +4099,6 @@ skippered
 skippering
 skippers
 skua
-skuas
 skull
 skullbones
 skulls
@@ -5300,7 +5289,6 @@ wheelsman
 whelk
 whelked
 whelks
-wherries
 wherry
 whimbrel
 whimbrels
@@ -5385,7 +5373,6 @@ wreckers
 wrecking
 wrecks
 xebec
-xebecs
 yacht
 yachted
 yachting

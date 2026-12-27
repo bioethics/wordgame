@@ -249,8 +249,6 @@ armrests	ARMREST: a support for the arm
 arms	weapons considered collectively
 armsful	ARMFUL: as much as the arms can hold
 army	a permanent organization of the military land forces of a nation or state
-arneis	a white grape of northern Italy, or its wine
-arneiss	ARNEIS: a white grape of northern Italy, or its wine
 aroma	any property detected by the olfactory system
 aromas	AROMA: any property detected by the olfactory system
 aromatherapist	a person who treats people with scented oils

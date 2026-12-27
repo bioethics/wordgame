@@ -94,7 +94,6 @@ aftershave	a lotion put on the face after shaving
 afterword	a short piece of writing at the end of a book
 against	in opposition to; also touching or leaning on
 ageist	discriminating against people because of their age
-aglianico	a dark red grape of southern Italy, or its wine
 agoraphobics	AGORAPHOBIC: a person with a fear of open or public places
 agrarians	AGRARIAN: a person who favours farming and land reform
 agriculturally	in a way that relates to farming
@@ -274,7 +273,6 @@ ardency	intense passion or enthusiasm
 are	the form of "be" used with "you", "we" and "they"
 arepa	a flat round corn cake from Colombia and Venezuela, often filled
 armsful	ARMFUL: as much as the arms can hold
-arneis	a white grape of northern Italy, or its wine
 aromatherapist	a person who treats people with scented oils
 aromatics	AROMATIC: a fragrant plant or substance
 arrondissement	an administrative district of a French city
@@ -298,7 +296,6 @@ assize	a court session held in a county in England and Wales in former times
 assoc	association
 assureds	ASSURED: a person whose life or property is insured
 asswipe	a contemptible person
-assyrtiko	a white grape of Santorini, or its wine
 asti	a sweet, sparkling Italian white wine
 astrobiological	relating to the study of life beyond the earth
 astrobiologist	a scientist who studies life beyond Earth
@@ -432,12 +429,10 @@ banksia	an Australian tree or shrub with flowers in dense spikes
 banqueter	one who attends a feast
 banterer	one who exchanges playful teasing
 barbacoa	slow-cooked meat from Mexico
-barbaresco	a red wine from Piedmont, made from nebbiolo grapes
 barbarically	in a cruel or uncivilised way
 barbera	a red grape of northern Italy, or its wine
 barbie	a barbecue
 barcode	a pattern of lines that identifies a product
-bardolino	a light red wine from near Lake Garda
 barflies	BARFLY: a person who spends much time in bars
 barhop	go from bar to bar
 bariatric	to do with the treatment of obesity
@@ -614,7 +609,6 @@ biosensor	a device that detects biological substances
 biotechnological	relating to biotechnology
 biotechnologist	a person who uses living organisms in technology
 bipartisanship	cooperation between two political parties
-birb	a bird, affectionately
 birdbrained	silly or foolish
 birdlife	the birds of a place
 birdlike	resembling a bird
@@ -641,7 +635,6 @@ blag	obtain by persuasion or trickery
 blammo	an exclamation imitating a sudden blow or explosion
 blancher	one who briefly boils food
 blatherer	one who talks nonsense
-blaufrankisch	a dark red grape of Austria, or its wine
 blazoner	one who proclaims widely
 blearily	in a tired, unfocused way
 bleater	one who complains whiningly
@@ -968,7 +961,6 @@ carer	a person who looks after someone sick or old
 caresser	one who touches lovingly
 caretaking	looking after a place or person
 cargoes	CARGO: goods carried on a ship or plane
-carignan	a red grape of the western Mediterranean, or its wine
 caritas	Christian charity or love
 carjacker	one who seizes a vehicle by force
 carmenere	a red grape grown mostly in Chile, or its wine
@@ -1158,7 +1150,6 @@ cindery	full of or like cinders
 cinematographic	relating to filming and the art of motion pictures
 cinephile	a lover of cinema
 cinnamony	tasting or smelling of cinnamon
-cinsault	a red grape of southern France, or its wine
 circa	approximately, used with dates
 circler	one that moves in or forms a circle
 circulator	one that moves something round, or a device that does so
@@ -1258,7 +1249,6 @@ collectivity	a group of people considered as a whole
 collegiality	friendly cooperation among colleagues
 collegium	a body of colleagues sharing authority
 colloquia	COLLOQUIUM: an academic seminar
-colombard	a white grape of south-west France, or its wine
 colones	COLON: the currency of Costa Rica and El Salvador
 colorant	a substance used to give colour
 colorblind	unable to tell certain colours apart
@@ -1419,7 +1409,6 @@ corpsmen	CORPSMAN: a medical orderly in the armed forces
 corrector	one who fixes mistakes
 corroboree	an Aboriginal ceremonial gathering with song and dance
 cortices	CORTEX: the outer layer of an organ, especially the brain
-corvina	a red grape of the Veneto, used in valpolicella
 corydoras	a small bottom-dwelling freshwater fish kept in aquariums
 cosied	COSY: make comfortable and warm
 cosmetological	relating to beauty treatment
@@ -1490,7 +1479,6 @@ credentialed	CREDENTIAL: officially qualified
 credentialing	CREDENTIAL: give official qualifications
 creepily	in a way that gives you the shivers
 creepypasta	a horror story passed around the internet
-cremant	a sparkling French wine from outside Champagne
 crematoria	CREMATORIUM: a place where bodies are burned
 creme	cream
 crescendi	CRESCENDO: a gradual increase in loudness
@@ -1906,7 +1894,6 @@ doggoner	DOGGONE: more damned
 doggonest	DOGGONE: most damned
 dogmata	DOGMA: a firmly held belief
 dojo	a hall where martial arts are taught
-dolcetto	a red grape of Piedmont, or its soft, dry wine
 doled	DOLE: hand out
 doling	DOLE: hand out
 dollish	like a doll
@@ -2363,7 +2350,6 @@ fetishise	make a fetish of
 fetishistic	relating to a fetish
 fetishistically	in a way relating to a fetish
 fezzes	FEZ: a red felt hat shaped like a flat-topped cone
-fiano	a white grape of southern Italy, or its wine
 fiascoes	FIASCO: a complete failure
 fibro	building board made from cement and fibre, common in old Australian houses
 fibromyalgia	a condition causing pain and tiredness throughout the body
@@ -2539,7 +2525,6 @@ found	FIND: come upon or discover
 foundational	basic
 fourposter	a bed with four tall posts
 foxfire	the glow of rotting wood
-frabjous	wonderful, in Lewis Carroll's word
 frack	extract gas by fracturing rock with pressurised fluid
 fractionally	by a very small amount
 frag	kill a player in a video game
@@ -2635,7 +2620,6 @@ gacha	a video game system in which players pay for random prizes
 gadwall	a grey dabbling duck
 gaffed	GAFF: hook a fish with a pole
 gaffing	GAFF: hook a fish with a pole
-gaijin	in Japan, a foreigner
 gainsaid	GAINSAY: deny or contradict
 gainsayer	one who denies or contradicts
 galah	a pink and grey Australian cockatoo, or a fool
@@ -2653,7 +2637,6 @@ ganache	a rich mixture of chocolate and cream
 gangbusters	with great energy or success, as in going like gangbusters
 ganglia	GANGLION: a cluster of nerve cells
 gangmaster	a person who supplies casual labourers
-garganega	the white grape used for soave
 gargoylish	resembling a gargoyle
 gargoylishly	in a way resembling a gargoyle
 garniture	a decoration or trimming
@@ -2759,7 +2742,6 @@ glassfrog	a small translucent tree frog of Central and South America
 glasswing	a butterfly with transparent wings
 gleanings	GLEANING: something gathered bit by bit
 glenoid	relating to the shallow socket of the shoulder joint
-glera	the white grape used for prosecco
 glissandi	GLISSANDO: a slide between musical notes
 glitched	GLITCH: suffer a sudden fault
 glitching	GLITCH: suffer a sudden fault
@@ -2832,7 +2814,6 @@ gradebook	a teacher's record of students' marks
 gradualism	the belief in slow change
 graduand	a person about to receive a degree
 grafter	a hard worker
-grampus	a killer whale, or a large blunt-nosed dolphin
 grandaddy	grandfather
 grandbaby	a young grandchild
 grandchildren	GRANDCHILD: a child of your son or daughter
@@ -3364,9 +3345,7 @@ incrementally	by small steps
 incremented	INCREMENT: increased by a small amount
 incrementing	INCREMENT: increasing by a small amount
 incubi	INCUBUS: a male demon thought to prey on sleeping women
-incunable	a book printed before 1501
 incunabula	books printed before 1501
-incunabulum	a book printed before 1501
 indefensibly	in a way that cannot be justified
 indefinably	in a way that cannot be described
 indemnified	INDEMNIFY: protected against loss or damage
@@ -3771,7 +3750,6 @@ laserdisc	a large optical disc for storing video
 laserdisk	a large optical disc for storing video
 lassi	a yoghurt drink from India
 lassoer	a person who catches animals with a rope loop
-lateen	a triangular sail on a long sloping spar
 lateraled	LATERAL: passed sideways in football
 lateraling	LATERAL: passing sideways in football
 lathed	LATHE: shaped on a turning machine
@@ -4026,7 +4004,6 @@ mallrat	a young person who spends time at shopping centres
 malmsey	a sweet, fortified madeira wine
 malodourousness	the quality of smelling bad
 malty	tasting of malt
-malvasia	a family of Mediterranean grapes, or their wine
 mam	mother, in informal speech
 manchego	a firm Spanish cheese made from sheep's milk
 maneater	an animal that attacks humans for food
@@ -4052,7 +4029,6 @@ manzanilla	a pale, dry sherry with a salty taste
 mapmaker	a person who draws maps
 marae	a Maori meeting place
 marchesa	an Italian noblewoman
-mardy	sulky or bad-tempered
 margaux	a red Bordeaux wine from the village of Margaux
 marginals	MARGINAL: seats won by a narrow margin
 mariology	the study of the Virgin Mary
@@ -4060,7 +4036,6 @@ markdown	a reduction in price
 marketability	how easily something can be sold
 marketeer	a person who promotes goods for sale
 marron	a large freshwater crayfish of Western Australia
-marsanne	a white grape of the Rhone, or its wine
 martello	a small round coastal fort
 martyrological	relating to the study of martyrs
 martyrologist	a person who writes about martyrs
@@ -4073,7 +4048,6 @@ maskless	not wearing a mask
 masterclass	a lesson given by an expert to advanced students
 masterwork	a person's finest piece of work
 masturbatory	relating to stimulating one's own genitals; self-indulgent
-mataro	another name for the red grape mourvedre, or its wine
 matcha	powdered green tea
 mateys	MATEY: friendly, sociable
 mathematic	MATHEMATICS: the study of numbers, quantities and shapes
@@ -4108,7 +4082,6 @@ medaling	MEDAL: win or be awarded a medal
 media	means of mass communication such as newspapers and television
 medievalist	a scholar of the Middle Ages
 mediumship	the practice of a spiritualist medium
-medoc	a red Bordeaux wine from the Medoc peninsula
 meds	medicines
 medullae	MEDULLA: the inner part of an organ or the marrow of a bone
 medusae	MEDUSA: a jellyfish
@@ -4166,7 +4139,6 @@ metred	METRE: measured or arranged in metre
 metring	METRE: measure or arrange in metre
 metrologist	an expert in measurement
 metrosexual	a fashion-conscious, groomed urban man
-meursault	a rich white wine from Burgundy
 mezcal	a Mexican spirit distilled from agave
 mhm	sound expressing agreement
 miasmata	MIASMA: an unpleasant or unhealthy vapour
@@ -4298,7 +4270,6 @@ mitred	MITRE: join with a diagonal cut
 mitring	MITRE: join with a diagonal cut
 mixtape	a homemade recording of favourite songs
 mixup	a confusion of one thing with another
-mizen	the mast behind the main mast, or its sail
 mkay	okay
 moating	MOAT: surround with a defensive ditch
 moatlike	resembling a defensive ditch of water
@@ -4343,7 +4314,6 @@ monsoonal	relating to the seasonal rain winds
 monstera	a climbing tropical plant with large, holed leaves
 montepulciano	a red grape of central Italy, or its wine
 montero	a hunter's cap
-montrachet	a fine white Burgundy
 monumentally	to a huge degree
 moodboard	a collage of pictures used to plan a design
 moolah	money
@@ -4384,7 +4354,6 @@ mottoes	MOTTO: a short phrase expressing a guiding principle
 mountable	able to be climbed or fixed in place
 mountainboarding	riding a wheeled board down a hill
 mountaintop	the summit of a mountain
-mourvedre	a dark red grape of Spain and southern France, or its wine
 mousedeer	a tiny hornless deer-like animal
 mousehole	a small hole for mice
 mousemat	a pad for a computer mouse
@@ -4465,7 +4434,6 @@ municipals	MUNICIPAL: relating to a town government
 muppet	a foolish person
 murrelet	a small seabird of the auk family
 muscadet	a dry white wine from the mouth of the Loire
-muscadine	a thick-skinned grape of the American South, or its wine
 musclebound	having overdeveloped, stiff muscles
 muscly	having large muscles
 museological	relating to the study of museums
@@ -4680,7 +4648,6 @@ nor	and not
 nori	dried seaweed used in Japanese cooking
 norland	a land in the north
 normativity	the quality of setting how things ought to be
-normcore	a style of deliberately plain, ordinary clothes
 normie	an ordinary, conventional person
 north	the direction to the left of someone facing the sunrise
 northing	distance travelled or measured northwards
@@ -4825,7 +4792,6 @@ orogenic	relating to mountain building
 orthonormal	of vectors both perpendicular and of unit length
 orthorhombic	of a crystal with three unequal perpendicular axes
 orthotics	supports worn in shoes to correct foot problems
-orvieto	a white wine from Umbria
 osteogenesis	the formation of bone
 osteological	relating to bones
 osteopathic	relating to treatment by manipulating bones and muscles
@@ -5239,7 +5205,6 @@ physiographic	relating to the description of natural landforms
 pianissimi	PIANISSIMO: a passage played very softly
 piazze	PIAZZA: an open public square in an Italian town
 picante	spicy hot
-picas	PICA: a printer's measure of about a sixth of an inch
 pickabacked	PICKABACK: carry on the back or shoulders
 pickabacking	PICKABACK: carry on the back or shoulders
 pickabacks	PICKABACK: a ride on someone's back or shoulders
@@ -5249,7 +5214,6 @@ picketer	a person who stands outside a workplace in protest
 pickleball	a game like tennis, played on a small court with bats and a plastic ball
 picnicked	PICNIC: eat a meal outdoors
 picnicking	PICNIC: eat a meal outdoors
-picpoul	a white grape of southern France, or its sharp wine
 pictogram	a picture used as a symbol
 piebalds	PIEBALD: an animal with irregular black and white patches
 piecewise	made up of separate pieces
@@ -5377,7 +5341,6 @@ polyunsaturate	a fat or oil with several double bonds, considered healthier
 polyvinyl	relating to a common plastic polymer
 pomander	a ball of sweet-smelling substances
 pomelo	a very large citrus fruit like a sweet grapefruit
-pomerol	a red Bordeaux wine from around Pomerol
 pomological	relating to the study of fruit growing
 pompier	a firefighter, or a conventional academic style
 pompom	a small woolly ball used as decoration
@@ -5613,10 +5576,8 @@ punchy	forceful and vigorous
 puncturer	a person or thing that makes a small hole
 punditry	opinions given as an expert commentator
 punisher	a person who inflicts a penalty
-punny	making use of puns
 pupae	PUPA: an insect in the stage between larva and adult
 pupilage	the state or period of being a pupil
-pupper	a dog, affectionately
 puppeteering	the operating of puppets
 purified	PURIFY: make clean and free of impurities
 purloiner	a thief
@@ -6092,7 +6053,6 @@ roughnecked	ROUGHNECK: work as a labourer on an oil rig
 roughnecking	ROUGHNECK: work as a labourer on an oil rig
 roulade	a filled roll of meat or sponge cake
 roundtrip	a journey to a place and back again
-roussanne	a white grape of the Rhone, or its wine
 roust	rouse or drive out roughly
 rousters	ROUSTER: a roustabout; a labourer
 routinise	make into a regular routine
@@ -6100,8 +6060,6 @@ routinize	make into a regular routine
 roweled	ROWEL: prick with a small spiked wheel
 roweling	ROWEL: prick with a small spiked wheel
 rowhouse	one of a row of joined houses
-rubricate	mark or print in red
-rubricator	someone who added the red letters to a manuscript or early book
 ruched	RUCHE: gathered into pleats or folds
 ruckman	in Australian Rules, the player who contests the ball at a bounce
 ruddock	the European robin
@@ -6174,7 +6132,6 @@ satirizer	a person who mocks with satire
 satnav	a vehicle navigation system using satellites
 saunaed	SAUNA: sit in a sauna
 saunaing	SAUNA: sit in a sauna
-sauterne	a sweet white wine, named after sauternes
 sauternes	a sweet golden wine from near Bordeaux
 sauvignon	a grape used for both white and red wines
 savvied	SAVVY: understood
@@ -6282,7 +6239,6 @@ seismically	in terms of earthquakes
 seismicity	the frequency of earthquakes in an area
 seismographic	relating to recording earthquakes
 seitan	a meat substitute made from wheat gluten
-sekt	a sparkling German wine
 selectable	able to be chosen
 selenite	a clear crystalline form of gypsum
 selenological	relating to the study of the moon
@@ -6443,7 +6399,6 @@ sigil	a symbol with magical power
 signally	in a remarkable or striking way
 signori	SIGNORE: an Italian gentleman
 signup	the act of registering for something
-silvaner	a white grape of Germany and Alsace, or its wine
 sim	a computer simulation game
 simp	fawn over someone who doesn't return the interest; someone who does so
 simpatico	likeable and in harmony
@@ -6475,7 +6430,6 @@ skeevy	disreputable or unpleasant
 skeletally	in a manner relating to a skeleton
 skeletonize	reduce to a skeleton or outline
 skerrick	the smallest bit
-skerry	a small rocky island
 sketchpad	a pad of paper for drawing
 skilling	the process of teaching skills
 skirtings	SKIRTING: a board along the base of a wall
@@ -6485,7 +6439,6 @@ skittery	nervous and jumpy
 skiver	a person who avoids work
 skivvied	SKIVVY: worked as a servant
 skivvying	SKIVVY: working as a servant
-skua	a large brown seabird that steals other birds' food
 skullbones	SKULLBONE: a bone of the skull
 skunkish	like a skunk
 skunkworks	a small team working on secret innovative projects
@@ -6553,7 +6506,6 @@ smit	SMITE: struck
 smokey	SMOKY: filled with smoke
 smokily	in a smoky way
 smoko	a short break from work
-smol	small and cute
 smolt	a young salmon going to the sea
 smoosh	squash
 smore	a toasted marshmallow and chocolate between two biscuits
@@ -6720,7 +6672,6 @@ sputterer	a person who sputters
 squabblesome	inclined to petty quarrels
 squaddie	a private soldier
 squamous	covered in scales
-squee	squeal with delight
 squeezebox	an accordion
 squeezy	able to be squeezed
 squelchily	in a squelching way
@@ -6744,7 +6695,6 @@ staffroom	a room for the teachers of a school
 stagestruck	obsessed with the theatre
 stairlift	a motorised chair on a staircase rail
 stallholder	a person who runs a market stall
-stan	be an obsessive fan of; a fan of this kind
 stancher	a person or thing that stops a flow
 stanchest	STAUNCH: most loyal
 standalone	able to operate independently
@@ -6997,7 +6947,6 @@ swooper	a person or bird that swoops
 sycophantically	in a way that flatters servilely
 syllabi	SYLLABUS: an outline of a course of study
 syllabified	SYLLABIFY: divide into syllables
-sylvaner	another spelling of silvaner, a white grape, or its wine
 symbiont	an organism in a close partnership with another
 symbioses	SYMBIOSIS: a close living partnership between organisms
 symbological	relating to symbols
@@ -7260,7 +7209,6 @@ toerag	a contemptible person
 togae	TOGA: a loose robe worn in ancient Rome
 toileted	TOILET: help someone use the toilet
 toileting	TOILET: help someone use the toilet
-tokaji	a sweet golden wine from Hungary
 toked	TOKE: draw on a cannabis cigarette
 tokenism	making a minimal effort to appear fair
 toking	TOKE: draw on a cannabis cigarette
@@ -7287,7 +7235,6 @@ torchwood	a tropical tree with resinous wood
 tornadoes	TORNADO: a violently rotating column of air
 torqued	TORQUE: apply a twisting force to
 torquing	TORQUE: apply a twisting force to
-torrontes	a white grape of Argentina, or its perfumed wine
 torsi	TORSO: the trunk of the body
 torsional	relating to twisting
 tost	TOSS: tossed
@@ -7363,7 +7310,6 @@ travestied	TRAVESTY: mock by a grotesque imitation
 trawlerman	a person who fishes from a trawler
 treader	a person who walks or presses with the feet
 treatable	able to be cured or managed
-trebbiano	a common white grape of Italy, or its wine
 treecreeper	a small bird that climbs tree trunks
 treefrog	a frog that lives in trees
 treehouse	a small structure built in a tree
@@ -7653,11 +7599,9 @@ venereologist	a doctor who treats sexually transmitted diseases
 venereology	the study of sexually transmitted diseases
 venoming	VENOM: poison an animal injects by biting
 verbals	VERBAL: a word formed from a verb
-verdejo	a white grape of central Spain, or its wine
 verdelho	a white grape grown in Madeira and Australia, or its wine
 veritably	truly
 vermeil	gilded silver
-vermentino	a white grape of Sardinia and the Italian coast, or its wine
 verrucae	VERRUCA: a wart on the sole of the foot
 versa	the other way round
 versified	VERSIFY: turn into verse
@@ -7731,7 +7675,6 @@ voluntarism	reliance on voluntary action
 volunteerism	the practice of doing unpaid community work
 vortices	VORTEX: a whirling mass of liquid or air
 vorticity	a measure of how strongly a fluid spins
-vouvray	a white wine from the Loire
 voxel	a point in a three-dimensional image, as a pixel is in a flat one
 voyageur	a boatman in the Canadian fur trade
 vulcanological	relating to the study of volcanoes
@@ -7866,7 +7809,6 @@ whereon	on which
 whereto	to which
 whereupon	immediately after which
 wherewith	with which
-wherry	a light rowing boat; a sailing barge of the Norfolk Broads
 whether	introducing alternatives
 whew	an exclamation of relief
 which	what particular one
@@ -8010,9 +7952,7 @@ wrinklies	WRINKLY: an old person
 writable	able to be written to
 writeup	a written report or review
 wunderkind	a child prodigy
-xebec	a small three-masted Mediterranean sailing ship
 xenophobe	a person who fears or dislikes foreigners
-xinomavro	a dark red grape of northern Greece, or its wine
 xor	a logical operation true if exactly one input is true
 xrefs	XREF: a cross-reference
 xterm	a terminal window program in a graphical interface
@@ -8089,4 +8029,3 @@ zombification	turning a person into a mindless zombie
 zombify	turn into a mindless zombie
 zonked	exhausted or intoxicated
 zookeeper	a person who looks after animals in a zoo
-zweigelt	a red grape of Austria, or its wine

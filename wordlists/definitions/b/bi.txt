@@ -380,8 +380,6 @@ biplane	old fashioned airplane; has two wings one above the other
 biplanes	BIPLANE: old fashioned airplane; has two wings one above the other
 bipolar	of or relating to manic depressive illness
 biracial	consisting of or combining two races
-birb	a bird, affectionately
-birbs	BIRB: a bird, affectionately
 birch	any betulaceous tree or shrub of the genus Betula having a thin peeling bark
 birched	BIRCH: any betulaceous tree or shrub of the genus Betula having a thin peeling bark
 bircher	BIRCH: any betulaceous tree or shrub of the genus Betula having a thin peeling bark

@@ -1006,8 +1006,6 @@ mixture	a substance consisting of two or more substances mixed together (not in 
 mixtures	MIXTURE: a substance consisting of two or more substances mixed together (not in fixed proportions and not with chemical bonding)
 mixup	a confusion of one thing with another
 mixups	MIXUP: a confusion of one thing with another
-mizen	the mast behind the main mast, or its sail
-mizens	MIZEN: the mast behind the main mast, or its sail
 mizzen	third mast from the bow in a vessel having three or more masts; the after and shorter mast of a yawl, ketch, or dandy
 mizzenmast	third mast from the bow in a vessel having three or more masts; the after and shorter mast of a yawl, ketch, or dandy
 mizzenmasts	MIZZENMAST: third mast from the bow in a vessel having three or more masts; the after and shorter mast of a yawl, ketch, or dandy

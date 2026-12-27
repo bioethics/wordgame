@@ -71,8 +71,6 @@ fulling	FULL: containing as much or as many as is possible or normal
 fullness	completeness over a broad scope
 fulls	FULL: containing as much or as many as is possible or normal
 fully	to the greatest degree or extent; completely or entirely; (`full' in this sense is used as a combining form)
-fulmar	heavy short-tailed oceanic bird of polar regions
-fulmars	FULMAR: heavy short-tailed oceanic bird of polar regions
 fulminate	criticize severely
 fulminated	FULMINATE: criticize severely
 fulminates	FULMINATE: criticize severely

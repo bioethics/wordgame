@@ -445,8 +445,6 @@ monthlies	MONTHLY: of or occurring or payable every month
 monthlong	last through a month
 monthly	of or occurring or payable every month
 months	MONTH: one of the twelve divisions of the calendar year
-montrachet	a fine white Burgundy
-montrachets	MONTRACHET: a fine white Burgundy
 monument	a structure erected to commemorate persons or events
 monumental	relating or belonging to or serving as a monument
 monumentally	to a huge degree
@@ -854,8 +852,6 @@ mournfully	in a mournful manner
 mournfulness	a state of gloomy sorrow
 mourning	MOURN: feel sadness
 mourns	MOURN: feel sadness
-mourvedre	a dark red grape of Spain and southern France, or its wine
-mourvedres	MOURVEDRE: a dark red grape of Spain and southern France, or its wine
 mouse	any of numerous small rodents typically resembling diminutive rats having pointed snouts and small ears on elongated bodies with slender usually hairless tails
 moused	MOUSE: any of numerous small rodents typically resembling diminutive rats having pointed snouts and small ears on elongated bodies with slender usually hairless tails
 mousedeer	a tiny hornless deer-like animal

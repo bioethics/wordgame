@@ -2,8 +2,6 @@ fiance	a man who is engaged to be married
 fiancee	a woman who is engaged to be married
 fiancees	FIANCEE: a woman who is engaged to be married
 fiances	FIANCE: a man who is engaged to be married
-fiano	a white grape of southern Italy, or its wine
-fianos	FIANO: a white grape of southern Italy, or its wine
 fiasco	a sudden and violent collapse
 fiascoes	FIASCO: a complete failure
 fiascos	FIASCO: a sudden and violent collapse

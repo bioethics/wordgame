@@ -803,11 +803,9 @@ hawkish	disposed to warfare or hard-line policies
 hawks	HAWK: diurnal bird of prey typically having short rounded wings and a long tail
 hawksbill	pugnacious tropical sea turtle with a hawk-like beak; source of food and the best tortoiseshell
 haws	HAW: a spring-flowering shrub or small tree of the genus Crataegus
-hawse	the hole that an anchor rope passes through
 hawsehole	the hole that an anchor rope passes through
 hawser	large heavy rope for nautical use
 hawsers	HAWSER: large heavy rope for nautical use
-hawses	HAWSE: the hole that an anchor rope passes through
 hawthorn	a spring-flowering shrub or small tree of the genus Crataegus
 hawthorns	HAWTHORN: a spring-flowering shrub or small tree of the genus Crataegus
 hay	grass mowed and cured for use as fodder

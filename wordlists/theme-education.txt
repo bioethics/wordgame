@@ -2577,10 +2577,7 @@ inculcated
 inculcates
 inculcating
 inculcation
-incunable
-incunables
 incunabula
-incunabulum
 incursion
 incursions
 indent
@@ -3749,7 +3746,6 @@ phytochemistry
 piano
 pianos
 picaresque
-picas
 pickup
 pickups
 pieties
@@ -4558,12 +4554,6 @@ rowdy
 rubber
 rubbers
 rubric
-rubricate
-rubricated
-rubricates
-rubricating
-rubricator
-rubricators
 rubrics
 rucksack
 rucksacks

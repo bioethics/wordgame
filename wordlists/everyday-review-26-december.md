@@ -1,8 +1,10 @@
 # Everyday words, 26 December: what to check
 
-1,511 words joined the dictionary in this pass: 890 base words and their other
-forms. 466 of those bases are comfortable. The other 424 are the barely-ins below, and
-after them come 173 near misses.
+Reviewed by the author on 27 December. This file shows the lists after those cuts.
+
+1,457 words joined the dictionary in this pass: 862 base words and their other
+forms. 466 of those bases are comfortable. The other 396 are the barely-ins below, and
+after them come 240 near misses.
 
 The number after a word is its Zipf frequency, a log scale: 3 is once in a million
 words, 2 is once in ten million, 1 is once in a hundred million. It is the
@@ -17,8 +19,8 @@ To change anything, just name the word or the group, and which way it should go.
 
 - **Trademarks.** VELCRO is in and VEGEMITE is out. The test was whether people
   use the name for any version of the thing.
-- **Wines.** Settled: all in. 77 more wines and wine grapes joined after this list
-  was first written, and all are on the romantic list.
+- **Wines.** Settled: the well-known ones are in. 38 more wines and wine grapes joined after this list
+  was first written, and all are on the romantic list. The obscure ones were cut.
 - **Swearing.** Frequent swearing is in, as the dictionary already does. Porn
   categories and insults aimed at a group are out. INCEL is in, as a word people
   mostly meet in the news.
@@ -26,11 +28,11 @@ To change anything, just name the word or the group, and which way it should go.
 
 ## Barely in
 
-### Print-shop words (25)
+### Print-shop words (20)
 
 Hardly anyone types these, but this is a letterpress game. The game itself already uses some of them, such as hellbox, manicule and quoin.
 
-BLACKLETTER 1.4, FLEURON 0.0, FORMES 1.9, FRISKET 1.0, GRAPHEME 1.9, HELLBOX 0.0, INCUNABLE 0.0, INCUNABULUM 0.0, INTERROBANG 1.4, KERN 3.2, LETTERFORM 1.6, LINOCUT 1.7, LINOTYPE 2.4, MAJUSCULE 1.2, MANICULE 0.0, MONOTYPE 2.3, PICAS 1.2, PILCROW 0.0, QUOIN 1.6, RUBRICATE 0.0, RUBRICATOR 0.0, SCREENPRINT 1.7, STET 1.8, TYMPAN 0.0, UNCIAL 1.7
+BLACKLETTER 1.4, FLEURON 0.0, FORMES 1.9, FRISKET 1.0, GRAPHEME 1.9, HELLBOX 0.0, INTERROBANG 1.4, KERN 3.2, LETTERFORM 1.6, LINOCUT 1.7, LINOTYPE 2.4, MAJUSCULE 1.2, MANICULE 0.0, MONOTYPE 2.3, PILCROW 0.0, QUOIN 1.6, SCREENPRINT 1.7, STET 1.8, TYMPAN 0.0, UNCIAL 1.7
 
 ### Australian and New Zealand words (40)
 
@@ -64,11 +66,11 @@ These nineteen fill every gap up to lawrencium, number 103. PROTACTINIUM is nobo
 
 ASTATINE 1.5, BERKELIUM 1.1, CALIFORNIUM 1.6, CURIUM 1.6, DYSPROSIUM 1.7, EINSTEINIUM 1.3, ERBIUM 1.9, FERMIUM 1.0, FRANCIUM 1.3, HOLMIUM 1.5, LUTETIUM 1.4, MENDELEVIUM 1.0, NOBELIUM 0.0, OSMIUM 2.0, PRASEODYMIUM 1.6, PROMETHIUM 1.7, PROTACTINIUM 1.4, TERBIUM 1.6, THULIUM 1.5
 
-### Boats, birds and rocks (17)
+### Boats, birds and rocks (4)
 
 The Seadog's list already had these, but the dictionary refused them, so they could never be played.
 
-CAY 2.7, FELUCCA 1.4, FULMAR 1.6, GEODUCK 1.5, GRAMPUS 1.6, HAWSE 1.4, LATEEN 1.5, LUGGER 1.9, MIZEN 1.8, PIROGUE 1.5, RORQUAL 1.4, SKERRY 1.9, SKUA 1.8, SUBSEA 2.5, UNDOCKS 1.8, WHERRY 1.9, XEBEC 1.2
+CAY 2.7, LUGGER 1.9, SUBSEA 2.5, UNDOCKS 1.8
 
 ### Philosophy and the humanities (25)
 
@@ -82,19 +84,19 @@ The data mostly stops around 2021, so a low score says little about these. Some 
 
 ATHLEISURE 1.9, COVID 3.9, DECARBONISATION 1.6, DECARBONISE 1.3, DECARBONIZATION 1.5, DECARBONIZE 1.2, DOOMER 1.3, EBIKE 1.8, ECOCIDE 1.6, EDGELORD 1.6, FREEDIVING 1.9, GACHA 2.4, GENDERFLUID 1.8, HYGGE 1.9, HYPERLOCAL 1.9, INCEL 2.0, KITESURF 1.4, KITESURFER 1.1, KITESURFING 2.0, LISTICLE 1.8, MASKLESS 1.5, METAVERSE 1.7, MOODBOARD 1.5, NEURODIVERGENT 1.3, NEURODIVERSE 1.1, NEURODIVERSITY 1.7, PADDLEBOARDING 1.8, PICKLEBALL 1.6, REWILD 1.0, SITUATIONSHIP 0.0, SOCKPUPPET 1.4, SPEEDRUNNER 1.6, THROUPLE 1.3, UNSEE 2.6, WOKENESS 1.8
 
-### Slang and baby talk (36)
+### Slang and baby talk (28)
 
-BIRB 1.8, BOOBOO 2.0, BOOGIEMAN 1.5, BUBBY 2.1, CUZ 3.9, DINGUS 2.3, DUCKIE 2.1, FLOOF 1.9, FLOOFY 1.6, GOOPY 1.9, GRIFT 2.3, GRIPPY 2.1, HUGGABLE 2.0, LOTTA 3.2, LOVESTRUCK 2.0, MALTY 2.1, MARDY 2.1, MOOLAH 2.4, MUSCLY 1.9, NORMCORE 1.7, NUMPTY 1.9, PIGGIE 1.9, POOFY 2.1, PUNNY 2.1, PUPPER 2.5, ROOFIE 1.9, SMOL 2.4, SMOOSH 1.9, SMUSH 1.9, SQUEE 2.0, STAN 4.1, THICC 2.7, TWANGY 1.9, WHOMP 1.9, WIFEY 2.5, YAPPY 1.9
+BOOBOO 2.0, BOOGIEMAN 1.5, BUBBY 2.1, CUZ 3.9, DINGUS 2.3, DUCKIE 2.1, FLOOF 1.9, FLOOFY 1.6, GOOPY 1.9, GRIFT 2.3, GRIPPY 2.1, HUGGABLE 2.0, LOTTA 3.2, LOVESTRUCK 2.0, MALTY 2.1, MOOLAH 2.4, MUSCLY 1.9, NUMPTY 1.9, PIGGIE 1.9, POOFY 2.1, ROOFIE 1.9, SMOOSH 1.9, SMUSH 1.9, THICC 2.7, TWANGY 1.9, WHOMP 1.9, WIFEY 2.5, YAPPY 1.9
 
 ### Rude and rarer, or rude and British (15)
 
 ARSEWIPE 0.0, BUTTPLUG 1.8, COCKBLOCK 1.8, COCKWOMBLE 1.1, DICKWEED 1.6, FUCKWAD 1.7, GOBSHITE 1.9, HARDASS 1.7, HORNINESS 1.8, MERKIN 2.0, NECKBEARD 1.5, QUEEF 2.1, SIDEBOOB 1.7, SMARTARSE 1.3, STIFFY 1.9
 
-### Odds and ends I liked (56)
+### Odds and ends I liked (54)
 
 No rule got these in.
 
-ANONYMISE 1.9, ANONYMIZE 2.0, ANTIPODE 1.7, ARBORIST 2.0, BLUESMAN 1.9, BREWMASTER 2.0, BURKINI 1.6, CAPO 2.7, CHUPACABRA 2.2, CINEPHILE 1.8, CODEC 2.7, COUNTERCULTURAL 2.1, CREEPYPASTA 2.1, CREWMATE 2.0, CYBERNAUT 0.0, CYCLEWAY 1.9, DEFENESTRATE 1.3, DRAMEDY 2.2, FETISHISE 1.4, FETISHIZE 2.0, FRABJOUS 1.2, GAIJIN 2.2, GNOSIS 2.3, HEADCANON 2.1, HOMESTAY 1.9, HORNSWOGGLE 1.7, HOUSECAT 1.8, IKEBANA 1.9, INTERSPECIES 2.2, JARHEAD 1.8, JUMPSCARE 1.8, KARATEKA 1.4, LUTHIER 2.1, MAHOUT 1.8, MUON 2.4, NALOXONE 2.5, OUROBOROS 2.1, OVERSATURATED 1.9, PSYOP 2.1, QUBIT 2.2, RARIFIED 1.9, REOFFEND 2.0, ROADLESS 1.9, SCHOOLDAY 1.2, SCRIPTWRITING 1.9, SESQUIPEDALIAN 1.2, SHOEMAKING 1.8, SHOJI 2.3, STONECUTTER 1.8, SUPERWEAPON 1.7, TANUKI 2.0, THUSLY 2.4, TINEA 2.2, TWEEZER 1.9, WIDDERSHINS 1.4, YUKATA 1.9
+ANONYMISE 1.9, ANONYMIZE 2.0, ANTIPODE 1.7, ARBORIST 2.0, BLUESMAN 1.9, BREWMASTER 2.0, BURKINI 1.6, CAPO 2.7, CHUPACABRA 2.2, CINEPHILE 1.8, CODEC 2.7, COUNTERCULTURAL 2.1, CREEPYPASTA 2.1, CREWMATE 2.0, CYBERNAUT 0.0, CYCLEWAY 1.9, DEFENESTRATE 1.3, DRAMEDY 2.2, FETISHISE 1.4, FETISHIZE 2.0, GNOSIS 2.3, HEADCANON 2.1, HOMESTAY 1.9, HORNSWOGGLE 1.7, HOUSECAT 1.8, IKEBANA 1.9, INTERSPECIES 2.2, JARHEAD 1.8, JUMPSCARE 1.8, KARATEKA 1.4, LUTHIER 2.1, MAHOUT 1.8, MUON 2.4, NALOXONE 2.5, OUROBOROS 2.1, OVERSATURATED 1.9, PSYOP 2.1, QUBIT 2.2, RARIFIED 1.9, REOFFEND 2.0, ROADLESS 1.9, SCHOOLDAY 1.2, SCRIPTWRITING 1.9, SESQUIPEDALIAN 1.2, SHOEMAKING 1.8, SHOJI 2.3, STONECUTTER 1.8, SUPERWEAPON 1.7, TANUKI 2.0, THUSLY 2.4, TINEA 2.2, TWEEZER 1.9, WIDDERSHINS 1.4, YUKATA 1.9
 
 ### Ordinary enough, just under the bar (53)
 
@@ -105,6 +107,16 @@ BEACHGOER 1.9, BREADSTICK 1.8, BREAKDANCE 2.0, CASSOULET 1.9, CLOCKMAKER 1.9, CO
 ## Near misses
 
 None of these are in.
+
+### Cut by the author, 27 December (28)
+
+BIRB 1.8, FELUCCA 1.4, FRABJOUS 1.2, FULMAR 1.6, GAIJIN 2.2, GEODUCK 1.5, GRAMPUS 1.6, HAWSE 1.4, INCUNABLE 0.0, INCUNABULUM 0.0, LATEEN 1.5, MARDY 2.1, MIZEN 1.8, NORMCORE 1.7, PICAS 1.2, PIROGUE 1.5, PUNNY 2.1, PUPPER 2.5, RORQUAL 1.4, RUBRICATE 0.0, RUBRICATOR 0.0, SKERRY 1.6, SKUA 1.8, SMOL 2.4, SQUEE 2.0, STAN 4.1, WHERRY 1.9, XEBEC 1.2
+
+### Obscure wines and grapes, cut 27 December (39)
+
+In for a day. Cut and kept by guesswork: what an ordinary wine list or bottle shop would carry, or an older book would mention.
+
+AGLIANICO 1.2, ARNEIS 0.0, ASSYRTIKO 0.0, BARBARESCO 1.6, BARDOLINO 1.1, BLAUFRANKISCH 0.0, CARIGNAN 1.8, CINSAULT 1.3, COLOMBARD 1.0, CORVINA 1.5, CREMANT 0.0, DOLCETTO 1.3, FIANO 1.2, GARGANEGA 0.0, GLERA 0.0, MALVASIA 1.6, MARSANNE 1.4, MATARO 1.2, MEDOC 1.7, MEURSAULT 1.9, MONTRACHET 1.8, MOURVEDRE 1.2, MUSCADINE 1.6, ORVIETO 2.0, PICPOUL 0.0, POMEROL 1.6, ROUSSANNE 1.4, SAUTERNE 1.2, SEKT 1.3, SILVANER 0.0, SYLVANER 0.0, TOKAJI 1.4, TORRONTES 0.0, TREBBIANO 1.4, VERDEJO 1.4, VERMENTINO 1.5, VOUVRAY 1.4, XINOMAVRO 0.0, ZWEIGELT 0.0
 
 ### Half of a phrase (5)
 
@@ -187,19 +199,19 @@ BOHRIUM 0.0, COPERNICIUM 0.0, DARMSTADTIUM 0.0, DUBNIUM 0.0, FLEROVIUM 0.0, HASS
 New words on each list, one form per family. The lists read broadly on
 purpose, so anything strained is easy to cut.
 
-**Spooky** (196 words): allosaurus, anaphylactic, animalistic, astatine, aurochs, bigfoot, bioluminescent, blackletter, boogieman, brachiosaurus, caldera, capo, capuchin, chokehold, chupacabra, cig, covid, creepypasta, crosshair, cryptid, curium, defenestrate, diplodocus, doomer, doublethink, dwarven, ecocide, elven, facemask, frabjous, francium, freemason, gnosis, gravesite, greenlit, halfling, headshot, headspace, hellbox, hellhound, hornswoggle, hyperdrive, illuminati, injectable, intubate, intubation, jackalope, jumpscare, kaiju, karst, katana, ketamine, kobold, manicule, manticore, maskless, mech, megalodon, monstera, mothership, neurotoxic, neurotoxin, ninjutsu, nitro, osmium, ouija, ouroboros, overdramatic, panopticon, planetoid, prepper, psionic, psyop, pterosaur, quagga, reoffend, ronin, roofie, rubricate, rubricator, sasquatch, shroom, skua, spinosaurus, starfighter, strawman, superheroine, supermoon, superpowered, superweapon, synthpop, tantra, tantric, tanuki, tardigrade, telepath, teleporter, terraform, tesseract, theropod, tinea, uncial, unsee, valerian, valkyrie, velociraptor, villainess, wakeup, warrantless, wicca, wiccan, widdershins, wildland
+**Spooky** (187 words): allosaurus, anaphylactic, animalistic, astatine, aurochs, bigfoot, bioluminescent, blackletter, boogieman, brachiosaurus, caldera, capo, capuchin, chokehold, chupacabra, cig, covid, creepypasta, crosshair, cryptid, curium, defenestrate, diplodocus, doomer, doublethink, dwarven, ecocide, elven, facemask, francium, freemason, gnosis, gravesite, greenlit, halfling, headshot, headspace, hellbox, hellhound, hornswoggle, hyperdrive, illuminati, injectable, intubate, intubation, jackalope, jumpscare, kaiju, karst, katana, ketamine, kobold, manicule, manticore, maskless, mech, megalodon, monstera, mothership, neurotoxic, neurotoxin, ninjutsu, nitro, osmium, ouija, ouroboros, overdramatic, panopticon, planetoid, prepper, psionic, psyop, pterosaur, quagga, reoffend, ronin, roofie, sasquatch, shroom, spinosaurus, starfighter, strawman, superheroine, supermoon, superpowered, superweapon, synthpop, tantra, tantric, tanuki, tardigrade, telepath, teleporter, terraform, tesseract, theropod, tinea, uncial, unsee, valerian, valkyrie, velociraptor, villainess, wakeup, warrantless, wicca, wiccan, widdershins, wildland
 
-**Romantic** (234 words): amaretto, bachata, banksia, bellini, bestie, bioluminescent, boobie, boronia, bougie, breakdance, brie, bromeliad, burrata, buttplug, cabernet, caipirinha, camembert, campervan, capoeira, cassoulet, chardonnay, chesterfield, chianti, cockblock, confit, consensually, cumbia, dancehall, edam, elven, emmental, ensuite, fangirl, fetishise, fetishize, frangipane, frangipani, friendzone, genderfluid, genderqueer, gerbera, gorgonzola, gouda, grappa, grevillea, gruyere, heartstring, heteronormative, heteronormativity, hijinks, homestay, horniness, huggable, jacaranda, jacquard, jacuzzi, jizz, lantana, limoncello, loungewear, lovestruck, luthier, madeira, malbec, manchego, manuka, marsala, mascarpone, merkin, merlot, mezcal, mixtape, mojito, negroni, nonbinary, nudie, obi, ombre, orrery, panettone, pansexual, parmesan, pecorino, peridot, photoshoot, pilates, pinot, plumeria, polaroid, polyamorous, prosecco, protea, queef, reggaeton, riesling, rioja, roadtrip, romcom, roquefort, sambuca, sauvignon, seafoam, sext, sexualise, sexualize, shiraz, sideboob, situationship, soju, stan, stiffy, stilton, strummer, supermoon, syrah, tantra, tantric, throuple, townhome, unapologetically, updo, valerian, valkyrie, waratah, wifey, womenswear, yukata, zinfandel, zirconia
+**Romantic** (230 words): amaretto, bachata, banksia, bellini, bestie, bioluminescent, boobie, boronia, bougie, breakdance, brie, bromeliad, burrata, buttplug, cabernet, caipirinha, camembert, campervan, capoeira, cassoulet, chardonnay, chesterfield, chianti, cockblock, confit, consensually, cumbia, dancehall, edam, elven, emmental, ensuite, fangirl, fetishise, fetishize, frangipane, frangipani, friendzone, genderfluid, genderqueer, gerbera, gorgonzola, gouda, grappa, grevillea, gruyere, heartstring, heteronormative, heteronormativity, hijinks, homestay, horniness, huggable, jacaranda, jacquard, jacuzzi, jizz, lantana, limoncello, loungewear, lovestruck, luthier, madeira, malbec, manchego, manuka, marsala, mascarpone, merkin, merlot, mezcal, mixtape, mojito, negroni, nonbinary, nudie, obi, ombre, orrery, panettone, pansexual, parmesan, pecorino, peridot, photoshoot, pilates, pinot, plumeria, polaroid, polyamorous, prosecco, protea, queef, reggaeton, riesling, rioja, roadtrip, romcom, roquefort, sambuca, sauvignon, seafoam, sext, sexualise, sexualize, shiraz, sideboob, situationship, soju, stiffy, stilton, strummer, supermoon, syrah, tantra, tantric, throuple, townhome, unapologetically, updo, valerian, valkyrie, waratah, wifey, womenswear, yukata, zinfandel, zirconia
 
-**Cute** (261 words): akita, allosaurus, alsatian, aurochs, aww, babka, banksia, bento, bestie, bichon, birb, birdlife, boba, booboo, boop, borzoi, bottlebrush, bowtie, brachiosaurus, breadstick, bubba, bubby, burpee, campervan, capuchin, capybaras, cavoodle, chai, clydesdale, cockapoo, cornflake, crabapple, crafter, cronut, dangly, daycares, dingus, diplodocus, duckie, elven, fangirl, flappy, floof, floofy, frabjous, frangipani, frisbee, froyo, fulmar, furball, gacha, geoduck, gerbera, goopy, grampus, grandbaby, granita, grevillea, gumnut, haha, halfling, heartstring, hijinks, holstein, hornswoggle, housecat, huggable, hygge, icypole, jacaranda, jackalope, jaffle, jetpack, kaiju, kakapo, kea, kneepad, labradoodle, labrador, langur, lightbulb, littermate, loungewear, lovestruck, megalodon, milkbar, nametag, nanna, numpty, orangey, panettone, peridot, pierogi, piggie, pinscher, platformer, plumeria, plushie, polaroid, pomeranian, poofy, popsicle, protea, pterosaur, punny, pupper, quagga, racecar, saluki, samoyed, scrapbooking, seafoam, shiba, siamese, slushie, smol, smoosh, smore, smores, smush, spinosaurus, squee, stickman, stollen, strummer, supermoon, tanuki, tardigrade, theropod, toon, tuatara, uke, updo, velociraptor, vizsla, waratah, weimaraner, whomp, widdershins, wifey, woah, woodchip, yappy, yeet, zipline
+**Cute** (244 words): akita, allosaurus, alsatian, aurochs, aww, babka, banksia, bento, bestie, bichon, birdlife, boba, booboo, boop, borzoi, bottlebrush, bowtie, brachiosaurus, breadstick, bubba, bubby, burpee, campervan, capuchin, capybaras, cavoodle, chai, clydesdale, cockapoo, cornflake, crabapple, crafter, cronut, dangly, daycares, dingus, diplodocus, duckie, elven, fangirl, flappy, floof, floofy, frangipani, frisbee, froyo, furball, gacha, gerbera, goopy, grandbaby, granita, grevillea, gumnut, haha, halfling, heartstring, hijinks, holstein, hornswoggle, housecat, huggable, hygge, icypole, jacaranda, jackalope, jaffle, jetpack, kaiju, kakapo, kea, kneepad, labradoodle, labrador, langur, lightbulb, littermate, loungewear, lovestruck, megalodon, milkbar, nametag, nanna, numpty, orangey, panettone, peridot, pierogi, piggie, pinscher, platformer, plumeria, plushie, polaroid, pomeranian, poofy, popsicle, protea, pterosaur, quagga, racecar, saluki, samoyed, scrapbooking, seafoam, shiba, siamese, slushie, smoosh, smore, smores, smush, spinosaurus, stickman, stollen, strummer, supermoon, tanuki, tardigrade, theropod, toon, tuatara, uke, updo, velociraptor, vizsla, waratah, weimaraner, whomp, widdershins, wifey, woah, woodchip, yappy, yeet, zipline
 
-**Rude** (200 words): apeshit, arsewipe, asswipe, astroturf, batshit, bellend, bludge, boobie, booboo, bougie, burpee, bushie, butthead, butthole, butthurt, buttplug, cig, clusterfuck, cockblock, cockwomble, cringey, cringier, cringy, dickwad, dickweed, dingus, dipshit, doobie, douchebag, douchey, dumbass, dumbs, edgelord, fatass, fetishise, fetishize, freakout, fuckboy, fuckery, fuckface, fuckup, fuckwad, fuckwit, fugly, glutes, gobshite, goopy, grift, hardass, hissy, horniness, hornswoggle, incel, jarhead, jizz, mardy, merkin, misandry, moolah, neckbeard, nonconsensual, normie, nudie, numpty, oof, overdramatic, queef, roofie, sext, sexualise, sexualize, sheesh, shithole, shitpost, shitposting, shitshow, shitstorm, shroom, sideboob, simp, smartarse, smartass, smush, sockpuppet, stiffy, stoush, sus, tantric, thicc, throuple, tinea, trackies, trainwreck, unsee, whomp, yappy
+**Rude** (199 words): apeshit, arsewipe, asswipe, astroturf, batshit, bellend, bludge, boobie, booboo, bougie, burpee, bushie, butthead, butthole, butthurt, buttplug, cig, clusterfuck, cockblock, cockwomble, cringey, cringier, cringy, dickwad, dickweed, dingus, dipshit, doobie, douchebag, douchey, dumbass, dumbs, edgelord, fatass, fetishise, fetishize, freakout, fuckboy, fuckery, fuckface, fuckup, fuckwad, fuckwit, fugly, glutes, gobshite, goopy, grift, hardass, hissy, horniness, hornswoggle, incel, jarhead, jizz, merkin, misandry, moolah, neckbeard, nonconsensual, normie, nudie, numpty, oof, overdramatic, queef, roofie, sext, sexualise, sexualize, sheesh, shithole, shitpost, shitposting, shitshow, shitstorm, shroom, sideboob, simp, smartarse, smartass, smush, sockpuppet, stiffy, stoush, sus, tantric, thicc, throuple, tinea, trackies, trainwreck, unsee, whomp, yappy
 
-**Nautical** (72 words): austral, beachgoer, bioluminescent, burkini, bycatch, crewmate, cybernaut, felucca, freediving, fulmar, geoduck, grampus, hawse, jacuzzi, jetski, jetstream, kitesurf, kitesurfer, kitesurfing, lakeshore, lateen, lugger, megalodon, mizen, mothership, nigiri, paddleboarding, pirogue, pterosaur, rorqual, seafoam, skerry, skua, snowmelt, spinosaurus, styrofoam, subsea, supercontinent, supermoon, superyacht, tiki, undocks, wakame, wakeboard, waypoint, wharfie, wherry, xebec
+**Nautical** (59 words): austral, beachgoer, bioluminescent, burkini, bycatch, crewmate, cybernaut, freediving, jacuzzi, jetski, jetstream, kitesurf, kitesurfer, kitesurfing, lakeshore, lugger, megalodon, mothership, nigiri, paddleboarding, pterosaur, seafoam, snowmelt, spinosaurus, styrofoam, subsea, supercontinent, supermoon, superyacht, tiki, undocks, wakame, wakeboard, waypoint, wharfie
 
-**Education** (228 words): ahistorical, antipode, arborist, astatine, berkelium, bildungsroman, bioethicist, bioinformatics, bioluminescent, biro, blackletter, bootcamp, bosons, brutalism, brutalist, caldera, californium, checkmark, cinephile, clockmaker, codec, commodify, consequentialism, consequentialist, conservatorium, countercultural, crafter, curium, daimyo, daycares, decarbonisation, decarbonise, decarbonization, decarbonize, dodecahedron, doublethink, dreamtime, dysprosium, eidetic, einsteinium, epigenetics, erbium, ethicists, extraversion, factsheet, fermium, fleuron, formes, francium, frisket, gamification, gnosis, grapheme, graphene, hegemon, heteronormativity, holmium, homeschooler, icosahedron, ikebana, incunable, incunabulum, infographic, interrobang, judoka, karst, kern, leaderboard, letterform, licensure, liminality, linocut, linotype, lutetium, macromolecule, majuscule, manicule, mendelevium, mentee, microbiome, microgram, misandry, misperceptions, monotype, muon, nanoparticle, nanotubes, netballer, neurodivergent, neurodiverse, neurodiversity, neurotypical, nobelium, normativity, olympiad, orrery, osmium, oxymoronic, panopticon, papermaking, pedagogies, personhood, petroglyph, picas, pilcrow, postcolonialism, praseodymium, premodern, promethium, protactinium, pseudoscientific, pterosaur, qualia, qubit, quoin, rubricate, rubricator, schoolday, scrapbooking, screenprint, scriptwriting, sesquipedalian, shoemaking, shogi, sidenote, signifiers, songline, sorites, sputnik, stet, strategise, strategize, supercontinent, synoptic, taekwondo, terbium, tesseract, theropod, thulium, trilemma, tympan, uncial, whataboutism, woomera
+**Education** (218 words): ahistorical, antipode, arborist, astatine, berkelium, bildungsroman, bioethicist, bioinformatics, bioluminescent, biro, blackletter, bootcamp, bosons, brutalism, brutalist, caldera, californium, checkmark, cinephile, clockmaker, codec, commodify, consequentialism, consequentialist, conservatorium, countercultural, crafter, curium, daimyo, daycares, decarbonisation, decarbonise, decarbonization, decarbonize, dodecahedron, doublethink, dreamtime, dysprosium, eidetic, einsteinium, epigenetics, erbium, ethicists, extraversion, factsheet, fermium, fleuron, formes, francium, frisket, gamification, gnosis, grapheme, graphene, hegemon, heteronormativity, holmium, homeschooler, icosahedron, ikebana, infographic, interrobang, judoka, karst, kern, leaderboard, letterform, licensure, liminality, linocut, linotype, lutetium, macromolecule, majuscule, manicule, mendelevium, mentee, microbiome, microgram, misandry, misperceptions, monotype, muon, nanoparticle, nanotubes, netballer, neurodivergent, neurodiverse, neurodiversity, neurotypical, nobelium, normativity, olympiad, orrery, osmium, oxymoronic, panopticon, papermaking, pedagogies, personhood, petroglyph, pilcrow, postcolonialism, praseodymium, premodern, promethium, protactinium, pseudoscientific, pterosaur, qualia, qubit, quoin, schoolday, scrapbooking, screenprint, scriptwriting, sesquipedalian, shoemaking, shogi, sidenote, signifiers, songline, sorites, sputnik, stet, strategise, strategize, supercontinent, synoptic, taekwondo, terbium, tesseract, theropod, thulium, trilemma, tympan, uncial, whataboutism, woomera
 
-541 new words are on no list, mostly food, sport and office life.
+530 new words are on no list, mostly food, sport and office life.
 
 ## Comfortably in
 

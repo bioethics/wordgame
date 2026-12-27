@@ -60,7 +60,6 @@ gaggles	GAGGLE: a flock of geese
 gaging	GAGE: street names for marijuana
 gags	GAG: a humorous anecdote or remark intended to provoke laughter
 gaiety	a gay feeling
-gaijin	in Japan, a foreigner
 gaily	in a gay manner
 gain	obtain
 gained	GAIN: obtain
@@ -293,8 +292,6 @@ gardenias	GARDENIA: any of various shrubs and small trees of the genus Gardenia 
 gardening	the cultivation of plants
 gardens	GARDEN: a plot of ground where plants are cultivated
 garfish	primitive predaceous North American fish covered with hard scales and having long jaws with needlelike teeth
-garganega	the white grape used for soave
-garganegas	GARGANEGA: the white grape used for soave
 garganey	small Eurasian teal
 garganeys	GARGANEY: small Eurasian teal
 gargantuan	of great mass; huge and bulky

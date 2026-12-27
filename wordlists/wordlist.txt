@@ -1393,8 +1393,6 @@ agitator
 agitators
 agitprop
 agleam
-aglianico
-aglianicos
 aglitter
 aglow
 agnostic
@@ -3453,8 +3451,6 @@ armrests
 arms
 armsful
 army
-arneis
-arneiss
 aroma
 aromas
 aromatherapist
@@ -3884,8 +3880,6 @@ assuring
 asswipe
 asswipes
 assyriology
-assyrtiko
-assyrtikos
 astatine
 aster
 asterisk
@@ -5204,8 +5198,6 @@ baptizing
 bar
 barb
 barbacoa
-barbaresco
-barbarescos
 barbarian
 barbarians
 barbaric
@@ -5254,8 +5246,6 @@ barcarolles
 barcode
 barcodes
 bard
-bardolino
-bardolinos
 bards
 bare
 bareback
@@ -6852,8 +6842,6 @@ biplane
 biplanes
 bipolar
 biracial
-birb
-birbs
 birch
 birched
 bircher
@@ -7165,7 +7153,6 @@ blathers
 blatherskite
 blatherskites
 blats
-blaufrankisch
 blaze
 blazed
 blazer
@@ -10686,8 +10673,6 @@ caricaturing
 caricaturist
 caricaturists
 caries
-carignan
-carignans
 carillon
 carillons
 caring
@@ -12690,8 +12675,6 @@ cinnabar
 cinnamon
 cinnamony
 cinque
-cinsault
-cinsaults
 cipher
 ciphered
 ciphering
@@ -13939,8 +13922,6 @@ collusion
 collusive
 cologne
 colognes
-colombard
-colombards
 colon
 colonel
 colonels
@@ -16174,8 +16155,6 @@ coruscates
 coruscating
 corvette
 corvettes
-corvina
-corvinas
 corydoras
 corymb
 corymbs
@@ -16957,8 +16936,6 @@ creeps
 creepy
 creepypasta
 creepypastas
-cremant
-cremants
 cremate
 cremated
 cremates
@@ -22137,8 +22114,6 @@ doings
 dojo
 dojos
 dolce
-dolcetto
-dolcettos
 doldrums
 dole
 doled
@@ -27388,8 +27363,6 @@ felt
 felted
 felting
 felts
-felucca
-feluccas
 fem
 female
 femaleness
@@ -27589,8 +27562,6 @@ fiance
 fiancee
 fiancees
 fiances
-fiano
-fianos
 fiasco
 fiascoes
 fiascos
@@ -29516,7 +29487,6 @@ foxtrotting
 foxy
 foyer
 foyers
-frabjous
 fracas
 fracases
 frack
@@ -30139,8 +30109,6 @@ fulling
 fullness
 fulls
 fully
-fulmar
-fulmars
 fulminate
 fulminated
 fulminates
@@ -30450,7 +30418,6 @@ gaggles
 gaging
 gags
 gaiety
-gaijin
 gaily
 gain
 gained
@@ -30683,8 +30650,6 @@ gardenias
 gardening
 gardens
 garfish
-garganega
-garganegas
 garganey
 garganeys
 gargantuan
@@ -31151,8 +31116,6 @@ geodesic
 geodesics
 geodesy
 geodetic
-geoduck
-geoducks
 geoengineering
 geographer
 geographers
@@ -31608,8 +31571,6 @@ gleefully
 glen
 glenoid
 glens
-glera
-gleras
 glib
 glibber
 glibbest
@@ -32283,8 +32244,6 @@ grammes
 gramophone
 gramophones
 gramps
-grampus
-grampuses
 grams
 gran
 granaries
@@ -34126,11 +34085,9 @@ hawkish
 hawks
 hawksbill
 haws
-hawse
 hawsehole
 hawser
 hawsers
-hawses
 hawthorn
 hawthorns
 hay
@@ -37660,10 +37617,7 @@ incumbencies
 incumbency
 incumbent
 incumbents
-incunable
-incunables
 incunabula
-incunabulum
 incur
 incurable
 incurables
@@ -41663,8 +41617,6 @@ latchkeys
 late
 latecomer
 latecomers
-lateen
-lateens
 lately
 latencies
 latency
@@ -44245,8 +44197,6 @@ maltreatment
 maltreats
 malts
 malty
-malvasia
-malvasias
 malware
 mam
 mama
@@ -44567,7 +44517,6 @@ marchesa
 marching
 marchioness
 marchionesses
-mardy
 mare
 mares
 margarine
@@ -44692,8 +44641,6 @@ marry
 marrying
 mars
 marsala
-marsanne
-marsannes
 marsh
 marshal
 marshaled
@@ -44866,8 +44813,6 @@ masturbatory
 mat
 matador
 matadors
-mataro
-mataros
 match
 matcha
 matchbook
@@ -45244,8 +45189,6 @@ mediums
 mediumship
 medley
 medleys
-medoc
-medocs
 meds
 medulla
 medullae
@@ -45780,8 +45723,6 @@ metrosexual
 metrosexuals
 mettle
 mettlesome
-meursault
-meursaults
 mew
 mewed
 mewing
@@ -46805,8 +46746,6 @@ mixture
 mixtures
 mixup
 mixups
-mizen
-mizens
 mizzen
 mizzenmast
 mizzenmasts
@@ -47263,8 +47202,6 @@ monthlies
 monthlong
 monthly
 months
-montrachet
-montrachets
 monument
 monumental
 monumentally
@@ -47672,8 +47609,6 @@ mournfully
 mournfulness
 mourning
 mourns
-mourvedre
-mourvedres
 mouse
 moused
 mousedeer
@@ -48081,8 +48016,6 @@ murrelet
 murres
 muscadet
 muscadets
-muscadine
-muscadines
 muscat
 muscatel
 muscatels
@@ -49632,7 +49565,6 @@ normally
 normals
 normative
 normativity
-normcore
 normie
 normies
 norms
@@ -51092,8 +51024,6 @@ orthopedist
 orthopedists
 orthorhombic
 orthotics
-orvieto
-orvietos
 orzo
 oscillate
 oscillated
@@ -54699,7 +54629,6 @@ picador
 picadors
 picante
 picaresque
-picas
 picayune
 piccalilli
 piccolo
@@ -54746,8 +54675,6 @@ picnicker
 picnickers
 picnicking
 picnics
-picpoul
-picpouls
 pics
 pictogram
 pictograms
@@ -55092,8 +55019,6 @@ pirated
 pirates
 piratical
 pirating
-pirogue
-pirogues
 pirouette
 pirouetted
 pirouettes
@@ -56054,8 +55979,6 @@ pomelo
 pomelos
 pomeranian
 pomeranians
-pomerol
-pomerols
 pommel
 pommeled
 pommeling
@@ -58704,10 +58627,7 @@ punks
 punned
 punnet
 punnets
-punnier
-punniest
 punning
-punny
 puns
 punster
 punsters
@@ -58729,8 +58649,6 @@ pupilages
 pupillary
 pupils
 pupped
-pupper
-puppers
 puppet
 puppeteer
 puppeteering
@@ -63847,8 +63765,6 @@ roping
 ropy
 roquefort
 roqueforts
-rorqual
-rorquals
 rort
 rorted
 rorting
@@ -63993,8 +63909,6 @@ rouse
 roused
 rouses
 rousing
-roussanne
-roussannes
 roust
 roustabout
 roustabouts
@@ -64107,12 +64021,6 @@ rubiest
 ruble
 rubles
 rubric
-rubricate
-rubricated
-rubricates
-rubricating
-rubricator
-rubricators
 rubrics
 rubs
 ruby
@@ -64990,7 +64898,6 @@ saute
 sauted
 sauteed
 sauteing
-sauterne
 sauternes
 sautes
 sauvignon
@@ -66253,8 +66160,6 @@ seizes
 seizing
 seizure
 seizures
-sekt
-sekts
 seldom
 select
 selectable
@@ -68015,8 +67920,6 @@ silts
 siltstone
 silty
 silvan
-silvaner
-silvaners
 silver
 silvered
 silverfish
@@ -68311,8 +68214,6 @@ skepticism
 skeptics
 skerrick
 skerricks
-skerries
-skerry
 sketch
 sketchbook
 sketchbooks
@@ -68442,8 +68343,6 @@ skivvied
 skivvies
 skivvy
 skivvying
-skua
-skuas
 skulduggeries
 skulduggery
 skulk
@@ -69166,7 +69065,6 @@ smoking
 smoko
 smokos
 smoky
-smol
 smolder
 smoldered
 smoldering
@@ -71193,12 +71091,10 @@ squeals
 squeamish
 squeamishly
 squeamishness
-squee
 squeegee
 squeegeed
 squeegeeing
 squeegees
-squees
 squeeze
 squeezebox
 squeezeboxes
@@ -71441,7 +71337,6 @@ stamper
 stampers
 stamping
 stamps
-stan
 stance
 stances
 stanch
@@ -71488,9 +71383,6 @@ standstills
 standup
 standups
 stank
-stanned
-stanning
-stans
 stanza
 stanzas
 staph
@@ -74312,8 +74204,6 @@ sylph
 sylphlike
 sylphs
 sylvan
-sylvaner
-sylvaners
 symbiont
 symbioses
 symbiosis
@@ -76804,8 +76694,6 @@ toilette
 toiling
 toils
 toilsome
-tokaji
-tokajis
 tokay
 tokays
 toke
@@ -77060,7 +76948,6 @@ torrent
 torrential
 torrents
 torrid
-torrontes
 tors
 torsi
 torsion
@@ -77826,8 +77713,6 @@ treatment
 treatments
 treats
 treaty
-trebbiano
-trebbianos
 treble
 trebled
 trebles
@@ -81772,8 +81657,6 @@ verbosity
 verboten
 verbs
 verdant
-verdejo
-verdejos
 verdelho
 verdelhos
 verdict
@@ -81806,8 +81689,6 @@ veritably
 verities
 verity
 vermeil
-vermentino
-vermentinos
 vermicelli
 vermiculite
 vermilion
@@ -82485,8 +82366,6 @@ vouchsafe
 vouchsafed
 vouchsafes
 vouchsafing
-vouvray
-vouvrays
 vow
 vowed
 vowel
@@ -83647,8 +83526,6 @@ whereupon
 wherever
 wherewith
 wherewithal
-wherries
-wherry
 whet
 whether
 whets
@@ -84902,8 +84779,6 @@ wusses
 wyvern
 wyverns
 x
-xebec
-xebecs
 xenon
 xenophobe
 xenophobes
@@ -84915,8 +84790,6 @@ xerox
 xeroxed
 xeroxes
 xeroxing
-xinomavro
-xinomavros
 xor
 xrefs
 xterm
@@ -85354,8 +85227,6 @@ zoos
 zoster
 zucchini
 zucchinis
-zweigelt
-zweigelts
 zwieback
 zydeco
 zygote

@@ -647,7 +647,6 @@ saute	fry briefly over high heat
 sauted	SAUTE: fry briefly over high heat
 sauteed	SAUTE: fry briefly over high heat
 sauteing	SAUTE: fry briefly over high heat
-sauterne	a sweet white wine, named after sauternes
 sauternes	a sweet golden wine from near Bordeaux
 sautes	SAUTE: fry briefly over high heat
 sauvignon	a grape used for both white and red wines

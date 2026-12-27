@@ -342,8 +342,6 @@ seizes	SEIZE: take hold of; grab
 seizing	SEIZE: take hold of; grab
 seizure	a sudden occurrence (or recurrence) of a disease
 seizures	SEIZURE: a sudden occurrence (or recurrence) of a disease
-sekt	a sparkling German wine
-sekts	SEKT: a sparkling German wine
 seldom	not often
 select	pick out, select, or choose from a number of alternatives
 selectable	able to be chosen

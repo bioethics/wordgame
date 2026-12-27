@@ -460,8 +460,6 @@ maltreatment	cruel or inhumane treatment
 maltreats	MALTREAT: treat badly
 malts	MALT: a cereal grain (usually barley) that is kiln-dried after having been germinated by soaking in water; used especially in brewing and distilling
 malty	tasting of malt
-malvasia	a family of Mediterranean grapes, or their wine
-malvasias	MALVASIA: a family of Mediterranean grapes, or their wine
 malware	malicious software, designed to break into a system
 mam	mother, in informal speech
 mama	informal terms for a mother
@@ -782,7 +780,6 @@ marchesa	an Italian noblewoman
 marching	the act of marching; walking with regular steps (especially in a procession of some kind)
 marchioness	the wife or widow of a marquis
 marchionesses	MARCHIONESS: the wife or widow of a marquis
-mardy	sulky or bad-tempered
 mare	female equine animal
 mares	MARE: female equine animal
 margarine	a spread made chiefly from vegetable oils and used as a substitute for butter
@@ -907,8 +904,6 @@ marry	take in marriage
 marrying	MARRY: take in marriage
 mars	a small reddish planet that is the 4th from the sun and is periodically visible to the naked eye; minerals rich in iron cover its surface and are responsible for its characteristic color
 marsala	dark sweet or semisweet dessert wine from Sicily
-marsanne	a white grape of the Rhone, or its wine
-marsannes	MARSANNE: a white grape of the Rhone, or its wine
 marsh	low-lying wet land with grassy vegetation; usually is a transition zone between land and water
 marshal	place in proper rank
 marshaled	MARSHAL: place in proper rank
@@ -1081,8 +1076,6 @@ masturbatory	relating to stimulating one's own genitals; self-indulgent
 mat	a thick flat pad used as a floor covering
 matador	the principal bullfighter who is appointed to make the final passes and kill the bull
 matadors	MATADOR: the principal bullfighter who is appointed to make the final passes and kill the bull
-mataro	another name for the red grape mourvedre, or its wine
-mataros	MATARO: another name for the red grape mourvedre, or its wine
 match	be compatible, similar or consistent; coincide in their characteristics
 matcha	powdered green tea
 matchbook	a small folder of paper safety matches

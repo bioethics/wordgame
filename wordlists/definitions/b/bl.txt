@@ -169,7 +169,6 @@ blathers	BLATHER: foolish gibberish
 blatherskite	foolish gibberish
 blatherskites	BLATHERSKITE: foolish gibberish
 blats	BLAT: cry plaintively
-blaufrankisch	a dark red grape of Austria, or its wine
 blaze	a strong flame that burns brightly
 blazed	BLAZE: a strong flame that burns brightly
 blazer	lightweight single-breasted jacket; often striped in the colors of a club or school

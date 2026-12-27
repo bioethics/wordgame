@@ -179,8 +179,6 @@ verbosity	an expressive style that uses excessive or empty words
 verboten	excluded from use or mention
 verbs	VERB: the word class that serves as the predicate of a sentence
 verdant	characterized by abundance of verdure
-verdejo	a white grape of central Spain, or its wine
-verdejos	VERDEJO: a white grape of central Spain, or its wine
 verdelho	a white grape grown in Madeira and Australia, or its wine
 verdelhos	VERDELHO: a white grape grown in Madeira and Australia, or its wine
 verdict	the findings of a jury on issues of fact submitted to it for decision; can be used in formulating a judgment
@@ -213,8 +211,6 @@ veritably	truly
 verities	VERITY: conformity to reality or actuality
 verity	conformity to reality or actuality
 vermeil	gilded silver
-vermentino	a white grape of Sardinia and the Italian coast, or its wine
-vermentinos	VERMENTINO: a white grape of Sardinia and the Italian coast, or its wine
 vermicelli	pasta in strings thinner than spaghetti
 vermiculite	any of a group of yellow or brown hydrous silicate minerals having a micaceous structure
 vermilion	of a vivid red to reddish-orange color

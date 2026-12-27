@@ -42,7 +42,6 @@ ecocide
 elven
 facemask
 facemasks
-frabjous
 francium
 freemason
 freemasons
@@ -130,12 +129,6 @@ reoffends
 ronin
 roofie
 roofies
-rubricate
-rubricated
-rubricates
-rubricating
-rubricator
-rubricators
 sasquatch
 sasquatches
 shriveled
@@ -146,8 +139,6 @@ sever
 hexed
 shroom
 shrooms
-skua
-skuas
 soothsayers
 imps
 cremate

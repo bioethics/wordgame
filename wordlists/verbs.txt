@@ -23886,10 +23886,6 @@ rubble
 rubes
 rubies
 rubric
-rubricate
-rubricated
-rubricates
-rubricating
 rubrics
 rubs
 ruby
@@ -26892,7 +26888,6 @@ stampedes
 stampeding
 stamping
 stamps
-stan
 stanch
 stanched
 stancher
@@ -26913,9 +26908,6 @@ standardizing
 standing
 stands
 stank
-stanned
-stanning
-stans
 staple
 stapled
 staples

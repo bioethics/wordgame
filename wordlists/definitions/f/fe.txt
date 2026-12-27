@@ -152,8 +152,6 @@ felt	FEEL: undergo an emotional sensation or be in a particular state of mind
 felted	made by combining fibers with a binder using heat and pressure
 felting	FELT: a fabric made of compressed matted animal fibers
 felts	FELT: a fabric made of compressed matted animal fibers
-felucca	a fast narrow sailing ship of the Mediterranean
-feluccas	FELUCCA: a fast narrow sailing ship of the Mediterranean
 fem	a woman or lesbian presenting in a feminine way
 female	an animal that produces gametes (ova) that can be fertilized by male gametes (spermatozoa)
 femaleness	the properties characteristic of the female sex

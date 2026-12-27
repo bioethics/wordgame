@@ -338,10 +338,7 @@ incumbencies	INCUMBENCY: the term during which some position is held
 incumbency	the term during which some position is held
 incumbent	the official who holds an office
 incumbents	INCUMBENT: the official who holds an office
-incunable	a book printed before 1501
-incunables	INCUNABLE: a book printed before 1501
 incunabula	books printed before 1501
-incunabulum	a book printed before 1501
 incur	make oneself subject to; bring upon oneself; become liable to
 incurable	incapable of being cured
 incurables	INCURABLE: incapable of being cured

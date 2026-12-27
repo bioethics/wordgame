@@ -168,8 +168,6 @@ mediums	MEDIUM: a means or instrumentality for storing or communicating informat
 mediumship	the practice of a spiritualist medium
 medley	a musical composition consisting of a series of songs or other musical pieces from various sources
 medleys	MEDLEY: a musical composition consisting of a series of songs or other musical pieces from various sources
-medoc	a red Bordeaux wine from the Medoc peninsula
-medocs	MEDOC: a red Bordeaux wine from the Medoc peninsula
 meds	medicines
 medulla	lower or hindmost part of the brain; continuous with spinal cord; (`bulb' is an old term for medulla oblongata)
 medullae	MEDULLA: the inner part of an organ or the marrow of a bone
@@ -704,8 +702,6 @@ metrosexual	a fashion-conscious, groomed urban man
 metrosexuals	METROSEXUAL: a fashion-conscious, groomed urban man
 mettle	the courage to carry on
 mettlesome	willing to face danger
-meursault	a rich white wine from Burgundy
-meursaults	MEURSAULT: a rich white wine from Burgundy
 mew	cry like a cat
 mewed	MEW: cry like a cat
 mewing	MEW: cry like a cat

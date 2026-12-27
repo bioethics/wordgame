@@ -148,8 +148,6 @@ vouchsafe	grant in a condescending manner
 vouchsafed	VOUCHSAFE: grant in a condescending manner
 vouchsafes	VOUCHSAFE: grant in a condescending manner
 vouchsafing	VOUCHSAFE: grant in a condescending manner
-vouvray	a white wine from the Loire
-vouvrays	VOUVRAY: a white wine from the Loire
 vow	make a vow; promise
 vowed	VOW: make a vow; promise
 vowel	a speech sound made with the vocal tract open

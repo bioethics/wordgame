@@ -82,8 +82,6 @@ grammes	GRAMME: a metric unit of weight equal to one thousandth of a kilogram
 gramophone	an antique record player; the sound of the vibrating needle is amplified acoustically
 gramophones	GRAMOPHONE: an antique record player; the sound of the vibrating needle is amplified acoustically
 gramps	the father of your father or mother
-grampus	a killer whale, or a large blunt-nosed dolphin
-grampuses	GRAMPUS: a killer whale, or a large blunt-nosed dolphin
 grams	GRAM: a metric unit of weight equal to one thousandth of a kilogram
 gran	the mother of your father or mother
 granaries	GRANARY: a storehouse for threshed grain or animal feed

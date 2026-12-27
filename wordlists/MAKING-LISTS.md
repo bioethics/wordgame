@@ -549,6 +549,13 @@ What the session history, the commits and the author's Drive show:
   romantic: 77 wines and wine grapes, CHABLIS to XINOMAVRO, with no frequency bar.
   The older ones (CLARET, SHERRY, MUSCATEL) went on the romantic list too.
   Half-names stayed out: GRUNER, VELTLINER, VERDOT.
+- **27 December.** The author's cuts from the two batches above. 28 words of the
+  everyday pass went, with their forms: most of the sailing and seabird words
+  (FELUCCA, XEBEC, SKUA), the baby talk (BIRB, SMOL, PUPPER), and INCUNABLE and
+  RUBRICATE. The nautical list keeps the thirteen it held already, unplayable as
+  before. 39 wines went as too obscure (ASSYRTIKO, PICPOUL, XINOMAVRO), which
+  leaves 38. The author asked for that cull but not for these particular words, so
+  any of them can come back.
 
 Not found anywhere these sessions can reach: the tool or chat that produced
 the ranked lists and the later batches. The ranking, the drift into

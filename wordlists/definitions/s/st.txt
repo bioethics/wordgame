@@ -164,7 +164,6 @@ stamper	someone who walks with a heavy noisy gait or who stamps on the ground
 stampers	STAMPER: someone who walks with a heavy noisy gait or who stamps on the ground
 stamping	STAMP: walk heavily
 stamps	STAMP: walk heavily
-stan	be an obsessive fan of; a fan of this kind
 stance	standing posture
 stances	STANCE: standing posture
 stanch	stop the flow of a liquid
@@ -211,9 +210,6 @@ standstills	STANDSTILL: a situation in which no progress can be made or no advan
 standup	comedy performed by one person on stage
 standups	STANDUP: comedy performed by one person on stage
 stank	STINK: be extremely bad in quality or in one's performance
-stanned	STAN: be an obsessive fan of; a fan of this kind
-stanning	STAN: be an obsessive fan of; a fan of this kind
-stans	STAN: be an obsessive fan of; a fan of this kind
 stanza	a fixed number of lines of verse forming a unit of a poem
 stanzas	STANZA: a fixed number of lines of verse forming a unit of a poem
 staph	spherical Gram-positive parasitic bacteria that tend to form irregular colonies; some cause boils or septicemia or infections

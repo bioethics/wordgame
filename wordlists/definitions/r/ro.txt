@@ -282,8 +282,6 @@ roping	ROPE: a strong line
 ropy	very poor in quality
 roquefort	French blue cheese
 roqueforts	ROQUEFORT: French blue cheese
-rorqual	any of several baleen whales of the family Balaenopteridae having longitudinal grooves on the throat and a small pointed dorsal fin
-rorquals	RORQUAL: any of several baleen whales of the family Balaenopteridae having longitudinal grooves on the throat and a small pointed dorsal fin
 rort	a dishonest scheme or an abuse of a system
 rorted	RORT: a dishonest scheme or an abuse of a system
 rorting	RORT: a dishonest scheme or an abuse of a system
@@ -428,8 +426,6 @@ rouse	become active
 roused	ROUSE: become active
 rouses	ROUSE: become active
 rousing	capable of arousing enthusiasm or excitement
-roussanne	a white grape of the Rhone, or its wine
-roussannes	ROUSSANNE: a white grape of the Rhone, or its wine
 roust	rouse or drive out roughly
 roustabout	a member of a ship's crew who performs manual labor
 roustabouts	ROUSTABOUT: a member of a ship's crew who performs manual labor

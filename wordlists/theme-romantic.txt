@@ -84,8 +84,6 @@ afterglow
 afterlife
 ageless
 aghast
-aglianico
-aglianicos
 agonies
 agonized
 agony
@@ -215,8 +213,6 @@ ardour
 aria
 aristocrat
 aristocratic
-arneis
-arneiss
 aroma
 aromas
 arousal
@@ -242,8 +238,6 @@ assiduously
 assignation
 assignations
 assizes
-assyrtiko
-assyrtikos
 asti
 astis
 astonished
@@ -322,13 +316,9 @@ banshee
 banter
 bantered
 bantering
-barbaresco
-barbarescos
 barbera
 barberas
 bard
-bardolino
-bardolinos
 bards
 bare
 barer
@@ -460,7 +450,6 @@ bitterness
 bittersweet
 blackbird
 blankly
-blaufrankisch
 blaze
 blazing
 bleakness
@@ -682,8 +671,6 @@ caress
 caressed
 caresses
 caressing
-carignan
-carignans
 caring
 caritas
 carmenere
@@ -832,8 +819,6 @@ church
 churches
 cinematic
 cinnamon
-cinsault
-cinsaults
 circlet
 clammy
 clamored
@@ -895,8 +880,6 @@ coldness
 collarbone
 collarbones
 colloquies
-colombard
-colombards
 colonnade
 coltish
 combustion
@@ -1025,8 +1008,6 @@ correspondences
 correspondent
 corsage
 corseted
-corvina
-corvinas
 cosseting
 cottages
 countenance
@@ -1092,8 +1073,6 @@ creations
 creativity
 creek
 creepy
-cremant
-cremants
 crepuscular
 crepuscule
 crescendo
@@ -1380,8 +1359,6 @@ divorce
 divorced
 divorcee
 doggedness
-dolcetto
-dolcettos
 doleful
 domesticity
 dominatrix
@@ -1862,8 +1839,6 @@ fiance
 fiancee
 fiancees
 fiances
-fiano
-fianos
 fickle
 fiction
 fidelity
@@ -2075,8 +2050,6 @@ gamine
 gardenia
 gardenias
 gardens
-garganega
-garganegas
 garish
 garishly
 garland
@@ -2165,8 +2138,6 @@ gleams
 gleeful
 glen
 glens
-glera
-gleras
 glided
 glimmer
 glimmered
@@ -3081,8 +3052,6 @@ malbecs
 malevolent
 malmsey
 malmseys
-malvasia
-malvasias
 manchego
 manners
 manor
@@ -3111,8 +3080,6 @@ marries
 marry
 marrying
 marsala
-marsanne
-marsannes
 marsh
 marshmallows
 marveled
@@ -3133,8 +3100,6 @@ masterwork
 masturbate
 masturbated
 masturbation
-mataro
-mataros
 matchless
 mate
 matinal
@@ -3160,8 +3125,6 @@ medallion
 medieval
 meditations
 meditative
-medoc
-medocs
 meek
 meeting
 meetings
@@ -3211,8 +3174,6 @@ metaphorical
 metaphors
 metaphysical
 meteor
-meursault
-meursaults
 mezcal
 mezcals
 midnight
@@ -3275,8 +3236,6 @@ monotonous
 montepulciano
 montepulcianos
 monthlong
-montrachet
-montrachets
 monuments
 mood
 moods
@@ -3319,8 +3278,6 @@ mournful
 mournfully
 mournfulness
 mourning
-mourvedre
-mourvedres
 mousy
 muffled
 mulberry
@@ -3331,8 +3288,6 @@ murmuring
 murmurs
 muscadet
 muscadets
-muscadine
-muscadines
 muscat
 muscatel
 muscatels
@@ -3531,8 +3486,6 @@ ornamentation
 ornamented
 orreries
 orrery
-orvieto
-orvietos
 ostentatious
 otherworldly
 ottoman
@@ -3721,8 +3674,6 @@ photoshoots
 pianissimo
 pianist
 piano
-picpoul
-picpouls
 pictured
 picturesque
 picturesquely
@@ -3817,8 +3768,6 @@ polaroid
 polaroids
 polyamorous
 pomander
-pomerol
-pomerols
 pommels
 ponderous
 ponytail
@@ -4265,8 +4214,6 @@ rouged
 round
 roused
 rousing
-roussanne
-roussannes
 rovers
 rowboat
 rubato
@@ -4347,7 +4294,6 @@ saucily
 saucy
 sauntered
 sauntering
-sauterne
 sauternes
 sauvignon
 savage
@@ -4420,8 +4366,6 @@ seductresses
 seeming
 seemly
 sees
-sekt
-sekts
 selfless
 selflessness
 semillon
@@ -4555,8 +4499,6 @@ silks
 silky
 silly
 silvan
-silvaner
-silvaners
 silvered
 silvery
 simper
@@ -4770,10 +4712,6 @@ stairwell
 stamen
 stammered
 stammering
-stan
-stanned
-stanning
-stans
 stanza
 stanzas
 star
@@ -5005,8 +4943,6 @@ sworn
 sybaritic
 sylph
 sylvan
-sylvaner
-sylvaners
 symbolism
 symbolizing
 sympathies
@@ -5165,8 +5101,6 @@ tirelessly
 titillating
 toffee
 togetherness
-tokaji
-tokajis
 tokay
 tokays
 token
@@ -5191,7 +5125,6 @@ torrent
 torrential
 torrents
 torrid
-torrontes
 touch
 touched
 touches
@@ -5247,8 +5180,6 @@ treasured
 treasures
 treasuring
 treasury
-trebbiano
-trebbianos
 tree
 trees
 trellis
@@ -5469,15 +5400,11 @@ veranda
 verandah
 verboten
 verdant
-verdejo
-verdejos
 verdelho
 verdelhos
 verdure
 verge
 vermeil
-vermentino
-vermentinos
 vermouth
 vernal
 verse
@@ -5552,8 +5479,6 @@ voluptuousness
 votaries
 votary
 votive
-vouvray
-vouvrays
 vow
 vowed
 vowing
@@ -5774,8 +5699,6 @@ writings
 written
 wronged
 wrote
-xinomavro
-xinomavros
 yearn
 yearned
 yearning
@@ -9302,5 +9225,3 @@ tiaras
 yachting
 yachts
 foxiness
-zweigelt
-zweigelts

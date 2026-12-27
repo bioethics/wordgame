@@ -884,8 +884,6 @@ caricaturing	CARICATURE: represent in or produce a caricature of
 caricaturist	someone who parodies in an exaggerated manner
 caricaturists	CARICATURIST: someone who parodies in an exaggerated manner
 caries	soft decayed area in a tooth; progressive decay can lead to the death of a tooth
-carignan	a red grape of the western Mediterranean, or its wine
-carignans	CARIGNAN: a red grape of the western Mediterranean, or its wine
 carillon	set of bells hung in a bell tower
 carillons	CARILLON: set of bells hung in a bell tower
 caring	CARE: the work of providing treatment for or attending to someone or something

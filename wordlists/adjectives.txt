@@ -7705,7 +7705,6 @@ many
 marauding
 marble
 marbled
-mardy
 marginal
 marine
 mariner
@@ -10141,9 +10140,6 @@ punitive
 punk
 punker
 punkest
-punnier
-punniest
-punny
 puny
 pupal
 pupillary
@@ -11893,7 +11889,6 @@ smokier
 smokiest
 smoking
 smoky
-smol
 smoldering
 smooth
 smoothed
