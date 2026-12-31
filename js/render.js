@@ -153,7 +153,7 @@ export function tileFeatures(tile) {
   if (isWrapped(tile)) {
     out.push({
       head: 'In manuscript',
-      body: 'From The Redactor: spells, and nothing else, until the page ends. Then everything below comes back.',
+      body: 'From The Revisionist: spells, and nothing else, until the page ends. Then everything below comes back.',
     });
   }
   // A medieval sort explains what it STANDS FOR first — not guessable from the

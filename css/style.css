@@ -47,7 +47,7 @@
 
   --serif: 'Fraunces', Georgia, 'Times New Roman', serif;
   --sans:  'Inter', ui-sans-serif, system-ui, 'Segoe UI', sans-serif;
-  /* Pencil — only where something is written by hand (The Redactor's wrappers).
+  /* Pencil — only where something is written by hand (The Revisionist's wrappers).
      The faces behind Caveat exist per platform, so an offline or CSP-blocked
      build still gets handwriting rather than the serif. */
   --hand:  'Caveat', 'Segoe Script', 'Bradley Hand', 'Noto Serif Display', cursive;
@@ -2109,7 +2109,7 @@ button.sundry:hover { transform: translateY(-2px); }
   text-shadow: 0 1px 0 rgba(255, 244, 220, 0.7);
 }
 
-/* ─── In manuscript (The Redactor) ─────────────────────────────────────────────
+/* ─── In manuscript (The Revisionist) ─────────────────────────────────────────────
    The wrapper covers whatever the tile was — trim ring, metal, nick notch,
    paint. It wins by weight: the class is added last and these override. */
 .tile--wrapped {
@@ -2143,7 +2143,7 @@ button.sundry:hover { transform: translateY(-2px); }
 /* The corner figure reads 0 (restingPoints says so) — dim it. */
 .tile--wrapped .tile-pts { opacity: 0.4; }
 
-/* A counterfeit sort. It reads as the Redactor's manuscript does — spells and
+/* A counterfeit sort. It reads as the Revisionist's manuscript does — spells and
    nothing more — but where the wrapping is paper laid OVER a real tile, this is
    a forgery with nothing underneath: greenish bank-note stock rather than grey
    draft paper, its face printed in the cast letterform because a forgery's whole

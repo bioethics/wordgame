@@ -59,7 +59,7 @@ export const SORT_TEXT = {
   ratcheted: 'Stepped from {0}',
   louped: 'Doubled by the loupe',
   painted: 'Painted from the tube',
-  wrapped: { head: 'A draft', body: 'From The Redactor: it spells, and scores nothing.' },
+  wrapped: { head: 'A draft', body: 'From The Revisionist: it spells, and scores nothing.' },
   locked: { head: 'Locked', body: 'The Turnkey has locked this sort: it can’t be set.' },
   glossed: { head: 'Marked', body: 'By The Glossator: ×3 Mult for a word using both marked sorts.' },
 };

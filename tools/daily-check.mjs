@@ -80,7 +80,7 @@ for (let n = from; n <= to; n++) {
         : { kind: 'loupe', id: t.id, face: t.activeVariant };
       tiles = S.withTool(tiles, applied);
     }
-    // Sometimes a tile The Redactor has wrapped, still dressed underneath, as
+    // Sometimes a tile The Revisionist has wrapped, still dressed underneath, as
     // the game would hand it over: both must read it as spelling only.
     if (rand() < 0.3) {
       const i = Math.floor(rand() * tiles.length);

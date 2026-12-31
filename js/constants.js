@@ -800,7 +800,7 @@ export const MATERIALS = {
 // Tiles nothing can be done to: a ghost; any tile an editor has merely lent you
 // (see js/bosses.js) — no collection template stands behind a lent tile, so paint
 // laid on one would look permanent and evaporate with the page; and a tile The
-// Redactor has wrapped. (`wrapped` is isWrapped in state.js; checked bare here
+// Revisionist has wrapped. (`wrapped` is isWrapped in state.js; checked bare here
 // because constants.js is a leaf and imports from nobody.)
 export const isImmutable = tile =>
   tile?.material === 'ghost' || !!tile?.ephemeral || !!tile?.wrapped || !!tile?.counterfeit;

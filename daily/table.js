@@ -485,7 +485,7 @@ export const PATRONS = {
 export const EDITORS = {
   padder:       { judge: L => (L.length < 5 ? 'spike' : null) },
   columnist:    { judge: (L, tiles, d) => (L.length !== d.n ? 'spike' : null) },
-  // The Redactor spikes nothing: his drafts are in the case (deskFor in
+  // The Revisionist spikes nothing: his drafts are in the case (deskFor in
   // daily/deal.js), so his day is priced as a plain one over a wrapped case.
   redactor:     {},
   serialist:    { judge: (L, tiles, d) => (L[0] !== d.letter ? 'spike' : null) },

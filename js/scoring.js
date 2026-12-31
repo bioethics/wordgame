@@ -97,7 +97,7 @@ function recastPair(first, second) {
   // cast metal rather than bank-note stock. That is what a counterfeit sort is
   // for, and the whole of what it can ever buy — the tile itself is untouched,
   // so isImmutable refuses to keep any of it and the page takes it back.
-  // (The Redactor's paper is never recast at all; see applyTwins.)
+  // (The Revisionist's paper is never recast at all; see applyTwins.)
   const tile = { ...second, ...mould, wash: first.wash ?? null,
                  basePoints: first.basePoints,
                  counterfeit: false, ephemeral: false, lender: null };
@@ -112,7 +112,7 @@ function recastPair(first, second) {
 // which tiles now read as something else and which were never there at all.
 //
 // A wrapped tile is neither copied nor copied onto: the paper is over it, and
-// The Redactor's whole point is that you work around what it hides. Such a pair
+// The Revisionist's whole point is that you work around what it hides. Such a pair
 // is still paid; it simply isn't recast.
 function applyTwins(tiles) {
   const steps = [];
@@ -194,7 +194,7 @@ export function computeScore(wordTiles) {
   if (!wordTiles?.length) return null;
 
   // ── Pass 0: the wrapper ────────────────────────────────────────────────────
-  // A tile The Redactor has wrapped (js/bosses.js) keeps its letter and loses
+  // A tile The Revisionist has wrapped (js/bosses.js) keeps its letter and loses
   // everything else — on a copy, since scoring never mutates. Face value is
   // looked up from the letter, not the tile, so pass 1 zeroes it separately.
   // `wrapped` rides along, keeping getActiveGrowth and isImmutable correct.

@@ -35,7 +35,7 @@
 //   {POPULIST_BAND}      how far down the frequency list The Populist reads
 //   {OBSCURANTIST_BAND}  how far down the list The Obscurantist refuses
 //   {BRIBRARIAN_STEPS}   what it costs to buy The Bribrarian outright
-//   {REDACTOR_SHARE}     the share The Redactor wraps, in words: "third"
+//   {REDACTOR_SHARE}     the share The Revisionist wraps, in words: "third"
 //   {REVIEWER_WORST}     the sourest temper The Reviewer can be in
 //   {REVIEWER_BEST}      the kindest
 //   {LENT_COUNT}         places the two lending editors fill
@@ -123,8 +123,9 @@ export const BOSS_CARDS = {
     desc: 'Nothing sells like an explosive piece. {POWDER_CHARGES} of your places are charged, both faces cut so you can find a home for them, and every word had better carry one of MINE. I replace what you spend.',
     spike: 'no charge of mine in it',
   },
+  // The Redactor until 31 December; the id stays, since saves hold it.
   redactor: {
-    name: 'The Redactor', emoji: '📝',
+    name: 'The Revisionist', emoji: '📝',
     desc: 'This is just the first draft. A {REDACTOR_SHARE} of your tiles are replaced with draft tiles, which score nothing.',
   },
   completist: {

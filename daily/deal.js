@@ -356,7 +356,7 @@ export const CHOICE_TIERS = {
 // but for the Eeeditor (6 November), whose four E's mostly shape the case:
 // he moves the best word on one case in twenty.
 export const EDITOR_DAYS = ['columnist', 'populist', 'serialist', 'enthusiast', 'minimalist', 'redactor', 'eeeditor'];
-// The Redactor's drafts: so many of the case's sorts are wrapped, and spell
+// The Revisionist's drafts: so many of the case's sorts are wrapped, and spell
 // and nothing else, as the game's wrapped tiles do (spellsOnly in
 // js/state.js). The game wraps a third of the collection (REDACTOR_SHARE in
 // js/bosses.js); a third of sixteen is five.

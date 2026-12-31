@@ -1288,7 +1288,7 @@ button.mode-item:hover, button.mode-item:focus-visible { background: rgba(217, 1
 .howto-chip-name { font-size: 13px; color: var(--dim); }
 .howto-sum { margin: 0 !important; font: 900 18px var(--serif); font-variant-numeric: tabular-nums; }
 
-/* The Redactor's drafts: the game's wrapped tile (css/style.css), a sheet of
+/* The Revisionist's drafts: the game's wrapped tile (css/style.css), a sheet of
    grey paper over the sort with the letter written on it by hand. Nothing
    shows through, and the corner reads 0. */
 /* The Turnkey's locks: the sort turned over, its foot up, as a compositor

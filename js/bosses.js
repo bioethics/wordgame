@@ -34,7 +34,7 @@
 //                            `roll()` instead of `letter` and each tile is rolled
 //                            for itself, overrides and all (the Powder Editor).
 //   wraps: <share>         — that fraction of the COLLECTION is wrapped for the
-//                            page: it spells and nothing else (the Redactor).
+//                            page: it spells and nothing else (the Revisionist).
 //                            Laid and cleared in startPage; read via isWrapped.
 //   rackBonus / noDiscards — structural knobs read by state.js
 //   eatsSpare: true        — after every word one sort left in the rack is
@@ -59,7 +59,7 @@ const PADDER_MIN   = 5;   // letters a Padded word must reach
 // Both cards quote it as {LENT_COUNT}, so one number moves all four.
 const LENT_COUNT   = 3;
 
-// The Redactor's share of the case. A wrapped tile still SPELLS — it fills a
+// The Revisionist's share of the case. A wrapped tile still SPELLS — it fills a
 // place, reaches a length multiplier, satisfies whatever shape the page asks —
 // and brings nothing of its own, so a third is felt in every word without ever
 // stranding a hand. Half reads as a wall rather than a cost.
@@ -473,7 +473,7 @@ export const JANUS_FACES = [
 
 // Why the rest stay off, written down so the next person does not have to
 // re-derive it: the Epitaphist IS the page (one word, half the quota) and
-// cannot be one word of several; the Redactor and the Hoarder rebuild the case
+// cannot be one word of several; the Revisionist and the Hoarder rebuild the case
 // and the hand as the page is dealt; the Bribrarian's whole lever is a wager
 // laid down BEFORE the page, and a mid-page till would be a different editor.
 export const JANUS_UNWEARABLE = ['epitaphist', 'redactor', 'completist', 'bribrarian'];

@@ -51,7 +51,7 @@ export function getActiveLetter(tile) {
   return tile.letter;
 }
 
-// A tile wrapped by The Redactor (js/bosses.js) still spells, and nothing
+// A tile wrapped by The Revisionist (js/bosses.js) still spells, and nothing
 // else. The readers below hide its colour and value rather than destroying
 // them, so the page's end gives everything back. Scoring reads a few things off
 // the tile directly rather than through these — see computeScore's pass 0.
@@ -59,10 +59,10 @@ export const isWrapped = tile => !!tile?.wrapped;
 
 // A tile that SPELLS AND NOTHING ELSE — no Points, no paint, no growth, no
 // colour to any patron that counts them. Two quite different things read this
-// way: The Redactor's wrapping, which is a page-long condition laid over a real
+// way: The Revisionist's wrapping, which is a page-long condition laid over a real
 // tile and taken off again; and a counterfeit sort, which is a forgery with
 // nothing under it at all and never was anything else. The readers below hide
-// rather than destroy, so the Redactor's page gives everything back.
+// rather than destroy, so the Revisionist's page gives everything back.
 export const spellsOnly = tile => isWrapped(tile) || !!tile?.counterfeit;
 
 // The paint a tile is wearing — the same whichever face a dual shows, since
@@ -474,7 +474,7 @@ function assignBoss() {
 // What is NOT undone: the quota was counted out when the page was dealt, the
 // hand is the size it was drawn to, a spent discard is spent, and a sort the
 // desk has already eaten is gone. The wrapping is the one thing lifted, because
-// it isn't a thing DONE but a thing being done: the Redactor holds the paper
+// it isn't a thing DONE but a thing being done: the Revisionist holds the paper
 // over those sorts, and it comes off with them. It is cleared on the live tiles
 // too — templateToTile copies the flag onto whatever is in hand — so a wrapped
 // sort in the middle of the word you are composing reads as itself again.
@@ -766,7 +766,7 @@ export function startPage({ quartermaster = 0 } = {}) {
     * (activeBoss(state)?.quotaMult ?? 1)
     * (1 - totalQuotaRelief())));
   state.wordsLeft    = effectiveWordsPerPage();
-  // The Redactor wraps a share of the CASE, not of the hand: bag and collection
+  // The Revisionist wraps a share of the CASE, not of the hand: bag and collection
   // share templates, so a wrapped tile stays wrapped when it is discarded and
   // drawn again, and the condition lasts the whole page.
   const wraps = activeBoss(state)?.wraps;
@@ -1101,7 +1101,7 @@ export function recastTile(tile, mould) {
   // forgery, stops being page-only, and is adopted into the collection with a
   // template of its own — so the free worthless letter you took this morning
   // goes into the bag tonight as a copy of your best tile. Everything else the
-  // word is finished with (a ghost, a lent letter, the Redactor's paper) still
+  // word is finished with (a ghost, a lent letter, the Revisionist's paper) still
   // refuses: there is a real tile under those, and it is not yours to overwrite.
   const forged = !!tile.counterfeit;
   if (!forged && isImmutable(tile)) return null;

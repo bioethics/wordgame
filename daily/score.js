@@ -41,7 +41,7 @@ const growthOf = (t, v = t.activeVariant) =>
 
 // What the tile is worth at rest — the corner figure. restingPoints in state.js.
 // A counterfeit (The Counterfeiter's blank) spells and is worth nothing, and
-// so does a tile The Redactor has wrapped.
+// so does a tile The Revisionist has wrapped.
 export const restingOf = (t, v = t.activeVariant) =>
   (t.counterfeit || t.wrapped ? 0
     : (TILE_POINTS[faceLetter(t, v)] ?? 1) + growthOf(t, v) + (t.trim === 'silver' ? SILVER_BONUS : 0));

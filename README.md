@@ -222,7 +222,7 @@ Tiles, not letters: a `CH` or `QU` tile spells two letters but wears one coat of
 paint and lifts its multiplier once. Everything counting what is *in* a word
 counts tiles — paint, nicks, the colour patrons. Only a word's *shape* counts
 letters: length, spelling, order. Editors judge shape, so they count letters —
-except the two that don't judge words at all, the Redactor (which wraps tiles)
+except the two that don't judge words at all, the Revisionist (which wraps tiles)
 and the Hoarder (which rearranges the hand).
 
 When the Deadline's editor changes what a word is worth — a spike, or the
@@ -590,7 +590,7 @@ kindness, a free hand is a different game.
 
 A counterfeit sort **spells, and does nothing else**: no Points, no paint, trim,
 metal or nick, and nothing can be written on one (`spellsOnly` and `isImmutable`
-in `js/state.js` — the same reading the Redactor's manuscript tiles get, on
+in `js/state.js` — the same reading the Revisionist's manuscript tiles get, on
 bank-note stock rather than draft paper). It takes a place in your hand while it
 is there, and the page takes it back.
 
@@ -884,7 +884,7 @@ of the words instead:
 - **Eeeditor** — keeps three places in your hand filled with plain E, restoring
   one the moment you print it; **Editooor** — the same in O.
 - **The Incendiary** — below; the lending editor whose loan you have to spend.
-- **Economiser** and **Redactor** — below; the two whose rules reach past the
+- **Economiser** and **Revisionist** — below; the two whose rules reach past the
   word in the groove.
 
 A word that breaks the house rule is not refused — it is **spiked**: printed,
@@ -941,7 +941,7 @@ in `js/state.js` clears the seat and that is the whole act.
 What it does *not* undo is what the desk has already done: the quota was counted
 out when the page was dealt and stays where it is, the hand is the size it was
 drawn to, a discard the desk took is spent, and a sort the Economiser has eaten
-is gone. The Redactor's wrapping is the single exception, lifted with him,
+is gone. The Revisionist's wrapping is the single exception, lifted with him,
 because it is not a thing done but a thing being done — he is holding the paper
 over those sorts, and it comes off when he goes. The page is still a Deadline
 afterwards: the banner reads off the page number rather than off who is sitting
@@ -1021,7 +1021,7 @@ is a smaller offering), takes one sort per word, and goes through
 holds it at twelve tiles, the Composter is fed by it, and *the Revenant* walks
 half of it back out. It never spikes: the toll is the whole editor.
 
-**The Redactor** writes its rule on the tiles rather than the words, wrapping a
+**The Revisionist** writes its rule on the tiles rather than the words, wrapping a
 third of the **collection** — not of the hand, which is the point: discard a
 wrapped tile and you draw from a bag still a third wrapped, so the condition
 lasts the page. A wrapped tile keeps its letter and loses everything else. That
@@ -1556,7 +1556,7 @@ bigger step than the last and a built press has to multiply rather than add:
 | The Sesquipedalian's rate | `js/constants.js` → `SESQUIPEDALIAN_STEP`, per letter of the run's longest word. The record is read off `state.manuscript` by `longestPrinted` in `js/patrons.js` (the word in the groove counts), and `sesquipedalianMult` rounds the sum so the badge never shows a floating-point tail |
 | What the alley may ask for a tile | `js/constants.js` → `BLACK_TILE_MAX_PRICE`, the ceiling every black-market tile is clamped to, plus `BLACK_MATERIAL_STOCK` and `BLACK_TILE_SURCHARGE`. The Market's own tiles are priced by `tilePrice` in `js/market.js`, off `TILE_BASE_PRICE` and the `price` on each entry of `TRIMS` / `NICKS` |
 | What a seat has ACCUMULATED, shown when you tap its card | `js/patrons.js` → the `tally(data)` hook, gathered with the seat's laurels by `seatTally()`. A number a seat keeps privately in `data` is a number the player is being asked to remember — put it here instead |
-| The editor roster, the conflict pairs, the Redactor's share | `js/bosses.js` → `BOSS_CONFLICTS`, `REDACTOR_SHARE` |
+| The editor roster, the conflict pairs, the Revisionist's share | `js/bosses.js` → `BOSS_CONFLICTS`, `REDACTOR_SHARE` |
 | The Incendiary's charges — how many, and how dear a letter he will lend | `js/bosses.js` → `POWDER_CHARGES`, `POWDER_DEAR` (a letter worth this or more is kept out, so the pool is common letters only; each charge is given a second face by `dualPairsFor` in `js/constants.js`) |
 | The Gardener's relief — the first slice and how fast it slows | `js/constants.js` → `GARDENER_RATE` (the curve is `gardenerRelief`; his share is banked in `state.quotaRelief`) |
 | The Spendthrift's step | `js/constants.js` → `SPENDTHRIFT_STEP` (Coins spent per sort grown; the growth is the chapter number, and the running total is `state.coinsSpent`, kept by `spendCoins`) |
@@ -2171,7 +2171,7 @@ game.
   need the solver to search a different dictionary.
 
 **The editors** (`EDITOR_DAYS`), with how often the best word under them is a
-different word: The Populist 87% (common words only), The Redactor 55% (five
+different word: The Populist 87% (common words only), The Revisionist 55% (five
 sorts dealt as drafts; below), The Columnist 78–92%
 (an exact measure, rolled 6, 7 or 8), The Serialist 80% (open with a rolled
 letter), the #1 Specific Letter Enthusiast 45% (use a rolled letter, lent as
@@ -2187,7 +2187,7 @@ hold its cheap letters already. The Padder and the Obscurantist never bit
 once (long words are seldom short or common), and the rest of the masthead
 reshapes a page or a run rather than a word.
 
-**The Redactor** joined on 5 November, the masthead's one editor who changes
+**The Revisionist** joined on 5 November, the masthead's one editor who changes
 the case rather than judging the word: five of the sixteen sorts, a third as
 in the game, are dealt as drafts (`REDACTOR_WRAPS`, `deskFor`), wrapped in
 grey paper with the letter written by hand. A draft spells and nothing else,
@@ -2374,7 +2374,7 @@ broke. A spiked word is in the field at a fifth of its worth, and a long one
 can outscore the case's obedient words even so: № 7's Serialist (open with
 O) let POLARIZATION and RATIONALIZE into the ten, № 21's Populist let in
 EARTHMOVER, and of the first six Thursdays, three put a spiked word among
-the stones a mid-field reader is shown. The Redactor spikes nothing, so his day shows none;
+the stones a mid-field reader is shown. The Revisionist spikes nothing, so his day shows none;
 his drafts show in the opened settings, wrapped.
 
 The field is drawn as one curve, score against place, the best word at the
