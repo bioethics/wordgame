@@ -1414,9 +1414,9 @@ const chipEl = kind => $('roChips').querySelector(`.chip[data-kind="${kind}"]`);
 
 function renderReadout(sc) {
   $('roPoints').textContent = fmtN(sc?.shownPoints ?? 0);
-  // With nothing on the stick, −666 while the case holds a curse: any word
-  // set without it scores that.
-  if (!S.printing) $('roTotal').textContent = fmtN(sc?.total ?? (S.tiles.some(t => t.material === 'cursed' && !placed(t.id)) ? -CURSED_PENALTY : 0));
+  // With nothing on the stick, −666 for each curse in the case: where any word
+  // set without it starts from. (0 − n, so that no curse reads 0 and not −0.)
+  if (!S.printing) $('roTotal').textContent = fmtN(sc?.total ?? 0 - S.tiles.filter(t => t.material === 'cursed' && !placed(t.id)).length * CURSED_PENALTY);
   $('roMult').textContent = String(+(sc?.shownMult ?? 1).toFixed(2));
   for (const id of ['roPoints', 'roTotal', 'roMult']) $(id)._val = undefined;
   // Grey while the stick holds no word, orange once it would print: the same

@@ -55,11 +55,11 @@ export const SORT_TEXT = {
   medievalHead: '{0} — reads as {1}.',
   medievalBody: 'Counts as {0}.',              // "two letters", "one or two letters"
   letterCount: ['', 'one', 'two', 'three'],
-  cursed: { head: 'Hellbox iron', body: '×{0} Mult. A word set without it scores −{1}.' },
+  cursed: { head: 'Hellbox iron', body: '×{0} Mult. A word set without it loses {1} from its score.' },
   ratcheted: 'Stepped from {0}',
   louped: 'Doubled by the loupe',
   painted: 'Painted from the tube',
-  wrapped: { head: 'A draft', body: 'Wrapped by The Redactor: it spells, and scores nothing.' },
+  wrapped: { head: 'A draft', body: 'From The Redactor: it spells, and scores nothing.' },
   locked: { head: 'Locked', body: 'The Turnkey has locked this sort: it can’t be set.' },
   glossed: { head: 'Marked', body: 'By The Glossator: ×3 Mult for a word using both marked sorts.' },
 };
@@ -134,8 +134,8 @@ export const EDITOR_TEXT = {
                 voice: 'Popular fiction is profitable fiction. Anything outside the 8,000 commonest words in English is spiked.' },
   eeeditor:   { rule: 'Use an E.',
                 voice: 'E is a good letter. Here: I saved four especially for you, at the front of your case. A word without one is spiked.' },
-  redactor:   { rule: '{0} sorts are drafts: they spell, and score nothing.',
-                voice: 'This is just the first draft. {0} of your sorts are drafts: they spell, and score nothing.' },
+  redactor:   { rule: '{0} of your sorts are drafts; they score nothing.',
+                voice: 'This is just the first draft. {0} of your sorts are drafts; they score nothing.' },
   minimalist: { rule: 'No adjectives or adverbs.',
                 voice: 'Adjectives are the enemy of clean modern prose. Adjectives and adverbs are spiked.' },
 };

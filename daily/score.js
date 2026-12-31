@@ -7,10 +7,10 @@
 // table empty that leaves exactly the base game:
 //
 //   Points = each tile's face + growth + a silver trim, plus what every nick
-//            reads off its side of the word, minus 666 per curse left out
+//            reads off its side of the word
 //   Mult   = the measure × (1 + n) per paint × (1 + ½ per purple trim)
 //            × 2 per cursed tile × 2 per squib
-//   total  = max(0, round(Points × Mult))
+//   total  = max(0, round(Points × Mult)) − 666 per curse left out
 //
 // It is re-written here rather than imported because the solver below calls it
 // tens of thousands of times a case, and computeScore builds a full replay
@@ -164,7 +164,7 @@ const round3 = m => Math.round(m * 1000) / 1000;
 //   3  the measure × each paint × purple × cursed (echoed tiles count twice)
 //   4  the patron rules on the word (Points, +Mult, ×Mult — all on Points)
 //   4¾ the editor spikes
-//   5  a curse left out sets the score to −666 (CURSED_PENALTY), whatever the word made
+//   5  each curse left out takes 666 (CURSED_PENALTY) off the finished score, which may go below zero
 function core(word, letters, restCurses, T, full) {
   let tiles = word;
   let pairs = null, recasts = null, lit = null;
@@ -237,10 +237,10 @@ function core(word, letters, restCurses, T, full) {
   if (sq) { const m = EXPLOSIVE_MULT ** sq; mult *= m; chips?.push({ kind: 'explosive', count: sq, mult: m }); }
   mult = round3(mult);
 
-  // A curse left in the case sets the score to −666, whatever the word made
-  // (below): the game's rule since 16 November (computeScore in js/scoring.js).
-  // `toll` is the figure the readout writes.
-  const toll = restCurses ? CURSED_PENALTY : 0;
+  // Each curse left in the case takes 666 off the finished score (below), as in
+  // the game (computeScore in js/scoring.js). `toll` is the figure the readout
+  // writes.
+  const toll = restCurses * CURSED_PENALTY;
 
   // The seat. A ×Mult folds into Points at once (scoring's pass 4), so a
   // patron's ruling is paid on the Points side of the readout.
@@ -269,7 +269,7 @@ function core(word, letters, restCurses, T, full) {
   }
 
   const gross = Math.max(0, Math.round(points * mult));
-  const total = restCurses ? -CURSED_PENALTY : gross;
+  const total = gross - toll;
   if (!full) return total;
   // What the readout shows. A seat's ×Mult folds into Points in the arithmetic,
   // but every patron the day can seat pays a whole-number ×Mult (or plain
@@ -407,7 +407,7 @@ function fastTotal(seq, len, cursesLeft, extra = null) {
   mult *= (cr + 1) * (az + 1) * (jd + 1) * (am + 1) * (1 + pu * PURPLE_TRIM_STEP)
         * CURSED_MULT ** cu * EXPLOSIVE_MULT ** sq;
   mult = Math.round(mult * 1000) / 1000;
-  return cursesLeft > cu ? -CURSED_PENALTY : Math.max(0, Math.round(points * mult));
+  return Math.max(0, Math.round(points * mult)) - (cursesLeft - cu) * CURSED_PENALTY;
 }
 
 // Every way to finish a set of letters with the marks left over: none, ?, !, ?!.
@@ -445,7 +445,7 @@ export function bestFor(cs, word, has) {
   }
   const tables = cs.tables;
   const nT = tables.length;
-  // -Infinity, not -1: a word set around a curse scores −666, a real score.
+  // -Infinity, not -1: a word set around a curse can score below zero.
   const tops = nT ? new Array(nT).fill(-Infinity) : null;
   let best = null;
   const seq = [];

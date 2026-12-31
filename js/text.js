@@ -346,7 +346,7 @@ export const SOLO_TEXT = {
 export const MATERIAL_TEXT = {
   cursed: {
     label: 'Cursed', metal: 'Hellbox iron',
-    desc: '×{CURSED_MULT} Mult. Can’t be discarded. While it’s in your hand, any word set without it scores −{CURSED_PENALTY}.',
+    desc: '×{CURSED_MULT} Mult. Can’t be discarded. While it’s in your hand, any word set without it loses {CURSED_PENALTY} from its score.',
   },
   ghost: {
     label: 'Ghost', metal: 'Ghost metal',

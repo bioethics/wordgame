@@ -153,7 +153,7 @@ export function tileFeatures(tile) {
   if (isWrapped(tile)) {
     out.push({
       head: 'In manuscript',
-      body: 'Wrapped by The Redactor: spells, and nothing else, until the page ends. Then everything below comes back.',
+      body: 'From The Redactor: spells, and nothing else, until the page ends. Then everything below comes back.',
     });
   }
   // A medieval sort explains what it STANDS FOR first — not guessable from the
@@ -993,7 +993,7 @@ function renderStatus() {
   setText('quotaTarget', state.quota.toLocaleString());
   const fill = $('quotaFill');
   if (fill) {
-    // A curse's −666 can take the tally below nothing; the bar stops at empty.
+    // A curse's toll can take the tally below nothing; the bar stops at empty.
     fill.style.width = `${Math.max(0, Math.min(100, (state.pageScore / state.quota) * 100))}%`;
     const done = state.pageScore >= state.quota;
     fill.classList.toggle('quota-fill--done', done);

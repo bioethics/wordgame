@@ -751,24 +751,17 @@ export function computeScore(wordTiles) {
     mult = Math.round(mult * 1000) / 1000;
   }
 
-  // A cursed tile you didn't set takes its due from the word you set instead,
-  // once per curse still in the rack — last of all, from the finished score,
-  // after every multiplier and the desk (since 7 November; it was Points before
-  // the multipliers until then, so that a word with a curse left in hand
-  // almost never scored at all). Now a big enough word clears it. The tile can
-  // never be discarded, so the floor at zero is what stops it stranding a
-  // hand: words around it go worth-nothing rather than impossible, and the
-  // rack keeps turning over; a negative word would eat the page you'd built.
-  // The readout strikes the figure the word made and writes what the curse
-  // left of it beside it, as it does for a spike (`plainTotal`).
-  //
-  // Since 16 November the curse no longer takes a toll from the word: it SETS
-  // the word's score, to −666 flat, while any curse is left in the rack, and
-  // the page's tally goes down by that much. `toll` stays the figure the
-  // readout writes, so the struck figure and the float still say what happened.
+  // A cursed tile you didn't set takes its due from the word you set instead:
+  // 666 off the finished score, once per curse still in the rack, last of all —
+  // after every multiplier and the desk. A big enough word clears it; a smaller
+  // one goes below zero and takes the difference off the page's tally. (From 16
+  // November to 31 December any curse SET the score to −666 flat, which made
+  // every word around one worth the same.) The readout strikes the figure the
+  // word made and writes what the curse left of it beside it, as it does for a
+  // spike (`plainTotal`); `toll` is what was taken.
   const cursesInHand = state.rack.filter(t => t.material === 'cursed').length;
-  const toll       = cursesInHand ? CURSED_PENALTY : 0;
-  const total      = cursesInHand ? -CURSED_PENALTY : Math.max(0, Math.round(points * mult));
+  const toll       = cursesInHand * CURSED_PENALTY;
+  const total      = Math.max(0, Math.round(points * mult)) - toll;
   const plainTotal = Math.max(0, Math.round(points * plainMult));
   const adjusted   = plainTotal !== total;
 
@@ -796,9 +789,10 @@ export function computeScore(wordTiles) {
   };
 }
 
-// What the readout shows with nothing on the stick: −666 while a curse waits in
-// the hand, since any word set now would score that; otherwise nothing.
-export const idleTotal = () => (state.rack.some(t => t.material === 'cursed') ? -CURSED_PENALTY : 0);
+// What the readout shows with nothing on the stick: −666 for each curse waiting
+// in the hand, which is where any word set now starts from; otherwise nothing.
+// (0 − n, not −n: a hand with no curse must read 0, never −0.)
+export const idleTotal = () => 0 - state.rack.filter(t => t.material === 'cursed').length * CURSED_PENALTY;
 
 // ─── Page reward breakdown ────────────────────────────────────────────────────
 

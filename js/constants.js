@@ -748,13 +748,11 @@ export const ANIM = {
 // to the save — so a wrapped tile is a parcel you open, not a metal you buy.
 export const CURSED_MULT       = 2;   // ×Mult a cursed tile gives the word
 export const CURSED_MAX_POINTS = 3;   // never cast on a letter worth more than this
-// What any word set without a curse scores while the curse waits in the hand:
-// −666, flat, however many curses and however good the word (since 17
-// November; until then 666 came off the finished score, once per curse, and a
-// big enough word cleared it). A curse cannot be discarded — printing it is the
-// only way out of the rack — so a word around one is still allowed, and costs
-// the page 666.
-export const CURSED_PENALTY    = 666;  // a word set with a curse left in hand scores −this
+// What each curse waiting in the hand takes off the finished score of a word
+// set without it. The score can go below zero, and the page's tally with it. A
+// curse cannot be discarded — printing it is the only way out of the rack — so
+// a word around one is still allowed, and a big enough one clears the toll.
+export const CURSED_PENALTY    = 666;  // off a word's score, per curse left in hand
 export const WRAPPED_PRICE        = 4;
 export const WRAPPED_OFFER_CHANCE = 0.5;  // odds one of a Market's sundry slots holds one
 
@@ -1011,7 +1009,7 @@ export const GLOSSATOR = { mult: 2, dailyMult: 3, barred: 'S', barredSecond: 'E'
 // one of the locks fall on undressed tiles where the hand has them, and no
 // more than two on vowels: locks thrown at random fell on the best tiles and
 // cost more than the ×Mult paid. Never a curse (it could then never be printed,
-// and every word would score −666) and never a ghost, lent or wrapped tile.
+// and every word would lose 666) and never a ghost, lent or wrapped tile.
 export const TURNKEY = { mult: 2, locks: 3, maxVowels: 2 };
 export function glossMarks(tiles, { eligible, letterOf = t => t.letter, rng = Math.random }) {
   const pool = tiles.filter(t => eligible(t) && /^[A-Z]$/.test(letterOf(t) ?? ''));

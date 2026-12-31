@@ -808,15 +808,16 @@ paint, trims and nicks.
 
 - **Cursed** (hellbox iron) — ×2 Mult when printed, and never discardable: the
   only way out of your hand is to play it. While it waits, every word set
-  *without* it scores −666, flat — however many curses, however good the word
-  — and the page's tally goes down by 666 (the quota bar stops at empty). The
-  readout shows −666 as soon as a curse is in the hand, before anything is on
-  the stick, and lifts it the moment the curse is set into the word; with a
-  word set around a curse it strikes the figure the word made and writes −666
-  beside it, as for a spike. (Until 7 November the 666 came off the Points,
-  before the multipliers; until 16 November it came off the finished score,
-  once per curse, never below zero, and a big enough word cleared it.) Two in
-  one word compound to ×4.
+  *without* it loses 666 from its finished score, once per curse, after every
+  multiplier and the editor. A big enough word clears it; a smaller one goes
+  below zero, and the page's tally goes down by the difference (the quota bar
+  stops at empty). The readout shows −666 as soon as a curse is in the hand,
+  before anything is on the stick, and lifts it the moment the curse is set
+  into the word; with a word set around a curse it strikes the figure the word
+  made and writes what is left beside it, as for a spike. (Until 7 November the
+  666 came off the Points, before the multipliers; then off the finished score,
+  never below zero; and from 16 November to 31 December a curse set the score
+  to −666 flat, however good the word.) Two in one word compound to ×4.
 - **Ghost** (ghost metal) — holds no place in your hand, so you effectively draw
   one more, but nothing can ever be done to it: no paint, trim, nick, second
   letter or growth, and the Stereotyper can't copy it.
@@ -1732,8 +1733,8 @@ Printing replays the score the way the full game does (`submitWord`'s passes):
 each sort pays in turn, a note higher up the scale and voiced by its metal;
 each nick reads its side and the sum lands back on it; the stamps fill one at
 a time on the finished Points, the measure with its cheer (`lengthFlourish`);
-and the press comes down on the total, and a curse left in the case sets it to
-−666. A tap or a key
+and the press comes down on the total, and a curse left in the case takes
+666 from it. A tap or a key
 hurries it through. The floaters and sparkles are `js/anim.js`'s own, drawn
 into a `#fx` layer, with `--aspd` set from the game's speed setting so the
 copied keyframes run at the game's pace. Space shuffles and Escape empties the
@@ -1794,12 +1795,12 @@ Point or two whatever you set, and squib lead's game is the blast after the
 print, which one word never sees — leaving a plain ×2 with no decision in it.
 Hellbox
 iron keeps its whole rule: it is ×2 in the word, and a word set without it
-scores −666, which makes a hellbox day the one where a single letter belongs
-in whatever you print — a mandatory letter, arrived at by the game's own
-mechanics rather than bolted on. (From 7 to 16 November the 666 came off the
-finished score and a big enough word cleared it, so it was mandatory in
-practice rather than in arithmetic; now it is mandatory outright, and every
-word without the iron ranks together at the foot of the field.)
+loses 666 from its score, which makes a hellbox day the one where a single
+letter all but belongs in whatever you print — a mandatory letter, arrived at
+by the game's own mechanics rather than bolted on. A big enough word can still
+clear the toll, and the words that can't are ranked by how far short they fall.
+(From 16 November to 31 December every word without the iron scored −666 flat,
+and they all ranked together at the foot of the field.)
 
 ### What the day is
 
