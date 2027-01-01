@@ -2262,10 +2262,13 @@ largest now is ST's, 98 KB, and most are a few tens.)
 
 ### Your best
 
-The day keeps the highest-scoring setting you have made on it — a word, or
-on a two-word day a pair, each a word and long enough — with its faces, the
-seat you chose and the tool you used (`noteBest`, kept in the day's draft, so
-a reload or a cleared stick doesn't lose it). From the first word made, a
+The day keeps the highest-scoring setting you have made on it, with its faces,
+the seat you chose and the tool you used (`noteBest`, kept in the day's draft,
+so a reload or a cleared stick doesn't lose it). On a two-word day that is the
+sum of whichever sticks hold a word long enough, so one good word is kept from
+the moment it is found, and can outscore a whole pair; the other stick is kept
+empty. (Until 1 January only a finished pair counted, and a fine word found
+beside an empty or half-made stick was lost when it was lifted.) From the first word made, a
 line of small type under the stick on the right reads *Best: BLUEFIN · 450*.
 While the stick holds anything else, a tap sets the best again
 (`restoreBest`); while it holds the best itself, the line names it and does

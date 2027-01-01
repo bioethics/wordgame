@@ -1266,7 +1266,7 @@ function renderSticksActive() {
   }
 }
 
-// The pair's sum, under the two sticks.
+// The pair's sum, under the two sticks: in grey until both would print.
 function renderPairSum(scs) {
   let line = $('pairSum');
   if (!line) {
@@ -1282,7 +1282,7 @@ function renderPairSum(scs) {
   line.querySelector('span').textContent = `${fmtN(a)} + ${fmtN(b)} =`;
   line.querySelector('b').textContent = fmtN(a + b);
   line.querySelector('b')._val = undefined;
-  line.classList.toggle('pair-sum--live', scs.every(Boolean));
+  line.classList.toggle('pair-sum--live', !!S.result || S.words.every((_, k) => wordOn(k)));
 }
 
 // ─── The measure, engraved ────────────────────────────────────────────────────
@@ -2208,29 +2208,35 @@ function resume(data) {
 }
 
 // ─── Your best ────────────────────────────────────────────────────────────────
-// The highest-scoring setting made on the day — a word, or on a two-word day a
-// pair of them, each a word and long enough — kept with the day's draft, and
+// The highest-scoring setting made on the day, kept with the day's draft, and
 // set again, faces, seat and tool alike, by a tap on the line under the stick.
+// On a two-word day it is whichever sticks hold a word long enough, summed: a
+// good word counts from the moment it is found, and the other stick, empty or
+// half-made, counts for nothing and is kept empty.
+function wordOn(k) {
+  const { word, rest } = wordAndRest(k);
+  if (!word.length) return null;
+  const j = judge(word, has);
+  if (!j.ok || (pairDay() && j.letters.length < S.deal.day.min)) return null;
+  return { letters: j.letters, total: scoreWord(word, rest, has, tableNow()).total };
+}
 function settingNow() {
   if (S.result || S.printing) return null;
-  let total = 0;
-  const letters = [];
-  for (let k = 0; k < S.words.length; k++) {
-    const { word, rest } = wordAndRest(k);
-    if (!word.length) return null;
-    const j = judge(word, has);
-    if (!j.ok || (pairDay() && j.letters.length < S.deal.day.min)) return null;
-    total += scoreWord(word, rest, has, tableNow()).total;
-    letters.push(j.letters);
-  }
-  return { total, letters };
+  const made = S.words.map((_, k) => wordOn(k));
+  const good = made.filter(Boolean);
+  if (!good.length) return null;
+  return {
+    total: good.reduce((sum, m) => sum + m.total, 0),
+    letters: good.map(m => m.letters),
+    words: S.words.map((w, k) => (made[k] ? [...w] : [])),
+  };
 }
 const sameSetting = b => JSON.stringify([S.words, S.seat, S.applied ?? null, facesNow()])
   === JSON.stringify([b.words, b.seat, b.applied ?? null, b.faces]);
 function noteBest() {
   const now = settingNow();
   if (now && (!S.best || now.total > S.best.total)) {
-    S.best = { ...now, words: S.words.map(w => [...w]), seat: S.seat, applied: S.applied ?? null, faces: facesNow() };
+    S.best = { ...now, seat: S.seat, applied: S.applied ?? null, faces: facesNow() };
   }
 }
 // Shown from the first word made until the day is printed. While the stick
@@ -2254,7 +2260,8 @@ function restoreBest() {
   S.applied = b.applied ?? null;
   locksToEnd();
   S.armed = false;
-  S.active = 0;
+  // With one word of a pair kept, the empty stick is the one to go on with.
+  S.active = Math.max(0, S.words.findIndex(w => !w.length));
   S.note = '';
   S.tracks = tracksOf(S.tiles);
   sfx.place();
